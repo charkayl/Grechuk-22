@@ -1,0 +1,6 @@
+p=5,7,11,37,193
+d=4
+x8=-d^2
+K12=2d^3
+4x^3+K^2-y^4=8
+rank target: 24 rows 0..23, 26 columns

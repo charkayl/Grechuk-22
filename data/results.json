@@ -1,0 +1,156 @@
+[
+  {
+    "id": "I.1",
+    "source": "research/phase_01/Proof.lean",
+    "classification": "formal",
+    "scope": "Fixed x, signed divisors and infinitude equivalence",
+    "review": "research/phase_01/Lean_Verification_Report.md"
+  },
+  {
+    "id": "I.Pell",
+    "source": "research/pell_audit/Geometry.md",
+    "classification": "computer-assisted",
+    "scope": "Genera 15 and 51 of the specified parameter curves",
+    "review": "research/pell_audit/AuditReport.md"
+  },
+  {
+    "id": "II",
+    "source": "research/phase_02/Proven_Lemmas.md",
+    "classification": "written",
+    "scope": "Fixed planes and prescribed conic sections",
+    "review": null
+  },
+  {
+    "id": "J1",
+    "source": "research/cross_stage/Mathematical_Relationships.md",
+    "classification": "computer-assisted",
+    "scope": "Degree restrictions over F13",
+    "review": "research/cross_stage/Contradictions_and_Gaps.md"
+  },
+  {
+    "id": "III",
+    "source": "research/phase_03/Nonsymmetric_Sextics.md",
+    "classification": "computer-assisted",
+    "scope": "Necessary symmetry and reduction of sextics with infinitely many integral points",
+    "review": null
+  },
+  {
+    "id": "IV",
+    "source": "research/phase_04/Global_Obstruction.md",
+    "classification": "computer-assisted",
+    "scope": "Sextics with rational field of definition, geometric integrality and original coordinates",
+    "review": "research/phase_04/Mathematical_Signoff.md"
+  },
+  {
+    "id": "V",
+    "source": "research/phase_05/Global_Arithmetic.md",
+    "classification": "written",
+    "scope": "Fixed multiplier of absolute value at least two across z fibres",
+    "review": "research/phase_05/Independent_Audit.md"
+  },
+  {
+    "id": "VI.8",
+    "source": "research/phase_06/Global_Nonic_Obstruction.md",
+    "classification": "computer-assisted",
+    "scope": "Geometrically integral nonics over Q",
+    "review": "research/phase_06/Independent_Audit.md"
+  },
+  {
+    "id": "VI.9",
+    "source": "research/phase_06/Proven_Lemmas.md",
+    "classification": "computer-assisted",
+    "scope": "Fixed nontrivial extra relation of total degree at most three",
+    "review": "research/phase_06/Independent_Audit.md"
+  },
+  {
+    "id": "VII.9",
+    "source": "research/phase_07/All_Multipliers.md",
+    "classification": "written",
+    "scope": "Words with integral endpoints, vertical fibres and at least one nontrivial multiplication",
+    "review": "research/phase_07/Independent_Audit.md"
+  },
+  {
+    "id": "VII.21",
+    "source": "research/phase_07/Degree12_Effective_Enumeration.md",
+    "classification": "computer-assisted",
+    "scope": "Two poles of orders (5,6,3) with local integral seed",
+    "review": "research/phase_07/Independent_Audit.md"
+  },
+  {
+    "id": "VIII.12",
+    "source": "research/phase_08/Four_Fiber_Dynamics.md",
+    "classification": "written",
+    "scope": "Count distinct integral endpoints by absolute x",
+    "review": "research/phase_08/Independent_Audit.md"
+  },
+  {
+    "id": "IX.5",
+    "source": "research/phase_09/Integral_Point_Counting.md",
+    "classification": "written",
+    "scope": "Upper bounds for fixed real moments k >= 1",
+    "review": "research/phase_09/Independent_Audit.md"
+  },
+  {
+    "id": "IX.24",
+    "source": "research/phase_09/certificates/lead/verify_fibers.json",
+    "classification": "finite",
+    "scope": "Absolute x <= 5000, ordered triples and predecessor classification",
+    "review": "research/phase_09/Independent_Audit.md"
+  },
+  {
+    "id": "14X.17",
+    "source": "research/phase_10/certificates/compute/kernel/results.json",
+    "classification": "experiment",
+    "scope": "Numerical diagnostics, relaxed interval",
+    "review": "research/phase_10/Independent_Audit.md"
+  },
+  {
+    "id": "14X.19",
+    "source": "research/phase_10/Full_Spectrum.md",
+    "classification": "written",
+    "scope": "Divergence criterion only",
+    "review": "research/phase_10/Independent_Audit.md"
+  },
+  {
+    "id": "X.3",
+    "source": "research/phase_10_continuation/proofs/Small_Ideals.md",
+    "classification": "written",
+    "scope": "Small ideal criterion under the stated restrictions",
+    "review": "research/phase_10_continuation/certificates/review/Small_Ideals_Audit.md"
+  },
+  {
+    "id": "X.16",
+    "source": "research/phase_10_continuation/proofs/All_426.md",
+    "classification": "computer-assisted draft",
+    "scope": "Two poles of orders (4,2,6) under local hypotheses",
+    "review": "research/phase_10_continuation/certificates/review/All_426_Audit.md"
+  },
+  {
+    "id": "X.95",
+    "source": "research/phase_10_continuation/proofs/Primitive_Six_Terms.md",
+    "classification": "conditional",
+    "scope": "HA6 moment bound",
+    "review": "research/phase_10_continuation/Independent_Audit.md"
+  },
+  {
+    "id": "X.129",
+    "source": "research/phase_10_continuation/proofs/Last_Two_Steps.md",
+    "classification": "conditional",
+    "scope": "Integer abc and two nontrivial multiplications",
+    "review": "research/phase_10_continuation/Independent_Audit.md"
+  },
+  {
+    "id": "X.135",
+    "source": "research/phase_10_continuation/proofs/Primitive_Matching.md",
+    "classification": "conditional",
+    "scope": "Integer abc, HA4 and Siegel with IX.1 definition",
+    "review": "research/phase_10_continuation/Independent_Audit.md"
+  },
+  {
+    "id": "X.139",
+    "source": "research/phase_10_continuation/proofs/Local_Disc_Budget.md",
+    "classification": "written",
+    "scope": "Single end global inequality, local two-end estimates only",
+    "review": "research/phase_10_continuation/Independent_Audit.md"
+  }
+]

@@ -1,0 +1,4 @@
+F=t²⁴+540t¹²−108, B=cF, c in Q*
+A=3tw²+6t⁵w+2t³(t⁶−B)
+C=w³+(B−t⁶−3t²w)²−2
+D=A²−4BC

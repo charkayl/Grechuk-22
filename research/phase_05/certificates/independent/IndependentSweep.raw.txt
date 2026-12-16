@@ -1,0 +1,88 @@
+K 1 S 169 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=75 lambda-tested=150 exact-square-hits=0
+
+K 1 S 13 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=83 lambda-tested=180 exact-square-hits=0
+
+K 1 S 182 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=97 lambda-tested=194 exact-square-hits=0
+
+K 1 S 351 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=83 lambda-tested=166 exact-square-hits=0
+
+K 1 S 520 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=97 lambda-tested=194 exact-square-hits=0
+
+K 1 S 689 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=81 lambda-tested=162 exact-square-hits=0
+
+K 1 S 858 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=83 lambda-tested=166 exact-square-hits=0
+
+K 1 S 1027 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=83 lambda-tested=166 exact-square-hits=0
+
+K 1 S 1196 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=172 lambda-tested=346 exact-square-hits=0
+
+K 1 S 1365 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=172 lambda-tested=346 exact-square-hits=0
+
+K 1 S 1534 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=97 lambda-tested=194 exact-square-hits=0
+
+K 1 S 1703 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=81 lambda-tested=162 exact-square-hits=0
+
+K 1 S 1872 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=172 lambda-tested=346 exact-square-hits=0
+
+K 1 S 2041 degX=7 A=1 rank=1 soluble=1 q-tested=342732 pointmask-pass=81 lambda-tested=162 exact-square-hits=0
+
+K 2 S 0 degX=8 A=2197 rank=2184 soluble=2184 q-tested=4429152 pointmask-pass=12144 lambda-tested=26064 exact-square-hits=0
+
+K 2 S 169 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1574 lambda-tested=3164 exact-square-hits=0
+
+K 2 S 13 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1494 lambda-tested=3012 exact-square-hits=0
+
+K 2 S 182 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1627 lambda-tested=3270 exact-square-hits=0
+
+K 2 S 351 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1605 lambda-tested=3226 exact-square-hits=0
+
+K 2 S 520 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1627 lambda-tested=3270 exact-square-hits=0
+
+K 2 S 689 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1663 lambda-tested=3350 exact-square-hits=0
+
+K 2 S 858 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1605 lambda-tested=3226 exact-square-hits=0
+
+K 2 S 1027 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1605 lambda-tested=3226 exact-square-hits=0
+
+K 2 S 1196 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1568 lambda-tested=3160 exact-square-hits=0
+
+K 2 S 1365 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1568 lambda-tested=3160 exact-square-hits=0
+
+K 2 S 1534 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1627 lambda-tested=3270 exact-square-hits=0
+
+K 2 S 1703 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1663 lambda-tested=3350 exact-square-hits=0
+
+K 2 S 1872 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1568 lambda-tested=3160 exact-square-hits=0
+
+K 2 S 2041 degX=8 A=2197 rank=2183 soluble=2183 q-tested=4427124 pointmask-pass=1663 lambda-tested=3350 exact-square-hits=0
+
+K 2 S 0 degX=6 A=2197 rank=2184 soluble=2184 q-tested=26208 pointmask-pass=702 lambda-tested=1512 exact-square-hits=0
+
+K 2 S 169 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=15 lambda-tested=30 exact-square-hits=0
+
+K 2 S 13 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=15 lambda-tested=30 exact-square-hits=0
+
+K 2 S 182 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=12 lambda-tested=24 exact-square-hits=0
+
+K 2 S 351 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=11 lambda-tested=22 exact-square-hits=0
+
+K 2 S 520 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=12 lambda-tested=24 exact-square-hits=0
+
+K 2 S 689 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=11 lambda-tested=22 exact-square-hits=0
+
+K 2 S 858 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=11 lambda-tested=22 exact-square-hits=0
+
+K 2 S 1027 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=11 lambda-tested=22 exact-square-hits=0
+
+K 2 S 1196 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=9 lambda-tested=18 exact-square-hits=0
+
+K 2 S 1365 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=9 lambda-tested=18 exact-square-hits=0
+
+K 2 S 1534 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=12 lambda-tested=24 exact-square-hits=0
+
+K 2 S 1703 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=11 lambda-tested=22 exact-square-hits=0
+
+K 2 S 1872 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=9 lambda-tested=18 exact-square-hits=0
+
+K 2 S 2041 degX=6 A=2197 rank=2183 soluble=2183 q-tested=26196 pointmask-pass=11 lambda-tested=22 exact-square-hits=0
+

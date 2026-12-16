@@ -1,0 +1,15 @@
+import sympy as s,sys
+t,w,B=s.symbols('t w B',nonzero=True)
+A1=3*t*w**2+6*t**5*w+2*t**3*(t**6-B)
+C1=w**3+(B-t**6-3*t**2*w)**2-2
+D=s.expand(A1**2-4*B*C1)
+H=3*t*w**2+(6*t**5-2*B/(3*t))*w+2*t**9-20*B*t**3/3-2*B**2/(27*t**3)
+R=s.factor(D-H**2)
+print('H',H)
+print('R',R)
+print('R by w',s.Poly(s.expand(R),w))
+print('identity',s.simplify(D-H**2-R))
+print('factor',s.factor(t**24+540*t**12-108))
+print('D coeff w',s.Poly(D,w))
+print('R t powers',sorted({int(term.as_powers_dict().get(t,0)) for term in s.Add.make_args(s.expand(R))}))
+print('versions',sys.version,s.__version__)

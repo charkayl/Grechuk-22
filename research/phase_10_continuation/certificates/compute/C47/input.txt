@@ -1,0 +1,7 @@
+T=a+b sqrt(2)
+P=(4T^4,4T^3,sqrt(2)-8T^6)
+P=P0+sqrt(2) R
+A=Rx³+Ry²Rz
+B=3P0x Rx²+P0z Ry²+2P0y RyRz+Rz²
+P*=P0-(B/A)R
+Surface x³+y²z+z²=2

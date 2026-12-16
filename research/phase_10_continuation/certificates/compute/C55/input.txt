@@ -1,0 +1,5 @@
+P=5t⁴+380t³−240t²−1600t−256
+h(T)=(T+147·62208)²−21600·62208²
+p=P(t), f=f8(t,1) from C54
+g=((f+3t f')p−6t f p')/5
+R3 and R5 from C54, common homogeneous degree 9 and 25 respectively

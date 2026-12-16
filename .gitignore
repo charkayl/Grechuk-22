@@ -1,0 +1,14 @@
+.venv/
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.exe
+*.dll
+*.log
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/

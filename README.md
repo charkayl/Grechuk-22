@@ -1,0 +1,67 @@
+# Grechuk-22
+
+**Status: Open — Partial Results Only**
+
+[简体中文](README.zh-CN.md) · [Results and assumptions](docs/main_results.md) · [Proof dependencies](docs/theorem_dependency.md) · [Reproduction](verification/README.md) · [Open questions](docs/open_problems.md)
+
+Does the surface
+
+$$
+S\colon z^2+y^2z+x^3-2=0
+$$
+
+have finitely or infinitely many points in $\mathbb Z^3$?
+
+Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 16 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
+
+## What the archive establishes within its stated hypotheses
+
+For each fixed $x$, set $u=-z$ and $v=z+y^2$. Then $uv=x^3-2$ and $u+v=y^2$. Each fibre is finite. Infinitude requires a square sum for unboundedly many distinct $x$. The [Lean file](research/phase_01/Proof.lean) uses an equivalent signed factor convention.
+
+| Result | Scope and evidence |
+|---|---|
+| [Sextics](research/phase_04/Mathematical_Signoff.md) and [nonics](research/phase_06/Global_Nonic_Obstruction.md) | Computer-assisted arguments exclude infinitely many integral points on **each fixed** geometrically integral curve over $\mathbb Q$ of projective degree six or nine in this surface. |
+| [Fixed extra relations, VI.9](research/phase_06/Proven_Lemmas.md) | Each polynomial of degree at most three whose restriction to $S$ is nonzero cuts out only finitely many integral points. This gives no uniform bound as the polynomial varies. |
+| [Restricted dynamics, VII.9](research/phase_07/All_Multipliers.md) | The union of points visited by the specified two-fibre multiplication paths with integral endpoints and a nontrivial multiplication is finite. The [four-fibre result](research/phase_08/Four_Fiber_Dynamics.md) bounds distinct endpoints by height. |
+| [Counting, IX.5](research/phase_09/Integral_Point_Counting.md) | With $R(x)$ counting ordered pairs $(y,z)$, the manuscript proves $\sum_{\lvert x\rvert\le N}R(x)^k\ll_k N$ for fixed real $k\ge1$. [X.95](research/phase_10_continuation/proofs/Primitive_Six_Terms.md) obtains $O_{k,\epsilon}(N^{3/4+\epsilon})$ **conditional here on the stated six-term input**. |
+| [Square detector, 14X.19](research/phase_10/Full_Spectrum.md) | A nonnegative series diverges exactly when the solution set is infinite. Its convergence remains undecided. |
+| [Finite sample, IX.24](research/phase_09/certificates/lead/verify_fibers.json) | For $\lvert x\rvert\le5000$ there are 158 ordered triples in 40 symmetry orbits. The [project definition](research/phase_09/Primitive_Integral_Points.md) classifies 148 as primitive and 10 as generated. |
+
+The fixed-curve results leave open an infinite set spread over many curves. Upper bounds alone give no unbounded lower bound. [Evidence levels and caveats](docs/main_results.md) distinguish written proofs, internal checks, conditional arguments, finite certificates, experiments and unfinished directions.
+
+## Research record
+
+The source manuscripts and internal reports are predominantly in Chinese. Historical status statements are dated. The [reading guide](docs/research_overview.md) links their proofs and reviews.
+
+| Phase | Focus |
+|---|---|
+| [I](research/phase_01/Theorem_Register.md) · [Pell audit](research/pell_audit/AuditReport.md) | Factorization, graphs, parameter curves and selected Lean proofs |
+| [II](research/phase_02/Proven_Lemmas.md) · [joint audit](research/cross_stage/Unified_Theorem_Register.md) | Picard group, sections, fixed planes and local obstructions |
+| [III](research/phase_03/Proven_Lemmas.md) | Sextic symmetry and local seed restrictions |
+| [IV](research/phase_04/Proven_Lemmas.md) | Sextic exclusion and quadratic sections |
+| [V](research/phase_05/Proven_Lemmas.md) | Fixed multipliers and the remaining nonic type |
+| [VI](research/phase_06/Proven_Lemmas.md) | Nonic exclusion and cubic sections |
+| [VII](research/phase_07/Proven_Lemmas.md) | Variable multipliers and the two-pole type $(5,6,3)$ |
+| [VIII](research/phase_08/Proven_Lemmas.md) | Four-fibre endpoints and rational predecessors |
+| [IX](research/phase_09/Proven_Lemmas.md) | Moments and primitive points |
+| [X, 14 December](research/phase_10/Proven_Lemmas.md) | Square detection and the frequency sum, cited here as 14X |
+| [X, continuation](research/phase_10_continuation/Proven_Lemmas.md) | X.1–139, including small ideals, external height inputs and [local disc bounds](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
+
+## Reproduce and review
+
+Run from the repository root with Python 3.12 and assertions enabled.
+
+```sh
+python -B verification/verify.py quick
+python -B verification/verify.py core
+```
+
+The [verification guide](verification/README.md) covers extended checks, Lean 4.19, dependencies, test scope and omitted computations. [SHA256SUMS](SHA256SUMS) covers the release files. The [result index](data/results.json) and [provenance table](data/provenance.csv) support machine-assisted review.
+
+Priorities include checking the exceptional sets in counting arguments, testing the remaining degree-twelve hypotheses and understanding cancellation in the square detector. See the [roadmap](docs/research_roadmap.md) and [failed approaches](docs/failed_approaches.md). To submit an independent review, identify the exact version, statement and first disputed or verified step using [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Authorship and citation
+
+This is independent AI-assisted research. AI systems participated in derivations, programming, cross-checks and editing. Internal AI reviews are distinct from external peer review. Only specific Lean declarations have kernel checks. No endorsement by Grechuk is implied.
+
+Cite **charkayl, Grechuk-22, v0.1.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.

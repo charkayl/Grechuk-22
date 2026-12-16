@@ -1,0 +1,8 @@
+residual_inf 4.839707879853E-46
+inverse_inf 2.621068204374E+3
+Newton_step_inf 4.936626124812E-48
+Jacobian_Lipschitz 2.110503910083E+4
+contraction 5.531774693926E-28
+self_map_bound 4.936626124812E-48
+y5_abs_lower 8.922414034726E-1
+all exact inequalities passed

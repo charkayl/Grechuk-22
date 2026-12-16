@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sympy": "1.13.3",
+  "family": "X=a(T^5+T^-5)+p; Y=T^6+T^-6+q; Z=c(T^3+T^-3)+r",
+  "ranges": "a,p,q,c,r in [-2,2], a*c != 0",
+  "checked": 2000,
+  "solutions": []
+}

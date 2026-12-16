@@ -1,0 +1,75 @@
+{
+ "counts": {
+  "1-1-1-1-0": {
+   "backchecks": 8,
+   "dim_0": 37,
+   "dim_1": 3,
+   "dim_2": 2,
+   "free": 0,
+   "hits": 1,
+   "orbits": 42,
+   "projective": 31,
+   "raw": 1872,
+   "surviving": 28
+  },
+  "1-1-1-1-1": {
+   "backchecks": 2,
+   "dim_0": 36,
+   "dim_1": 6,
+   "free": 0,
+   "hits": 2,
+   "orbits": 42,
+   "projective": 6,
+   "raw": 2184,
+   "surviving": 6
+  },
+  "1-1-2-2-0": {
+   "backchecks": 0,
+   "dim_0": 39,
+   "dim_1": 3,
+   "free": 6,
+   "hits": 0,
+   "orbits": 42,
+   "projective": 3,
+   "raw": 1872,
+   "surviving": 3
+  },
+  "1-1-2-2-1": {
+   "backchecks": 0,
+   "dim_0": 42,
+   "free": 0,
+   "hits": 0,
+   "orbits": 42,
+   "projective": 0,
+   "raw": 2184,
+   "surviving": 0
+  },
+  "2-1-2-1-0": {
+   "backchecks": 2,
+   "dim_0": 455,
+   "dim_1": 49,
+   "dim_2": 3,
+   "free": 0,
+   "hits": 1,
+   "orbits": 507,
+   "projective": 91,
+   "raw": 24336,
+   "surviving": 85
+  },
+  "2-1-2-2-0": {
+   "backchecks": 0,
+   "dim_0": 501,
+   "dim_1": 6,
+   "free": 0,
+   "hits": 0,
+   "orbits": 507,
+   "projective": 6,
+   "raw": 24336,
+   "surviving": 0
+  }
+ },
+ "hits_hash": "28d37e6f01aa6e164f5228568551d22642189e4f244720464989b185d4056fa7",
+ "input": "low",
+ "rows_hash": "adfa2ad19ad671ee323874fbed4c678d9b4ae39097e21e2f55cbcbc79c537a14",
+ "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

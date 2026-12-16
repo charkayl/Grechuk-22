@@ -1,0 +1,11 @@
+FIELD F_7; inverse(4)=2
+case (2,1): pairs=588; square_hits=0
+case (4,1): pairs=28812; square_hits=0
+case (4,2): pairs=201684; square_hits=0
+case (6,2): pairs=100842; allowed_leading_x=[3, 5, 6]; square_hits=0
+candidate 1: P=[3, 5, 1, 6] Q=[5, 1, 1] L=[2, 3, 4, 3, 1] W=(0, 2, 0, 3, 0, 4, 0, 3, 0, 1)
+  tangent_rank=7; pivots=[0, 1, 2, 3, 4, 5, 6]; minor_rows=(0, 1, 2, 3, 4, 5, 6); determinant_mod7=5
+  tangent_matrix_rows= [[6, 0, 1, 4, 0, 0, 0], [6, 6, 2, 6, 4, 0, 0], [2, 6, 1, 1, 6, 4, 0], [5, 2, 4, 6, 1, 6, 4], [1, 5, 3, 2, 6, 1, 6], [1, 1, 4, 0, 2, 6, 1], [3, 1, 6, 0, 0, 2, 6], [0, 3, 0, 0, 0, 0, 2]]
+candidate 2: P=[6, 6, 3, 6] Q=[2, 4, 1] L=[0, 6, 3, 0, 1] W=(0, 0, 0, 6, 0, 3, 0, 0, 0, 1)
+  tangent_rank=7; pivots=[0, 1, 2, 3, 4, 5, 6]; minor_rows=(0, 1, 2, 3, 4, 5, 6); determinant_mod7=2
+  tangent_matrix_rows= [[3, 0, 6, 0, 0, 0, 0], [6, 3, 1, 5, 0, 0, 0], [6, 6, 4, 6, 5, 0, 0], [2, 6, 0, 0, 6, 5, 0], [5, 2, 2, 2, 0, 6, 5], [3, 5, 2, 0, 2, 0, 6], [3, 3, 6, 0, 0, 2, 0], [0, 3, 0, 0, 0, 0, 2]]

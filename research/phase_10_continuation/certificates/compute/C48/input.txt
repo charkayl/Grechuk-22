@@ -1,0 +1,9 @@
+theta²=2, alpha=(1+s theta)/d
+x0+theta p=(1+s theta)^4
+C+theta q=theta(1+s theta)^3
+z0=constant part of -(1+s theta)^6
+R=Cq³-p³
+V=(C²-z0)q²-3x0p²
+A0=q²d⁶-R, B0=d¹²-V, lambda=-B0/A0
+s integer -10000..10000, d positive odd divisor of |2s²-1|
+lambda integer, d⁶ divides lambda²-2

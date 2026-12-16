@@ -1,0 +1,21 @@
+{
+  "metadata": "Grouped passing records; q_zero is NA for quadratic family.",
+  "quartic": [
+    {
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "q_zero": true,
+      "Y_takes_nonzero_square": true,
+      "count": 96
+    }
+  ],
+  "quadratic": [
+    {
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "q_zero": "NA",
+      "Y_takes_nonzero_square": true,
+      "count": 36
+    }
+  ]
+}

@@ -1,0 +1,1640 @@
+{
+  "seed_unverified_failed_classes": 6,
+  "reused_preverified_failed_classes": 5,
+  "reused_classes": [
+    {
+      "key": [
+        "-7",
+        "8",
+        "-69"
+      ],
+      "representative": {
+        "x": -7,
+        "y_abs": 8,
+        "u": -5,
+        "v": 69,
+        "z": 5,
+        "zprime": -69,
+        "g": 1,
+        "a": -5,
+        "b": 69,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 345,
+          "factorization": [
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              23,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "1026",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  19,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 1026,
+            "B": 19,
+            "B_primes": [
+              19
+            ],
+            "B12": 2213314919066161,
+            "rhs": 244500386778477791923484385475559424,
+            "success": false
+          },
+          {
+            "kind": "z",
+            "D": "-23",
+            "D_factorization": {
+              "numerator": [
+                [
+                  23,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 343,
+            "B": 23,
+            "B_primes": [
+              23
+            ],
+            "B12": 21914624432020321,
+            "rhs": 9135237196144664244713375838240768,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-4759",
+            "D_factorization": {
+              "numerator": [
+                [
+                  4759,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 4759,
+            "B": 4759,
+            "B_primes": [
+              4759
+            ],
+            "B12": 134954837806619007743956422072950182872624481,
+            "rhs": 24399705389337671399960165905801936896,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      },
+      "source": "final/bfs_audit.json"
+    },
+    {
+      "key": [
+        "-2",
+        "3",
+        "-10"
+      ],
+      "representative": {
+        "x": -2,
+        "y_abs": 3,
+        "u": -1,
+        "v": 10,
+        "z": 1,
+        "zprime": -10,
+        "g": 1,
+        "a": -1,
+        "b": 10,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 10,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "89/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  89,
+                  1
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 89,
+            "B": 89,
+            "B_primes": [
+              89
+            ],
+            "B12": 246990403565262140303521,
+            "rhs": 159590666354284210775293119430656,
+            "success": false
+          },
+          {
+            "kind": "z",
+            "D": "1",
+            "D_factorization": {
+              "numerator": [],
+              "denominator": []
+            },
+            "H": 8,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 115906403222543850746557759488,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-98",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 49,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 26633344595173948235315964542976,
+            "success": false
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      },
+      "source": "final/bfs_audit.json"
+    },
+    {
+      "key": [
+        "0",
+        "1",
+        "-2"
+      ],
+      "representative": {
+        "x": 0,
+        "y_abs": 1,
+        "u": -1,
+        "v": 2,
+        "z": 1,
+        "zprime": -2,
+        "g": 1,
+        "a": -1,
+        "b": 2,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 2,
+          "factorization": [
+            [
+              2,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "9/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  3,
+                  2
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 1,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 226379693794030958489370624,
+            "success": false
+          },
+          {
+            "kind": "z",
+            "D": "1",
+            "D_factorization": {
+              "numerator": [],
+              "denominator": []
+            },
+            "H": 1,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 226379693794030958489370624,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-2",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 1,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 226379693794030958489370624,
+            "success": false
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      },
+      "source": "final/bfs_audit.json"
+    },
+    {
+      "key": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "representative": {
+        "x": 1,
+        "y_abs": 0,
+        "u": -1,
+        "v": 1,
+        "z": 1,
+        "zprime": -1,
+        "g": 1,
+        "a": -1,
+        "b": 1,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": false,
+          "abs_ab": 1,
+          "factorization": [],
+          "no_p_ge5_fourth_power": false
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "2",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 2,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 1811037550352247667914964992,
+            "success": false
+          },
+          {
+            "kind": "z",
+            "D": "1",
+            "D_factorization": {
+              "numerator": [],
+              "denominator": []
+            },
+            "H": 1,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 226379693794030958489370624,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "1",
+            "D_factorization": {
+              "numerator": [],
+              "denominator": []
+            },
+            "H": 1,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 226379693794030958489370624,
+            "success": false
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 2
+      },
+      "source": "final/bfs_audit.json"
+    },
+    {
+      "key": [
+        "8",
+        "7",
+        "-34"
+      ],
+      "representative": {
+        "x": 8,
+        "y_abs": 7,
+        "u": 15,
+        "v": 34,
+        "z": -15,
+        "zprime": -34,
+        "g": 1,
+        "a": 15,
+        "b": 34,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 510,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              17,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "2409/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  73,
+                  1
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 2409,
+            "B": 2409,
+            "B_primes": [
+              3,
+              11,
+              73
+            ],
+            "B12": 38198085807690594372497672275872750435681,
+            "rhs": 3164811646655749119524886165319581696,
+            "success": true
+          },
+          {
+            "kind": "z",
+            "D": "-223",
+            "D_factorization": {
+              "numerator": [
+                [
+                  223,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 512,
+            "B": 223,
+            "B_primes": [
+              223
+            ],
+            "B12": 15123710539293666054338805121,
+            "rhs": 30384168166370535210105637303222272,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-1154",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  577,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 577,
+            "B": 577,
+            "B_primes": [
+              577
+            ],
+            "B12": 1361788799550131972374553991985921,
+            "rhs": 43487546648363242328829727019630592,
+            "success": false
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      },
+      "source": "final/bfs_audit.json"
+    }
+  ],
+  "visited_new_or_unverified_classes": [
+    {
+      "key": [
+        "-199",
+        "308",
+        "-94947"
+      ],
+      "point": [
+        "-199",
+        "308",
+        "-94947"
+      ],
+      "level": 0,
+      "path": [],
+      "incoming_edge_count": 0,
+      "incoming_edges": []
+    },
+    {
+      "key": [
+        "-94",
+        "221",
+        "-48858"
+      ],
+      "point": [
+        "-94",
+        "221",
+        "-48858"
+      ],
+      "level": 0,
+      "path": [],
+      "incoming_edge_count": 0,
+      "incoming_edges": []
+    },
+    {
+      "key": [
+        "20",
+        "17",
+        "-258"
+      ],
+      "point": [
+        "20",
+        "17",
+        "-258"
+      ],
+      "level": 0,
+      "path": [],
+      "incoming_edge_count": 0,
+      "incoming_edges": []
+    },
+    {
+      "key": [
+        "26",
+        "19",
+        "-303"
+      ],
+      "point": [
+        "26",
+        "19",
+        "-303"
+      ],
+      "level": 0,
+      "path": [],
+      "incoming_edge_count": 0,
+      "incoming_edges": []
+    },
+    {
+      "key": [
+        "578",
+        "1019",
+        "-1038175"
+      ],
+      "point": [
+        "578",
+        "1019",
+        "-1038175"
+      ],
+      "level": 0,
+      "path": [],
+      "incoming_edge_count": 0,
+      "incoming_edges": []
+    },
+    {
+      "key": [
+        "2153",
+        "2572",
+        "-6613675"
+      ],
+      "point": [
+        "2153",
+        "2572",
+        "-6613675"
+      ],
+      "level": 0,
+      "path": [],
+      "incoming_edge_count": 0,
+      "incoming_edges": []
+    }
+  ],
+  "new_class_count": 0,
+  "steps": [],
+  "reached_known_40_class_count": 0,
+  "nonintegral_predecessors": [],
+  "interrupted": null,
+  "within_time_limit": true,
+  "elapsed_seconds": 6.8082710999879055,
+  "seed_representatives": [
+    {
+      "key": [
+        "-199",
+        "308",
+        "-94947"
+      ],
+      "representative": {
+        "x": -199,
+        "y_abs": 308,
+        "u": -83,
+        "v": 94947,
+        "z": 83,
+        "zprime": -94947,
+        "g": 1,
+        "a": -83,
+        "b": 94947,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 7880601,
+          "factorization": [
+            [
+              3,
+              1
+            ],
+            [
+              83,
+              1
+            ],
+            [
+              31649,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "2249794626",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  107,
+                  1
+                ],
+                [
+                  347,
+                  1
+                ],
+                [
+                  10099,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 2249794626,
+            "B": 1124897313,
+            "B_primes": [
+              3,
+              107,
+              347,
+              10099
+            ],
+            "B12": 4105391253796630986480230432754355831128700068800863345182686990372765717272337422717773776147775327081783681,
+            "rhs": 2577900159179189511777952583576247594082144467365658624,
+            "success": true
+          },
+          {
+            "kind": "z",
+            "D": "-6887",
+            "D_factorization": {
+              "numerator": [
+                [
+                  71,
+                  1
+                ],
+                [
+                  97,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 7880599,
+            "B": 6887,
+            "B_primes": [
+              71,
+              97
+            ],
+            "B12": 11385733015952310082515589208087998115857598881,
+            "rhs": 110793722905338739299380923033057344569607192576,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-9014932807",
+            "D_factorization": {
+              "numerator": [
+                [
+                  47,
+                  1
+                ],
+                [
+                  191807081,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 9014932807,
+            "B": 9014932807,
+            "B_primes": [
+              47,
+              191807081
+            ],
+            "B12": 288104424931863451751119764916359455775069916837569131552653421911723839999244288721517851180382493902175116974690292001,
+            "rhs": 165853618171981849759445776236244020590359994913817362432,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      }
+    },
+    {
+      "key": [
+        "-94",
+        "221",
+        "-48858"
+      ],
+      "representative": {
+        "x": -94,
+        "y_abs": 221,
+        "u": -17,
+        "v": 48858,
+        "z": 17,
+        "zprime": -48858,
+        "g": 17,
+        "a": -1,
+        "b": 2874,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 2874,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              479,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "2385443289/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  571,
+                  1
+                ],
+                [
+                  1392553,
+                  1
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 2385443289,
+            "B": 2385443289,
+            "B_primes": [
+              3,
+              571,
+              1392553
+            ],
+            "B12": 33949169482904343602954782118350186160863649113520536716607654824857717667798693920554925783015388657486772841121,
+            "rhs": 3072874027676965029175180264057699056799922031276589056,
+            "success": true
+          },
+          {
+            "kind": "z",
+            "D": "-287",
+            "D_factorization": {
+              "numerator": [
+                [
+                  7,
+                  1
+                ],
+                [
+                  41,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 830584,
+            "B": 287,
+            "B_primes": [
+              7,
+              41
+            ],
+            "B12": 312307749504346137016129649281,
+            "rhs": 129714387874085577289207752407297179093303296,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-2387104162",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  1193552081,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 1193552081,
+            "B": 1193552081,
+            "B_primes": [
+              1193552081
+            ],
+            "B12": 8357886938157485675726610049353654216619768083810833435629150648109401178429161412515274258970733989173607361,
+            "rhs": 384912124322657234320733835383393016175899307287773184,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      }
+    },
+    {
+      "key": [
+        "20",
+        "17",
+        "-258"
+      ],
+      "representative": {
+        "x": 20,
+        "y_abs": 17,
+        "u": 31,
+        "v": 258,
+        "z": -31,
+        "zprime": -258,
+        "g": 1,
+        "a": 31,
+        "b": 258,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 7998,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              43,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "83529/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  3,
+                  2
+                ],
+                [
+                  9281,
+                  1
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 83529,
+            "B": 9281,
+            "B_primes": [
+              9281
+            ],
+            "B12": 408448468570562189691268903308194763484478165761,
+            "rhs": 131931747368017879654167602049402311540736,
+            "success": true
+          },
+          {
+            "kind": "z",
+            "D": "-959",
+            "D_factorization": {
+              "numerator": [
+                [
+                  7,
+                  1
+                ],
+                [
+                  137,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 8000,
+            "B": 959,
+            "B_primes": [
+              7,
+              137
+            ],
+            "B12": 605094612316135047225803343850894081,
+            "rhs": 115906403222543850746557759488000000000,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-66562",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  23,
+                  1
+                ],
+                [
+                  1447,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 33281,
+            "B": 33281,
+            "B_primes": [
+              23,
+              1447
+            ],
+            "B12": 1846530160494742325161722643979450208332789642389493761,
+            "rhs": 8345004391485836260738910432170642243584,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      }
+    },
+    {
+      "key": [
+        "26",
+        "19",
+        "-303"
+      ],
+      "representative": {
+        "x": 26,
+        "y_abs": 19,
+        "u": 58,
+        "v": 303,
+        "z": -58,
+        "zprime": -303,
+        "g": 1,
+        "a": 58,
+        "b": 303,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 17574,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              101,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "130329/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  1609,
+                  1
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 130329,
+            "B": 1609,
+            "B_primes": [
+              1609
+            ],
+            "B12": 301073498535616654257972824490846989281,
+            "rhs": 501141832923681314113721808166115749134336,
+            "success": false
+          },
+          {
+            "kind": "z",
+            "D": "-3362",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  41,
+                  2
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 8788,
+            "B": 1,
+            "B_primes": [],
+            "B12": 1,
+            "rhs": 153641172537518930588359667799847600128,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-91807",
+            "D_factorization": {
+              "numerator": [
+                [
+                  91807,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 91807,
+            "B": 91807,
+            "B_primes": [
+              91807
+            ],
+            "B12": 358516834263684355692128978517837047247038871940293523536001,
+            "rhs": 175172067716111077040561211708182397714432,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      }
+    },
+    {
+      "key": [
+        "578",
+        "1019",
+        "-1038175"
+      ],
+      "representative": {
+        "x": 578,
+        "y_abs": 1019,
+        "u": 186,
+        "v": 1038175,
+        "z": -186,
+        "zprime": -1038175,
+        "g": 1,
+        "a": 186,
+        "b": 1038175,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 193100550,
+          "factorization": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              31,
+              1
+            ],
+            [
+              131,
+              1
+            ],
+            [
+              317,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "1078193566329/4",
+            "D_factorization": {
+              "numerator": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  9137,
+                  1
+                ],
+                [
+                  3575849,
+                  1
+                ]
+              ],
+              "denominator": [
+                [
+                  2,
+                  2
+                ]
+              ]
+            },
+            "H": 1078193566329,
+            "B": 1078193566329,
+            "B_primes": [
+              3,
+              11,
+              9137,
+              3575849
+            ],
+            "B12": 2468089090470227114581704103874225609709990960378056853530835094261488685436683318473968904055854368640947251725600939294297645810039578484561441,
+            "rhs": 283744646453477971323820284993403918041191100766230334811406336,
+            "success": true
+          },
+          {
+            "kind": "z",
+            "D": "-34594",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  353,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 96550276,
+            "B": 353,
+            "B_primes": [
+              353
+            ],
+            "B12": 3743660564739813658463646963841,
+            "rhs": 203750192131756110429782166361695892846877998055424,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-1077807330623",
+            "D_factorization": {
+              "numerator": [
+                [
+                  103,
+                  1
+                ],
+                [
+                  23633,
+                  1
+                ],
+                [
+                  442777,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 1077807330623,
+            "B": 1077807330623,
+            "B_primes": [
+              103,
+              23633,
+              442777
+            ],
+            "B12": 2457500399381036399989484621558456092529016874918385172804800888998941571356451201592924815028720995131175366945651472134781888298022530155454721,
+            "rhs": 283439822542629755852160206227058605107396373137340090451755008,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      }
+    },
+    {
+      "key": [
+        "2153",
+        "2572",
+        "-6613675"
+      ],
+      "representative": {
+        "x": 2153,
+        "y_abs": 2572,
+        "u": 1509,
+        "v": 6613675,
+        "z": -1509,
+        "zprime": -6613675,
+        "g": 1,
+        "a": 1509,
+        "b": 6613675,
+        "x_criterion": {
+          "requires_y_nonzero": true,
+          "y_nonzero": true,
+          "abs_ab": 9980035575,
+          "factorization": [
+            [
+              3,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              137,
+              1
+            ],
+            [
+              503,
+              1
+            ],
+            [
+              1931,
+              1
+            ]
+          ],
+          "no_p_ge5_fourth_power": true
+        },
+        "fiber_criteria": [
+          {
+            "kind": "y",
+            "D": "10940164838466",
+            "D_factorization": {
+              "numerator": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  1823360806411,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 10940164838466,
+            "B": 5470082419233,
+            "B_primes": [
+              3,
+              1823360806411
+            ],
+            "B12": 717672723225859253144631062138796494192697826964808282089050524365084636627277112657173117901539200776422545869222546108479616070053115911291689418981761,
+            "rhs": 296421066289411600126248705700058198343655552778663234287177826304,
+            "success": true
+          },
+          {
+            "kind": "z",
+            "D": "-2277079",
+            "D_factorization": {
+              "numerator": [
+                [
+                  7,
+                  2
+                ],
+                [
+                  46471,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 9980035577,
+            "B": 46471,
+            "B_primes": [
+              46471
+            ],
+            "B12": 101434155288841239847526448152850861638764709283761387041,
+            "rhs": 225026536903215674165283084652875321341265993881817710592,
+            "success": false
+          },
+          {
+            "kind": "zprime",
+            "D": "-43740697005623",
+            "D_factorization": {
+              "numerator": [
+                [
+                  990809,
+                  1
+                ],
+                [
+                  44146447,
+                  1
+                ]
+              ],
+              "denominator": []
+            },
+            "H": 43740697005623,
+            "B": 43740697005623,
+            "B_primes": [
+              990809,
+              44146447
+            ],
+            "B12": 49048800445358893797256526952868619948622022332296891059643414272903730864252867495284707187593275206204569148720451014508059622635411950801771184728109219190154721,
+            "rhs": 18944998088685031916229971058700242058093420239791750402289338155008,
+            "success": true
+          }
+        ],
+        "all_four_success": false,
+        "actual_point_count_in_basic_symmetry_orbit": 4
+      }
+    }
+  ],
+  "known_40_class_count": 40,
+  "verified_bfs_class_count": 6,
+  "primitive_report_example_audit": [
+    {
+      "decompositions_product_check": true,
+      "point": [
+        301,
+        330,
+        -108649
+      ],
+      "zprime": -251,
+      "A": 27270899,
+      "u": 108649,
+      "v": 251,
+      "D": [
+        "2964802502",
+        "-11804605199",
+        "-62999"
+      ],
+      "factor_u_v": [
+        [
+          [
+            108649,
+            1
+          ]
+        ],
+        [
+          [
+            251,
+            1
+          ]
+        ]
+      ],
+      "factor_D": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3833,
+            1
+          ],
+          [
+            386747,
+            1
+          ]
+        ],
+        [
+          [
+            11804605199,
+            1
+          ]
+        ],
+        [
+          [
+            73,
+            1
+          ],
+          [
+            863,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "decompositions_product_check": true,
+      "point": [
+        301,
+        330,
+        -251
+      ],
+      "zprime": -108649,
+      "A": 27270899,
+      "u": 251,
+      "v": 108649,
+      "D": [
+        "2964802502",
+        "-62999",
+        "-11804605199"
+      ],
+      "factor_u_v": [
+        [
+          [
+            251,
+            1
+          ]
+        ],
+        [
+          [
+            108649,
+            1
+          ]
+        ]
+      ],
+      "factor_D": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3833,
+            1
+          ],
+          [
+            386747,
+            1
+          ]
+        ],
+        [
+          [
+            73,
+            1
+          ],
+          [
+            863,
+            1
+          ]
+        ],
+        [
+          [
+            11804605199,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "decompositions_product_check": true,
+      "point": [
+        -3675,
+        1162,
+        35809
+      ],
+      "zprime": -1386053,
+      "A": -49633171877,
+      "u": -35809,
+      "v": 1386053,
+      "D": [
+        "455789714886",
+        "-1282284479",
+        "-1921142918807"
+      ],
+      "factor_u_v": [
+        [
+          [
+            35809,
+            1
+          ]
+        ],
+        [
+          [
+            1386053,
+            1
+          ]
+        ]
+      ],
+      "factor_D": [
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            2301968257,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            26169071,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            2
+          ],
+          [
+            39206998343,
+            1
+          ]
+        ]
+      ]
+    }
+  ],
+  "inputs": {
+    "predecessors_path": "predecessors.py",
+    "predecessors_sha256": "24009a9ac499dab8b863158810d173f695ae030acbf8a2aaceb862ed7531bbed",
+    "results_path": "results.json",
+    "results_sha256": "58bcfe35196a914adc4f60ba97bb7730ea847db9e04b95f2f2e2ee425e913052",
+    "bfs_path": "bfs_audit.json",
+    "bfs_sha256": "697052bb81a235f1c673e176b06c5df6889fe1067fa260f56eb7490aaccc1993"
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "scope": "only the 11 failed primitive symmetry classes; no x expansion; existing bfs closure reused"
+}

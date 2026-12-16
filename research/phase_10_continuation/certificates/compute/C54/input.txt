@@ -1,0 +1,5 @@
+E: Y²=X³+D, D != 0
+s=X³/D=a/b
+s_n=X([n]P)³/D
+P5(a,b)=32(a+b)²(a²+20ab−8b²)−27a(a+4b)³
+c=a+4b, x0=ac²lambda

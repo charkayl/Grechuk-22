@@ -1,0 +1,3 @@
+PASS (2T+1)^2, T^2+2 nonsquare and 1404 binomial squares
+CASE 8,9,6 s-count=15 b-count=2197 A=32955 no-root-D=32766 solved-linear=32746 q-tested=66408888 pointmask-pass=34601 lambda-tested=71258 exact-square-hits=0
+CASE 6,6,6 s-count=15 b-count=2197 A=32955 no-root-D=32766 solved-linear=32746 q-tested=392952 pointmask-pass=861 lambda-tested=1830 exact-square-hits=0

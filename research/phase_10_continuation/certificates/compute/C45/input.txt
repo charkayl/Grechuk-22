@@ -1,0 +1,4 @@
+q,w rational variables
+F=(-1+40q+32q²)w³+12(1-8q)w+16(2q-1)
+S=27w⁶-144w⁴+72w³+144w²-96w+16
+Search height max(|numerator w|,denominator w)<=3000, denominator positive, coprime.

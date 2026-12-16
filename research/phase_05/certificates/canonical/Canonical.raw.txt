@@ -1,0 +1,45 @@
+Input: four HIT rows from NormNine.log; F=x^3+y^2*z+z^2-2; P=13
+HIT 1 s= 1 scale a=s/y4= 7 r= 5 lead x6,y4,z9= 1 5 8 z8= 0
+  X= [2, 6, 1, 7, 7, 7, 1, 0]
+  Y= [5, 11, 7, 6, 5]
+  Z= [9, 1, 12, 7, 3, 5, 11, 5, 0, 8]
+HIT 2 s= 12 scale a=s/y4= 4 r= 1 lead x6,y4,z9= 12 1 1 z8= 0
+  X= [2, 9, 12, 9, 7, 4, 12, 0]
+  Y= [1, 2, 9, 6, 1]
+  Z= [4, 5, 12, 4, 10, 12, 11, 1, 0, 1]
+HIT 3 s= 1 scale a=s/y4= 7 r= 5 lead x6,y4,z9= 1 5 8 z8= 0
+  X= [6, 9, 10, 4, 7, 7, 1, 0]
+  Y= [1, 2, 7, 6, 5]
+  Z= [8, 9, 12, 10, 11, 6, 1, 5, 0, 8]
+HIT 4 s= 12 scale a=s/y4= 4 r= 1 lead x6,y4,z9= 12 1 1 z8= 0
+  X= [6, 7, 3, 7, 7, 4, 12, 0]
+  Y= [8, 11, 9, 6, 1]
+  Z= [5, 6, 12, 2, 2, 4, 1, 1, 0, 1]
+JAC 1 r= 5 det mod13= 11 rank= 18
+LIFT 1 r_integer= 5 modulus= 815730721 all T^0..17 residuals zero= True
+  X= [802897318, 269417219, 166968790, 560135700, 618237341, 543820479, -25]
+  Y= [616373672, 377928393, 153380910, 90636747, 5]
+  Z= [61357162, 44143828, 700734696, 68541961, 441015331, 697969381, 18636057, 348241015, 0, 125]
+  residual_mod= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+JAC 2 r= 1 det mod13= 11 rank= 18
+LIFT 2 r_integer= 1 modulus= 815730721 all T^0..17 residuals zero= True
+  X= [768482678, 721581337, 739076168, 28447597, 348912415, 271910240, -1]
+  Y= [789292219, 184155233, 118110365, 90636747, 1]
+  Z= [768183615, 186975547, 158774160, 39642048, 589031076, 773094529, 814454223, 473635592, 0, 1]
+  residual_mod= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+JAC 3 r= 5 det mod13= 11 rank= 18
+LIFT 3 r_integer= 5 modulus= 815730721 all T^0..17 residuals zero= True
+  X= [452112407, 436670932, 565142003, 269371275, 618237341, 543820479, -25]
+  Y= [71870371, 316474563, 153380910, 90636747, 5]
+  Z= [532572399, 594693940, 396449949, 699365573, 486576010, 742755383, 160042442, 348241015, 0, 125]
+  residual_mod= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+JAC 4 r= 1 det mod13= 11 rank= 18
+LIFT 4 r_integer= 1 modulus= 815730721 all T^0..17 residuals zero= True
+  X= [405561097, 92025213, 237727870, 283280693, 348912415, 271910240, -1]
+  Y= [647699060, 82670534, 118110365, 90636747, 1]
+  Z= [775996330, 735703260, 250999774, 774930405, 380503658, 747162680, 432204579, 473635592, 0, 1]
+  residual_mod= [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+SYM 1 F(y->-y)= True canonical r after= 8 F(Vieta)= True canonical r after= 5 F(x->3x)= True canonical r after= 6
+SYM 2 F(y->-y)= True canonical r after= 12 F(Vieta)= True canonical r after= 1 F(x->3x)= True canonical r after= 9
+SYM 3 F(y->-y)= True canonical r after= 8 F(Vieta)= True canonical r after= 5 F(x->3x)= True canonical r after= 6
+SYM 4 F(y->-y)= True canonical r after= 12 F(Vieta)= True canonical r after= 1 F(x->3x)= True canonical r after= 9

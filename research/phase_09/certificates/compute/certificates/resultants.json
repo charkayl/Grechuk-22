@@ -1,0 +1,11 @@
+{
+  "resultant_a": "-512*b**4",
+  "resultant_b": "-512*a**4",
+  "gcd": "1",
+  "bezout_identity": "2*a**2 + 6*a*b",
+  "groebner": "GroebnerBasis([a**2 - b**2, 3*a*b + b**2, b**3], a, b, domain='ZZ', order='lex')",
+  "mod2_F": "a**2 + b**2",
+  "mod2_G": "a**2 + b**2",
+  "mod3_F": "a**2",
+  "mod3_G": "-b**2"
+}

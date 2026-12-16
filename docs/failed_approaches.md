@@ -1,0 +1,12 @@
+# What earlier approaches leave open
+
+| Attempt | Limitation established in the archive | Where to inspect |
+|---|---|---|
+| Parametrize a rational curve through a known point | A singular integral image may lack a rational preimage on the normalization. A mod-13 obstruction survives in the contact family. | [II constructions](../research/phase_02/Candidate_Constructions.md) and [joint audit](../research/cross_stage/Contradictions_and_Gaps.md) |
+| Raise the height cutoff on symmetric sextics | The original search concerned bounded parameters. The subsequent argument excludes infinite integral orbits on fixed sextic images regardless of parameter height. | [I](../research/phase_01/PellCritical.md) and [IV](../research/phase_04/Mathematical_Signoff.md) |
+| Infer a global family from one good local lift | Local existence at one prime can coexist with incompatible symmetry at another. | [V](../research/phase_05/Degree9_Polynomial_Maps.md) and [VI](../research/phase_06/Global_Nonic_Obstruction.md) |
+| Extend the vertical multiplication proof to all four fibres | The local argument depends on the operations. Integral endpoints, integral paths and rational predecessors give different problems. | [VII local examples](../research/phase_07/Integral_Orbit_Candidates.md) and [VIII limitations](../research/phase_08/Failed_Approaches.md) |
+| Descend by strict decrease for every step | Torsion repetitions invalidate a universal strict decrease. | [IX audit](../research/phase_09/Independent_Audit.md) |
+| Count approximate squares or isolate the zero mode | A relaxed interval or a positive term in an oscillatory sum does not force an exact square. | [14X](../research/phase_10/Failed_Approaches.md) and [continuation](../research/phase_10_continuation/Failed_Approaches.md) |
+
+**Corrections worth retaining.** The VI certificate notes describe a replaced C# implementation. Use the archived corrected source. In VII the [review](../research/phase_07/Independent_Audit.md) corrects a local sign and limits the use of a formal-group estimate. In the continuation the [audit index](../research/phase_10_continuation/Independent_Audit.md) records the extra residue-degree hypothesis at X.117 and the boundary correction at X.138. The [C56 erratum](../research/phase_10_continuation/certificates/compute/C56/ERRATA.md) corrects the common exponent in the accompanying derivation to $3n-2d-1$. Earlier formulations should be checked against these records.

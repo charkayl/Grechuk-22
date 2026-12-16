@@ -1,0 +1,11 @@
+# Open questions
+
+**Main question.** Is $A(N)$ unbounded? No proof of either finiteness or infinitude is included. Infinitude is a conjecture in [Grechuk's discussion](https://arxiv.org/html/2612.06358v1#S8).
+
+1. Can the [nonnegative dyadic series](../research/phase_10/Full_Spectrum.md) be shown to diverge, or can the nonzero frequencies be controlled on a sequence of disjoint ranges? A growing zero-mode contribution gives no such bound on its own.
+2. Can the [small-ideal conditions](../research/phase_10_continuation/proofs/Small_Ideals.md) hold for unbounded admissible $x$? The size constraint and coprimality restrictions must hold simultaneously.
+3. Do any remaining degree-twelve or higher images carry infinitely many integral points? See the [degree-twelve record](../research/phase_10_continuation/Degree12_Continuation.md). Distinguish field of definition, birationality, pole orders and existence of a seed on the normalization.
+4. Can one establish infinitude of primitive points or remove the external assumptions in the [matching argument](../research/phase_10_continuation/proofs/Primitive_Matching.md)? The matching alone supplies no new primitive points.
+5. Can the residual range $3^{-3/4}<\lVert J\rVert\le3^{-1/2}$ in [X.139](../research/phase_10_continuation/proofs/Local_Disc_Budget.md) be ruled out in the single-end model? The two-end global step is also unresolved.
+
+[Review priorities](research_roadmap.md) · [Limits of earlier attempts](failed_approaches.md)

@@ -1,0 +1,57 @@
+# Grechuk-22
+
+**Status: Open — Partial Results Only**
+
+**原问题仍然开放，目前只有部分结果。** [English](README.md) · [主要结论与条件](docs/main_results.md) · [证明依赖](docs/theorem_dependency.md) · [复现说明](verification/README.md)
+
+丢番图方程
+
+$$
+z^2+y^2z+x^3-2=0,\qquad (x,y,z)\in\mathbb Z^3
+$$
+
+的整数解有穷还是无穷？
+
+Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 16 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
+
+## 已推进到哪里
+
+令 $u=-z,\ v=z+y^2$，则 $uv=x^3-2,\ u+v=y^2$。每个固定 $x$ 只有有限个候选。要证明无穷性，必须在无穷多个不同的 $x$ 上使因子和恰为平方。[Lean 中的等价表述](research/phase_01/Proof.lean)采用另一套因子符号。
+
+- [六次排除](research/phase_04/Mathematical_Signoff.md)和[九次排除](research/phase_06/Global_Nonic_Obstruction.md)均为计算辅助证明，适用于有理定义、几何整的固定射影曲线和原仿射坐标。[VI.9](research/phase_06/Proven_Lemmas.md)进一步排除每个固定的、在曲面上不恒为零的总次数至多三的附加关系承载无穷整点。不同关系的并集仍可能无穷。
+- [VII.9](research/phase_07/All_Multipliers.md)处理只用指定两类纤维、首尾为整点且含非平凡倍乘的路径。[VIII.12](research/phase_08/Four_Fiber_Dynamics.md)给出四纤维的不同整终点计数上界。
+- 以 $R(x)$ 计有序整数对 $(y,z)$，[IX.5](research/phase_09/Integral_Point_Counting.md)给出固定实数 $k\ge1$ 时的线性矩上界。[X.95](research/phase_10_continuation/proofs/Primitive_Six_Terms.md)在指定六项外部输入下改进为 $O_{k,\epsilon}(N^{3/4+\epsilon})$。这些上界不能证明整点无限或有限。
+- [14X.19](research/phase_10/Full_Spectrum.md)给出等价的非负级数判据，敛散性未定。[IX.24 的有限证书](research/phase_09/certificates/lead/verify_fibers.json)在 $\lvert x\rvert\le5000$ 内记录 158 个有序整点，合并为 40 个对称轨道。按 [IX.1](research/phase_09/Primitive_Integral_Points.md) 的定义，148 个为原始点，10 个为生成点。
+
+## 阶段索引
+
+| 阶段 | 进展 |
+|---|---|
+| [I](research/phase_01/Theorem_Register.md) 与 [Pell 审查](research/pell_audit/AuditReport.md) | 因子分解、二次图像、参数曲线及若干 Lean 证明 |
+| [II](research/phase_02/Proven_Lemmas.md) 与[联合审计](research/cross_stage/Unified_Theorem_Register.md) | Picard 群、固定平面和局部障碍 |
+| [III](research/phase_03/Proven_Lemmas.md) | 六次对称性与整种子限制 |
+| [IV](research/phase_04/Proven_Lemmas.md) | 六次排除和固定二次关系 |
+| [V](research/phase_05/Proven_Lemmas.md) | 固定倍数与剩余九次型 |
+| [VI](research/phase_06/Proven_Lemmas.md) | 九次排除和固定三次关系 |
+| [VII](research/phase_07/Proven_Lemmas.md) | 无界倍数及双极点 $(5,6,3)$ 型 |
+| [VIII](research/phase_08/Proven_Lemmas.md) | 四纤维末步计数和有理前驱 |
+| [IX](research/phase_09/Proven_Lemmas.md) | 原始点与全体整点矩上界 |
+| [X，12 月 14 日](research/phase_10/Proven_Lemmas.md) | 平方检测和频率和，引用前缀为 14X |
+| [X，续期](research/phase_10_continuation/Proven_Lemmas.md) | 小理想、条件性高度估计及三进局部分析，收至 [X.139](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
+
+## 复现与参与
+
+在仓库根目录使用 Python 3.12，保持断言开启。
+
+```sh
+python -B verification/verify.py quick
+python -B verification/verify.py core
+```
+
+[验证指南](verification/README.md)列出扩展依赖、Lean 命令及未重跑部分。[机器可读索引](data/results.json)和[来源摘要](data/provenance.csv)用于追溯。历史文稿中的“〔原档〕”表示相应材料未随这版公开。旧版命令与待办以成文日期为准。
+
+建议优先复核例外集、十二次曲线的局部假设和平方检测中的抵消。[开放问题](docs/open_problems.md) · [失败路线](docs/failed_approaches.md) · [研究计划](docs/research_roadmap.md) · [独立复核及贡献规范](CONTRIBUTING.md)
+
+本项目为独立的 AI 辅助数学研究。AI 参与推导、编程、交叉审查和编辑。项目内部的 AI 复核不等同于正式同行评审。只有特定声明经过 Lean 内核核验。本项目不代表 Grechuk 本人。
+
+建议引用 **charkayl, Grechuk-22, v0.1.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。

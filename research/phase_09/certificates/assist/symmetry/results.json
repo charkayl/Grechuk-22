@@ -1,0 +1,9938 @@
+{
+  "metadata": {
+    "field": "F_13",
+    "polynomial_convention": "coefficients low-degree first",
+    "screen": "Y=0 or (deg(Y)<=4 and geometric distinct roots of odd multiplicity <=2)",
+    "quartic_family_inputs": "c=1,2; p,q,r arbitrary F_13; X=-c^2 t^4+p t^2+q t+r; lambda=+/-c^3",
+    "quadratic_family_inputs": "a=1,2; r arbitrary F_13; X=a t^2+r; deg Z=deg Zprime=3; leading coefficient lambda ranges over F_13^*",
+    "python_flint": "0.9.0",
+    "script": "run_enum.py"
+  },
+  "counts": {
+    "quartic": {
+      "X_inputs": 4394,
+      "X_with_degree6_factor": 1898
+    },
+    "quadratic": {
+      "X_inputs": 26,
+      "X_with_degree3_factor": 13
+    },
+    "passing_total": 132,
+    "passing_quartic": 96,
+    "passing_quadratic": 36
+  },
+  "records": [
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            12,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            7,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            7,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            12,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        8,
+        0,
+        2,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        5,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            12,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            7,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            7,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            12,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        5,
+        0,
+        11,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        8,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            12,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            7,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            7,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            12,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        8,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        5,
+        0,
+        11,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            12,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            7,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            7,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            12,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        5,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        8,
+        0,
+        2,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            12,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            1,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            1,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            12,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        9,
+        0,
+        11,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        5,
+        0,
+        1,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            12,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            1,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            1,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            12,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        4,
+        0,
+        2,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        8,
+        0,
+        12,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            12,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            1,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            1,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            12,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        8,
+        0,
+        12,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        4,
+        0,
+        2,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 1,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            12,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            1,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            1,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            12,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        5,
+        0,
+        1,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        9,
+        0,
+        11,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            2,
+            10,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            3,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            3,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            10,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        7,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        3,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            2,
+            10,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            3,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            3,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            10,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        6,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        10,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            2,
+            10,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            3,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            3,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            10,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        10,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        6,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            2,
+            10,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            3,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            3,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            10,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        3,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        7,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            8,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            10,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            8,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            10,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        5,
+        0,
+        11,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        6,
+        0,
+        7,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            8,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            10,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            8,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            10,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        8,
+        0,
+        2,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        7,
+        0,
+        6,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            8,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            10,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            8,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            10,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        7,
+        0,
+        6,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        8,
+        0,
+        2,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 3,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            8,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            10,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            8,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            10,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        6,
+        0,
+        7,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        5,
+        0,
+        11,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            9,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            9,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        6,
+        0,
+        6,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        5,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            9,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            9,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        7,
+        0,
+        7,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        8,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            9,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            9,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        8,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        7,
+        0,
+        7,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            9,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            9,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        5,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        6,
+        0,
+        6,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            4,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            9,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            4,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            9,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        11,
+        0,
+        9,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        12,
+        0,
+        8,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            4,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            9,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            4,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            9,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        2,
+        0,
+        4,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        1,
+        0,
+        5,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            4,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            9,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            4,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            9,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        1,
+        0,
+        5,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        2,
+        0,
+        4,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 4,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        4,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            4,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            9,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            4,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            9,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        12,
+        0,
+        8,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        11,
+        0,
+        9,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            11,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            11,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            4,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            4,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        6,
+        0,
+        7,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        8,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            11,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            11,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            4,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            4,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        7,
+        0,
+        6,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        5,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            11,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            11,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            4,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            4,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        5,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        7,
+        0,
+        6,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            11,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            11,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            4,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            4,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        8,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        6,
+        0,
+        7,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            4,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            9,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            9,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            4,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        1,
+        0,
+        8,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        2,
+        0,
+        9,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            4,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            9,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            9,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            4,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        12,
+        0,
+        5,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        11,
+        0,
+        4,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            4,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            9,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            9,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            4,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        11,
+        0,
+        4,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        12,
+        0,
+        5,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 9,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        9,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            11,
+            4,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            9,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            11,
+            9,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            2,
+            4,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        2,
+        0,
+        9,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        1,
+        0,
+        8,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            10,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            3,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            3,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            10,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        3,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        7,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            10,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            3,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            3,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            10,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        10,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        6,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            10,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            3,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            3,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            10,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        6,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        10,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            10,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            3,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            3,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            10,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        7,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        3,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            3,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            3,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        5,
+        0,
+        2,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        6,
+        0,
+        6,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            3,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            3,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        8,
+        0,
+        11,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        7,
+        0,
+        7,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            3,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            3,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        7,
+        0,
+        7,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        8,
+        0,
+        11,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 10,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            3,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            3,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        6,
+        0,
+        6,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        5,
+        0,
+        2,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        5,
+        8,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            1,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        5,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        5,
+        0,
+        2,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        6,
+        7,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            1,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        8,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        8,
+        0,
+        11,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        6,
+        7,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            1,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        8,
+        0,
+        11,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        8,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        6,
+        7,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            12,
+            1,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            1,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        5,
+        0,
+        2,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        5,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        6,
+        7,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            12,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            12,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            1,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        8,
+        0,
+        1,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        4,
+        0,
+        11,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            12,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            12,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            1,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        5,
+        0,
+        12,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        9,
+        0,
+        2,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            12,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            12,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            1,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        9,
+        0,
+        2,
+        0,
+        1
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        5,
+        0,
+        12,
+        0,
+        12
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 1,
+      "p": 12,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        12
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            3,
+            12,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            12,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            10,
+            1,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        4,
+        0,
+        11,
+        0,
+        12
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        8,
+        0,
+        1,
+        0,
+        1
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            7,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        3,
+        0,
+        8,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        9,
+        0,
+        7,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            7,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        10,
+        0,
+        5,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        4,
+        0,
+        6,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            7,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        4,
+        0,
+        6,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        10,
+        0,
+        5,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            7,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            2,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        9,
+        0,
+        7,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        3,
+        0,
+        8,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            12,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            2,
+            0,
+            6,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        9,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        8,
+        0,
+        8,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            12,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            2,
+            0,
+            6,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        4,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        5,
+        0,
+        5,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            12,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            2,
+            0,
+            6,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        5,
+        0,
+        5,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        10,
+        0,
+        4,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 2,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        2,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            12,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            2,
+            0,
+            6,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        8,
+        0,
+        8,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        3,
+        0,
+        9,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            8,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            6,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        9,
+        0,
+        7,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        11,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            8,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            6,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        4,
+        0,
+        6,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        2,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            8,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            6,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        2,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        4,
+        0,
+        6,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            8,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            6,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        11,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        9,
+        0,
+        7,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            10,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            6,
+            0,
+            2,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        9,
+        0,
+        3,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        11,
+        0,
+        7,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            10,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            6,
+            0,
+            2,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        4,
+        0,
+        10,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        2,
+        0,
+        6,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            10,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            6,
+            0,
+            2,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        2,
+        0,
+        6,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        4,
+        0,
+        10,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 5,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        5,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            10,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            6,
+            0,
+            2,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        11,
+        0,
+        7,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        9,
+        0,
+        3,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            5,
+            0,
+            5,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            4,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        2,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        12,
+        0,
+        12,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            5,
+            0,
+            5,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            4,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        11,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        1,
+        0,
+        1,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            5,
+            0,
+            5,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            4,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        1,
+        0,
+        1,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        11,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            5,
+            0,
+            5,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            0,
+            4,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        12,
+        0,
+        12,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        2,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        5,
+        8,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            11,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            5,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        11,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        3,
+        0,
+        8,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            11,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            5,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        2,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        10,
+        0,
+        5,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            11,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            5,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        10,
+        0,
+        5,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        2,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 6,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        6,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            11,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            5,
+            0,
+            5,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        3,
+        0,
+        8,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        11,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            4,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            5,
+            0,
+            8,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        1,
+        0,
+        12,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        2,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            4,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            5,
+            0,
+            8,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        12,
+        0,
+        1,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        11,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            4,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            5,
+            0,
+            8,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        6,
+        0,
+        11,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        12,
+        0,
+        1,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        8,
+        0,
+        1
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            4,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            5,
+            0,
+            8,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        2,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        1,
+        0,
+        12,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        5,
+        0,
+        12
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            11,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            5,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        2,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            11,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            5,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        11,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        10,
+        0,
+        8,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            11,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            5,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        10,
+        0,
+        8,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        12,
+        0,
+        11,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        4,
+        0,
+        7
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 7,
+      "q": 0,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        7,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            11,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            5,
+            0,
+            10,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        3,
+        0,
+        5,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        1,
+        0,
+        2,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        9,
+        0,
+        6
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            8,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            6,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        9,
+        0,
+        6,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            8,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            6,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        4,
+        0,
+        7,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        11,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            8,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            6,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        12,
+        0,
+        11,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        4,
+        0,
+        7,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        10,
+        0,
+        8
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            8,
+            0,
+            3,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            6,
+            0,
+            4,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        9,
+        0,
+        6,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        3,
+        0,
+        5
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            10,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            6,
+            0,
+            11,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        9,
+        0,
+        10,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        11,
+        0,
+        6,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            10,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            6,
+            0,
+            11,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        4,
+        0,
+        3,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        2,
+        0,
+        7,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            10,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            6,
+            0,
+            11,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        2,
+        0,
+        7,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        4,
+        0,
+        3,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        7,
+        0,
+        3
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 8,
+      "q": 0,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        8,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            10,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            6,
+            0,
+            11,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        11,
+        0,
+        6,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        9,
+        0,
+        10,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        6,
+        0,
+        10
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            7,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            2,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        3,
+        0,
+        5,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        9,
+        0,
+        6,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        5,
+        8,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            7,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            2,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        10,
+        0,
+        8,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        4,
+        0,
+        7,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        5,
+        8,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            7,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            2,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        12,
+        0,
+        4,
+        0,
+        7,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        1,
+        0,
+        10,
+        0,
+        8,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        12,
+        0,
+        11
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        5,
+        8,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            7,
+            0,
+            9,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            8,
+            0,
+            2,
+            0,
+            12,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        1,
+        0,
+        9,
+        0,
+        6,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        12,
+        0,
+        3,
+        0,
+        5,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        5,
+        8,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            2,
+            0,
+            7,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            12,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        5,
+        0,
+        8,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        9,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            2,
+            0,
+            7,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            12,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        8,
+        0,
+        5,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        4,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            2,
+            0,
+            7,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            12,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        0,
+        3,
+        0,
+        4,
+        0,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        0,
+        8,
+        0,
+        5,
+        0,
+        5
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        2,
+        0,
+        4
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quartic",
+      "c": 2,
+      "p": 11,
+      "q": 0,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        11,
+        0,
+        9
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            2,
+            0,
+            7,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            0,
+            12,
+            0,
+            1,
+            0,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        0,
+        10,
+        0,
+        9,
+        0,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        0,
+        5,
+        0,
+        8,
+        0,
+        8
+      ],
+      "Y_low_to_high": [
+        0,
+        0,
+        11,
+        0,
+        9
+      ],
+      "degY": 4,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        5,
+        4,
+        11,
+        5
+      ],
+      "Zprime_low_to_high": [
+        5,
+        9,
+        11,
+        8
+      ],
+      "Y_low_to_high": [
+        3,
+        0,
+        4
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        8,
+        9,
+        2,
+        8
+      ],
+      "Zprime_low_to_high": [
+        8,
+        4,
+        2,
+        5
+      ],
+      "Y_low_to_high": [
+        10,
+        0,
+        9
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        8,
+        4,
+        2,
+        5
+      ],
+      "Zprime_low_to_high": [
+        8,
+        9,
+        2,
+        8
+      ],
+      "Y_low_to_high": [
+        10,
+        0,
+        9
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 1,
+      "X_low_to_high": [
+        1,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            6,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            6,
+            10,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        5,
+        9,
+        11,
+        8
+      ],
+      "Zprime_low_to_high": [
+        5,
+        4,
+        11,
+        5
+      ],
+      "Y_low_to_high": [
+        3,
+        0,
+        4
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        5,
+        6,
+        7,
+        8
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        5,
+        12,
+        8,
+        5
+      ],
+      "Zprime_low_to_high": [
+        5,
+        1,
+        8,
+        8
+      ],
+      "Y_low_to_high": [
+        3,
+        0,
+        10
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        8,
+        1,
+        5,
+        8
+      ],
+      "Zprime_low_to_high": [
+        8,
+        12,
+        5,
+        5
+      ],
+      "Y_low_to_high": [
+        10,
+        0,
+        3
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        8,
+        12,
+        5,
+        5
+      ],
+      "Zprime_low_to_high": [
+        8,
+        1,
+        5,
+        8
+      ],
+      "Y_low_to_high": [
+        10,
+        0,
+        3
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 3,
+      "X_low_to_high": [
+        3,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            5,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            5,
+            12,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        5,
+        1,
+        8,
+        8
+      ],
+      "Zprime_low_to_high": [
+        5,
+        12,
+        8,
+        5
+      ],
+      "Y_low_to_high": [
+        3,
+        0,
+        10
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        6,
+        7,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            8,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            8,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        6,
+        1,
+        3,
+        5
+      ],
+      "Zprime_low_to_high": [
+        6,
+        12,
+        3,
+        8
+      ],
+      "Y_low_to_high": [
+        1,
+        0,
+        7
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            8,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            8,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        7,
+        12,
+        10,
+        8
+      ],
+      "Zprime_low_to_high": [
+        7,
+        1,
+        10,
+        5
+      ],
+      "Y_low_to_high": [
+        12,
+        0,
+        6
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            8,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            8,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        7,
+        1,
+        10,
+        5
+      ],
+      "Zprime_low_to_high": [
+        7,
+        12,
+        10,
+        8
+      ],
+      "Y_low_to_high": [
+        12,
+        0,
+        6
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 4,
+      "X_low_to_high": [
+        4,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            8,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            8,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        6,
+        12,
+        3,
+        8
+      ],
+      "Zprime_low_to_high": [
+        6,
+        1,
+        3,
+        5
+      ],
+      "Y_low_to_high": [
+        1,
+        0,
+        7
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        10,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 7,
+      "X_low_to_high": [
+        7,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            10,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            10,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        11,
+        1,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        2,
+        1,
+        8
+      ],
+      "Y_low_to_high": [
+        5,
+        0,
+        11
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 7,
+      "X_low_to_high": [
+        7,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            10,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            10,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        2,
+        12,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        11,
+        12,
+        5
+      ],
+      "Y_low_to_high": [
+        8,
+        0,
+        2
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 7,
+      "X_low_to_high": [
+        7,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            10,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            10,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        11,
+        12,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        2,
+        12,
+        8
+      ],
+      "Y_low_to_high": [
+        8,
+        0,
+        2
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 7,
+      "X_low_to_high": [
+        7,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            7,
+            10,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            6,
+            10,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        2,
+        1,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        11,
+        1,
+        5
+      ],
+      "Y_low_to_high": [
+        5,
+        0,
+        11
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        2,
+        4,
+        9,
+        11,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 8,
+      "X_low_to_high": [
+        8,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            4,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            4,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        7,
+        4,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        6,
+        4,
+        8
+      ],
+      "Y_low_to_high": [
+        8,
+        0,
+        5
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 8,
+      "X_low_to_high": [
+        8,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            4,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            4,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        6,
+        9,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        7,
+        9,
+        5
+      ],
+      "Y_low_to_high": [
+        5,
+        0,
+        8
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 8,
+      "X_low_to_high": [
+        8,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            4,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            4,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        7,
+        9,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        6,
+        9,
+        8
+      ],
+      "Y_low_to_high": [
+        5,
+        0,
+        8
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 8,
+      "X_low_to_high": [
+        8,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            4,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            4,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        6,
+        4,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        7,
+        4,
+        5
+      ],
+      "Y_low_to_high": [
+        8,
+        0,
+        5
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        5,
+        10,
+        7,
+        5
+      ],
+      "Zprime_low_to_high": [
+        5,
+        3,
+        7,
+        8
+      ],
+      "Y_low_to_high": [
+        3,
+        0,
+        12
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        8,
+        3,
+        6,
+        8
+      ],
+      "Zprime_low_to_high": [
+        8,
+        10,
+        6,
+        5
+      ],
+      "Y_low_to_high": [
+        10,
+        0,
+        1
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        8,
+        10,
+        6,
+        5
+      ],
+      "Zprime_low_to_high": [
+        8,
+        3,
+        6,
+        8
+      ],
+      "Y_low_to_high": [
+        10,
+        0,
+        1
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 9,
+      "X_low_to_high": [
+        9,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            12,
+            2,
+            9,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            1,
+            2,
+            4,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        5,
+        3,
+        7,
+        8
+      ],
+      "Zprime_low_to_high": [
+        5,
+        10,
+        7,
+        5
+      ],
+      "Y_low_to_high": [
+        3,
+        0,
+        12
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        2,
+        5,
+        8,
+        11
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            7,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            7,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        6,
+        9,
+        9,
+        5
+      ],
+      "Zprime_low_to_high": [
+        6,
+        4,
+        9,
+        8
+      ],
+      "Y_low_to_high": [
+        1,
+        0,
+        8
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            7,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            7,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        7,
+        4,
+        4,
+        8
+      ],
+      "Zprime_low_to_high": [
+        7,
+        9,
+        4,
+        5
+      ],
+      "Y_low_to_high": [
+        12,
+        0,
+        5
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            7,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            7,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        7,
+        9,
+        4,
+        5
+      ],
+      "Zprime_low_to_high": [
+        7,
+        4,
+        4,
+        8
+      ],
+      "Y_low_to_high": [
+        12,
+        0,
+        5
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 10,
+      "X_low_to_high": [
+        10,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            7,
+            6,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            7,
+            7,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        6,
+        4,
+        9,
+        8
+      ],
+      "Zprime_low_to_high": [
+        6,
+        9,
+        9,
+        5
+      ],
+      "Y_low_to_high": [
+        1,
+        0,
+        8
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 11,
+      "X_low_to_high": [
+        11,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            12,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            12,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        8,
+        10,
+        5
+      ],
+      "Zprime_low_to_high": [
+        9,
+        5,
+        10,
+        8
+      ],
+      "Y_low_to_high": [
+        8,
+        0,
+        6
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 11,
+      "X_low_to_high": [
+        11,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            12,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            12,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        5,
+        3,
+        8
+      ],
+      "Zprime_low_to_high": [
+        4,
+        8,
+        3,
+        5
+      ],
+      "Y_low_to_high": [
+        5,
+        0,
+        7
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 11,
+      "X_low_to_high": [
+        11,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            12,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            12,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        4,
+        8,
+        3,
+        5
+      ],
+      "Zprime_low_to_high": [
+        4,
+        5,
+        3,
+        8
+      ],
+      "Y_low_to_high": [
+        5,
+        0,
+        7
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 11,
+      "X_low_to_high": [
+        11,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            6,
+            12,
+            11,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            7,
+            12,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        9,
+        5,
+        10,
+        8
+      ],
+      "Zprime_low_to_high": [
+        9,
+        8,
+        10,
+        5
+      ],
+      "Y_low_to_high": [
+        8,
+        0,
+        6
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            11,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            11,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        6,
+        3,
+        1,
+        5
+      ],
+      "Zprime_low_to_high": [
+        6,
+        10,
+        1,
+        8
+      ],
+      "Y_low_to_high": [
+        1,
+        0,
+        11
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            11,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            11,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        7,
+        10,
+        12,
+        8
+      ],
+      "Zprime_low_to_high": [
+        7,
+        3,
+        12,
+        5
+      ],
+      "Y_low_to_high": [
+        12,
+        0,
+        2
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            11,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            11,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        7,
+        3,
+        12,
+        5
+      ],
+      "Zprime_low_to_high": [
+        7,
+        10,
+        12,
+        8
+      ],
+      "Y_low_to_high": [
+        12,
+        0,
+        2
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    },
+    {
+      "family": "quadratic",
+      "a": 1,
+      "r": 12,
+      "X_low_to_high": [
+        12,
+        0,
+        1
+      ],
+      "F_factorization": [
+        {
+          "factor_low_to_high": [
+            4,
+            11,
+            5,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "factor_low_to_high": [
+            9,
+            11,
+            8,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ],
+      "Z_low_to_high": [
+        6,
+        10,
+        1,
+        8
+      ],
+      "Zprime_low_to_high": [
+        6,
+        3,
+        1,
+        5
+      ],
+      "Y_low_to_high": [
+        1,
+        0,
+        11
+      ],
+      "degY": 2,
+      "odd_geometric_root_count": 2,
+      "Y_t_nonzero_square_witnesses": [
+        0,
+        1,
+        3,
+        5,
+        8,
+        10,
+        12
+      ],
+      "Y_takes_nonzero_square": true
+    }
+  ]
+}

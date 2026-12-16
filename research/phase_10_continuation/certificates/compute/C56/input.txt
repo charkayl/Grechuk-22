@@ -1,0 +1,5 @@
+L=t^n M(1/t), M(z)=1+sum a_j z^j
+J=L'/t for n=18, J=L' for n=9
+E=L J J'−2 J² L'
+n18: E=−6480 W L^(8/3), W=t−1 or t
+n9: E=−810 L^(8/3), W=1

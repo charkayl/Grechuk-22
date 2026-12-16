@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this release together with the statement identifier and file path."
+title: "Grechuk-22"
+type: software
+authors:
+  - name: "charkayl"
+version: "0.1.0"
+abstract: "Independent AI-assisted research notes, partial proofs and computational checks for the finiteness of integer solutions of z² + y²z + x³ - 2 = 0."
+keywords:
+  - number theory
+  - Diophantine equations
+  - integral points
+  - arithmetic geometry
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/charkayl/Grechuk-22"
+date-released: "2026-12-16"

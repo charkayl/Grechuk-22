@@ -1,0 +1,42 @@
+[
+  {
+    "prime": 53,
+    "Z": 7,
+    "normalized_discriminant_tau16": [
+      7,
+      16,
+      34,
+      47,
+      32,
+      18,
+      42,
+      11
+    ],
+    "monic_gcd": [
+      41,
+      12,
+      1
+    ],
+    "infinity_multiplicity": 1
+  },
+  {
+    "prime": 317,
+    "Z": 117,
+    "normalized_discriminant_tau16": [
+      157,
+      206,
+      53,
+      193,
+      275,
+      119,
+      39,
+      97
+    ],
+    "monic_gcd": [
+      305,
+      12,
+      1
+    ],
+    "infinity_multiplicity": 1
+  }
+]

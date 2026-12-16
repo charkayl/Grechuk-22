@@ -1,0 +1,28 @@
+{
+  "field": "F_13",
+  "quartic_family": {
+    "X": "-c^2*t^4 + p*t^2 + q*t + r",
+    "c_values": [1, 2],
+    "p_values": "all residues 0..12",
+    "q_values": "all residues 0..12",
+    "r_values": "all residues 0..12",
+    "Z_degree": 6,
+    "Z_leading_coefficients": "lambda = c^3 or -c^3 modulo 13",
+    "Zprime": "(X^3-2)/Z"
+  },
+  "quadratic_family": {
+    "X": "a*t^2 + r",
+    "a_values": [1, 2],
+    "r_values": "all residues 0..12",
+    "Z_degree": 3,
+    "Zprime_degree": 3,
+    "Z_leading_coefficients": "all nonzero residues 1..12 modulo 13",
+    "Zprime": "(X^3-2)/Z"
+  },
+  "shared": {
+    "Y": "-Z-Zprime",
+    "pass_rule": "Y=0 OR (deg(Y)<=4 AND the geometric number of distinct roots of odd multiplicity is <=2)",
+    "square_test": "whether Y(t) is a nonzero square in F_13 for at least one t in 0..12",
+    "coefficient_encoding": "low-degree first; each coefficient reduced to 0..12"
+  }
+}

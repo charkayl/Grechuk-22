@@ -1,0 +1,1 @@
+mode=poly j=6 e=0 orbits=10326 lambdaRows=61956 innerBlocks=2674434 squaresTested=775231 hits=0

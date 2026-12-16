@@ -1,0 +1,34 @@
+{
+ "counts": {
+  "2-2-2-2-0": {
+   "backchecks": 455,
+   "dim_0": 3209,
+   "dim_1": 367,
+   "dim_2": 13,
+   "dim_3": 1,
+   "dim_4": 1,
+   "free": 0,
+   "hits": 2,
+   "orbits": 3591,
+   "projective": 3112,
+   "raw": 316368,
+   "surviving": 2783
+  },
+  "2-2-2-2-1": {
+   "backchecks": 2,
+   "dim_0": 3210,
+   "dim_1": 370,
+   "dim_2": 8,
+   "free": 0,
+   "hits": 2,
+   "orbits": 3588,
+   "projective": 482,
+   "raw": 369096,
+   "surviving": 364
+  }
+ },
+ "hits_hash": "c9ccd56ef4eee446dbbe0ec72fe1f5480eac56b8bb66628c12fd68a2a56166f0",
+ "input": "full",
+ "rows_hash": "68acb5aa5b041dec730a9cb145953b20cd628676c72a9be5c71596e24192c8bf",
+ "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

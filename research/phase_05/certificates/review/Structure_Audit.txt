@@ -1,0 +1,107 @@
+# 整数范数、尖点补集与模 13 分解的结构审查
+
+记 \(U:z^2+y^2z+x^3=2\)，\(S\) 为其射影闭包，\(D=S\cap (W=0)\)。整点由给定的三个仿射坐标定义。
+
+整数分解的存在性和唯一性成立。若“\(\alpha\) 原始”指其本身三个整数坐标互素，则相应的等价命题有反例，应改为 \(\alpha^\#\) 原始。尖点补集的有理自同构群及对数 Kodaira 维数主张成立。模 13 的分解对带重数因子也成立，并能提升到单位首项的 13 进模型。
+
+## 整数分解与固定因子
+
+取 \(K=\mathbb Q(\theta)\)，\(\theta^3=2\)。幂基判别式是 \(-108\)，仅 2、3 可整除指标。\(\theta\) 的最小式在 2 处 Eisenstein，\(\theta+1\) 的最小式 \(T^3-3T^2+3T-3\) 在 3 处 Eisenstein，故 \(\mathcal O_K=\mathbb Z[\theta]\)。Minkowski 界是 \(16\sqrt3/(3\pi)<3\)；唯一范数为 2 的理想是 \((\theta)\)，因 \((2)=(\theta)^3\) 且 \(\mathcal O_K/(\theta)\cong\mathbb F_2\)。类数因此为一。[Keith Conrad，第 1 节](https://kconrad.math.uconn.edu/blurbs/gradnumthy/Qw2.pdf)
+
+对任一整点置 \(u=-z,\ v=y^2+z,\ \delta=x-\theta\)。有 \(uv=x^3-2=N\delta\ne0\)。求分解只需从理想
+\[
+ I=(u,\delta),\qquad \mathcal O_K/I\simeq \mathbb Z/(u)
+\]
+出发，后一同构来自 \(\theta\mapsto x\) 和 \(u\mid x^3-2\)。主理想 \(I\) 的生成元 \(\alpha\) 具有 \(|N\alpha|=|u|\)，可乘 \(-1\) 调成 \(N\alpha=u\)。令 \(\beta=\delta/\alpha\in\mathcal O_K\)，即 \(N\beta=v\)。任一另解都有 \((u,\delta)\subseteq(\alpha)\) 且两理想的指标都等于 \(|u|\)，故 \((\alpha)=I\)。两个生成元之比是范数一单位 \(\varepsilon\)，对应 \((\alpha,\beta)\mapsto(\varepsilon\alpha,\varepsilon^{-1}\beta)\)。交换 \(u,v\) 的 Vieta 对合相应交换两个因子。这个证明不要求 \((\alpha),(\beta)\) 互素，覆盖了 2、3 的分歧。
+
+固定非零 \(\alpha=a+b\theta+c\theta^2\)。记
+\[
+ \alpha^\#=N\alpha/\alpha=A+B\theta+C\theta^2,\qquad
+ (A,B,C)=(a^2-2bc,\ 2c^2-ab,\ b^2-ac).
+\]
+令 \(\beta=d+e\theta+f\theta^2\)。\(\alpha\beta=x-\theta\) 等价于
+\[
+ ae+bd+2cf=-1,\qquad af+be+cd=0,\qquad x=ad+2bf+2ce.
+\]
+这里的准确等价关系是
+\[
+ \gcd(A,B,C)=1
+ \quad\Longleftrightarrow\quad
+ \text{前两式有整数解}
+ \quad\Longleftrightarrow\quad
+ \mathcal O_K/(\alpha)\text{ 的加法群为循环群}.
+\]
+两行 \((b,a,2c),(c,b,a)\) 的叉积正是 \((A,B,C)\)，因此若其坐标互素，Smith 标准形给出映射 \(\mathbb Z^3\to\mathbb Z^2\) 满射。反之，若有解则 \(\alpha^\#\beta^\#=\delta^\#=x^2+x\theta+\theta^2\)，右端的 \(\theta^2\) 系数为 1，强迫 \(\alpha^\#\) 原始。循环群等价也可由同一乘法矩阵的 Smith 标准形得出。乘以 \(\alpha\) 的矩阵的伴随矩阵即乘以 \(\alpha^\#\) 的矩阵，其各项的 gcd 为 \(\gcd(A,B,C)\)，而各项是原矩阵的二阶余子式。
+
+若只假设 \(\gcd(a,b,c)=1\)，反例是 \(\alpha=\theta^2\)，此时 \(\alpha^\#=2\theta\)，第一式化为 \(2f=-1\)。反过来，\(\alpha^\#\) 原始蕴含 \(\alpha\) 原始，因为若有素数整除 \(\alpha\) 的所有坐标，它的平方整除 \(\alpha^\#\) 的所有坐标。若“原始”用作 \(\alpha^\#\) 互素条件的简称，应明确给出这个定义。
+
+只要有特解 \(\beta_0\)，全部解为 \(\beta_0+t\alpha^\#\)，\(t\in\mathbb Z\)，因为 \(\alpha^\#\) 是齐次核的原始生成元。于是 \(\alpha\beta=x_0+ut-\theta\)。有限整数环 \(\mathcal O_K/(\alpha)\) 若加法循环，其单位元生成加法群。事实上若加法生成元 \(g\) 满足 \(1=ag,\ g^2=bg\)，则 \(ab\equiv1\) 模群阶。故固定 \(u=N\alpha\)，\(\alpha\) 在范数一单位下的类，恰对应 \(x_0\bmod |u|\) 中的根 \(x_0^3\equiv2\bmod |u|\)，逆向由 \((u,x_0-\theta)\) 给出。对 \(|u|>1\)，可直接由
+\[
+ x_0 A\equiv2C,\qquad x_0B\equiv A,\qquad x_0 C\equiv B\pmod{|u|}
+\]
+得到 \(x_0\equiv BC^{-1}\pmod{|u|}\)。若有素数同时整除 \(C\) 及 \(u\)，上述同余亦迫使它整除 \(A,B\)，与原始性矛盾。
+
+这把原整点全局上化为对任意 \(u\ne0\) 和对应根类求
+\[
+ u y^2=(x_0+ut)^3+u^2-2,\qquad x=x_0+ut,\qquad z=-u.
+\]
+对固定 \(u\) 和根类，右端是无重根的三次多项式，故该亏格一方程的整点有限。此重述保留了无界的 \(u\)。
+
+## 几何自同构与对数 Kodaira 维数
+
+\(S:X^3+Y^2Z+Z^2W-2W^3=0\) 光滑。偏导要求 \(X=0,\ YZ=0,\ Y^2+2ZW=0,\ Z^2-6W^2=0\)，只有全零解。\(D:X^3+Y^2Z=0\) 是不可约尖点平面三次，尖点 \(p=[0:0:1:0]\)。Dubouloz §1.1 的引理 1 和推论 2 在复数域给出 \(\operatorname{Aut}(U)\) 由射影对的自同构和以 \(p\) 为中心的 Geiser 对合生成。由 \(p\) 投影是 \([X:Y:W]\)，仿射上固定 \((x,y)\)，故它交换关于 \(z\) 的两个根，正是 \(j(x,y,z)=(x,y,-z-y^2)\)。借唯一分解或系数计算下降到 \(\mathbb Q\)。[Dubouloz，§1.1，引理 1、推论 2](https://arxiv.org/pdf/1507.05802#page=3)
+
+计算射影对的自同构时，反典范嵌入使其为射影线性的。它保持 \(W=0\)、尖点 \(p\) 以及 \(D\) 在该点的切线 \(Y=W=0\)，故仿射表达式必须形如
+\[
+ x'=a x+b y+c,\qquad y'=e y+f,\qquad z'=g x+h y+i z+j_0,\qquad aei\ne0.
+\]
+多项式方程在代换后须为原式的常数倍。对比 \(z^2,z\) 的系数给出倍率 \(i^2\)、\(g=0,\ h=-ef,\ j_0=-f^2/2,\ e^2=i\)。于是 \(w=2z+y^2\) 变为 \(w'=iw\)。在 \(w^2+4x^3-y^4=8\) 中比较 \(x^2y,x^2,y^3\) 得 \(b=c=f=0\)，再比较常数与首项得 \(i^2=1,\ a^3=1,\ e^4=1\)。反向验证这些缩放都成立，且与 \(j\) 交换。因此
+\[
+ \operatorname{Aut}(U_{\overline{\mathbb Q}})\simeq\mu_3\times\mu_4\times C_2,\qquad
+ \operatorname{Aut}(U_\mathbb Q)\simeq C_2\times C_2 .
+\]
+这里几何群写的是其 \(\overline{\mathbb Q}\) 点。两个有理生成元为 \(y\mapsto-y\) 及 \(j\)。它们都在整数模型上定义，而整数模型的坐标环由于首一关系对 \(\mathbb Z\) 无挠，故 \(\operatorname{Aut}(U_\mathbb Z)\) 也恰是该四元群。无穷整点不能由一条原有整数点的正则自同构轨道产生。几何群有限也排除非平凡的 \(\mathbb G_a\) 或 \(\mathbb G_m\) 正则作用。
+
+\(K_S+D\sim0\) 来自三次曲面的伴随公式。计算对数 Kodaira 维数须用约化 SNC 边界。取尖点的三次点吹起，依次为尖点、严格变换和第一例外曲线的相切点、三条边界曲线的普通三重点。局部可用 \(X/Z,Y/Z\) 为光滑参数，尖点方程为 \(x^3+y^2=0\)，第一次吹起的局部形状为 \(s+t^2=0\) 与 \(s=0\)，第二次吹起后为 \(u+t=0,\ u=0,\ t=0\)。以每一步的约化总边界为准，中心处边界重数依次为 \(2,2,3\)，故相对 \(K+B\) 的新系数是 \(2-m=0,0,-1\)。在最终光滑曲面 \(\widetilde S\) 上，
+\[
+ K_{\widetilde S}+\widetilde D\sim -E_3 .
+\]
+任何正倍数与丰沛除子交数为负，无非零全局截面，故 \(\bar\kappa(U)=-\infty\)。同一计算给出 \(D\) 在三个例外分量上的总变换重数 \(2,3,6\)，相对典范系数 \(1,2,4\)，所以全局对数典范阈值为 \(5/6\)，在尖点达到。
+
+## 模 13 范数分解及跨次数加强
+
+令 \(k=\mathbb F_{13}\)，\(L=k(\theta)\)，\(\theta^3=2\)。这里 \(T^3-2\) 不可约且可分。以下 \(x,y,z\in k[t]\) 为任一多项式解，也包含加权约化所得的解。\(z\) 不可能为零多项式。置 \(D_0=z/\operatorname{lc}(z)\)，并取
+\[
+ A=\gcd_{L[t]}(D_0,x-\theta)\quad\text{首一}.
+\]
+由 \(D_0\mid 2-x^3\)，其在 \(L[t]\) 上的每个不可约因子的全重数恰分在三个 \(x-\sigma\theta\) 中的一个。这三个多项式两两互素，因为两两相差非零常数。Frobenius 使三个 gcd 互为共轭，所以
+\[
+ D_0=\prod_\sigma \sigma A=N_{L/k}(A),\qquad
+ \gcd(\sigma A,\tau A)=1\quad(\sigma\ne\tau).
+\]
+分解只用互素性，不需 \(D_0\) 或 \(A\) 平方自由。\(z\) 与 \(z+y^2\) 彼此共享因子不影响论证。常数 \(z\) 对应 \(A=D_0=1\)，取唯一的零余式。
+
+自然映射 \(k[t]/(D_0)\to L[t]/(A)\) 为单射，因为若 \(f\in k[t]\) 被 \(A\) 整除，它也被其全部共轭整除；然后由两边的 \(k\) 维数都是 \(3\deg A\) 得同构。于是 \(\theta\) 有唯一的 \(k\) 系数代表 \(r\)，次数小于 \(3\deg A\)，且
+\[
+ x\equiv\theta\pmod A\quad\Longleftrightarrow\quad x=r+D_0 q,\quad q\in k[t].
+\]
+反向也成立。任取首一且三个共轭两两互素的 \(A\)，以这个同构求 \(r\)，必得 \(D_0\mid 2-r^3\)。取 \(\lambda\in k^\times\) 和 \(q\in k[t]\)，设 \(z=\lambda D_0,\ x=r+D_0q\)。剩下的充要条件是 \((2-x^3)/(\lambda D_0)-\lambda D_0\) 为 \(k[t]\) 中的平方，允许为零。若给定 \(D_0\ne1\)，这样的 \(A\) 存在恰当且仅当 \(D_0\) 的每个不同不可约因子次数都被三整除。每个因子在 \(L\) 上分成三个共轭因子，\(A\) 选其中一个并带原来的重数，故有 \(3^{\omega(D_0)}\) 个选择，其中 \(\omega\) 计不同不可约因子数。
+
+可任选 Vieta 根后取次数较小的因子。对第一包的五类模 13 型，
+\[
+\begin{array}{c|c|c}
+(\deg x,\deg y,\deg z)&\deg D_0\text{ 取两因子较小者}&\text{余商 }q\\ \hline
+(6,b,9),\ 1\le b\le4&9&0\\
+(6,6,6)&6&\text{非零常数}\\
+(7,6,9)&9&0\\
+(7,9,3)&3&4\text{ 次}\\
+(8,9,6)&6&2\text{ 次}
+\end{array}
+\]
+因此两类可直接由 \(A\) 恢复 \(x\)，无需再枚举 \(q\)。这个余式构造不限九次。
+
+**单位首项的 13 进版。** 若 \(x,y,z\in\mathbb Z_{13}[t]\) 且 \(z\) 首项是单位，置 \(D_0=z/\operatorname{lc}(z)\)。在 \(\mathbb Q_{13}(\theta)\) 的整数环 \(\mathcal O_L\) 上，上述剩余分解的三个首一因子两两互素，所以 Hensel 因子分解给出唯一首一共轭提升 \(A,\sigma A,\sigma^2 A\)，乘积仍是 \(D_0\)。在有限自由环 \(\mathcal O_L[t]/(A)\) 内，另外两个 \(x-\sigma\theta\) 在约化后可逆，因而自身也是单位。由三因子乘积为零，得 \(A\mid x-\theta\)。映射 \(\mathbb Z_{13}[t]/(D_0)\to\mathcal O_L[t]/(A)\) 在同秩有限自由模上归约为上述同构，故本身是同构。唯一的 \(r\) 及余商因此都可在整数模型中定义，即使同一 \(A\) 内部的剩余根有重数。
+
+此外，第一包用 Lüroth 排除非平凡合成的阈值可由 \(\deg x\le8\) 推广到 \(\deg x\le11\)。对整种子多项式映射，J1 使非恒定约化的生成元 \(x\) 至少六次。若约化经 \(\deg h\ge2\) 的多项式合成，下层的 \(x\) 次数至多五，矛盾。因此在这一区间，约化自动双有理，且任何最小加权斜率的分母为一。
+
+本包仅作理论核查。没有枚举新的平方余式，也没有判定无界范数参数或全体整数点。

@@ -1,0 +1,22 @@
+{
+  "N": 5000,
+  "x_values": 10001,
+  "all_checks_passed": true,
+  "maxima": {
+    "R": 8,
+    "ratio_num": 8,
+    "indexed_primes": 6,
+    "nullity": 3,
+    "tau_residual": 36
+  },
+  "total_R": 158,
+  "max_bound": 384,
+  "total_legal_factor_allocations": 80,
+  "total_kernel_difference_checks": 80,
+  "total_nonzero_kernel_differences_checked": 0,
+  "elapsed_seconds": 0.30809974670410156,
+  "factor_backend": "python-flint fmpz.factor",
+  "flint": "0.9.0",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

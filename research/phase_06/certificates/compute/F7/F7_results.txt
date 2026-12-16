@@ -1,0 +1,6 @@
+F7 exhaustive scan; Python-equivalent modular ring arithmetic, compiled C#; traversal 7^8
+X=-t^6+a t^4+b t^3+c t^2+d t+e; Y=t^4+f t^2+g t+h; W monic degree 9.
+Test W^2=2-X^3+Y^4/4 in F7; 1/4=2. Each hit records exact coefficient check and section residual.
+tuples=5764801 monic square roots=2 sectionHits=2
+x=(a,b,c,d,e)=(1,0,5,0,3) y=(f,g,h)=(1,0,5) W=[0,2,0,3,0,4,0,3,0,1] section=True coeff=[5,0,1,6,6,2] rem=[0,0,0,0,0,0,0,0,0,0,0,0,0]
+x=(a,b,c,d,e)=(3,0,6,0,6) y=(f,g,h)=(4,0,2) W=[0,0,0,6,0,3,0,0,0,1] section=True coeff=[4,0,3,1,2,0] rem=[0,0,0,0,0,0,0,0,0,0,0,0,0]

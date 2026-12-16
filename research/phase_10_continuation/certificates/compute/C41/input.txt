@@ -1,0 +1,7 @@
+E: V^2=U^3-2U
+G=(-1,-1)
+T=(0,0)
+P=nG or nG+T
+n=1..12 exact rational contact checks
+n=1..250 modulo 13 valuation checks
+eligible primes p<=1000, p>=5, p=1 mod 3, 2 noncube mod p

@@ -1,0 +1,4 @@
+mode=split j=3 e=0 orbits=182 lambdaRows=1092 innerBlocks=9042852 squaresTested=2325136 hits=3
+split j=3 e=0 row=169 lam=1 D=9,0,0,1 r=8,0,0 q=5,0,0,4,0,0,0 X=1,0,0,2,0,0,4,0,0,0,0
+split j=3 e=0 row=169 lam=5 D=9,0,0,1 r=8,0,0 q=4,0,0,9,0,0,0 X=5,0,0,7,0,0,9,0,0,0,0
+split j=3 e=0 row=169 lam=6 D=9,0,0,1 r=8,0,0 q=8,0,0,3,0,0,6 X=2,0,0,9,0,0,5,0,0,6,0

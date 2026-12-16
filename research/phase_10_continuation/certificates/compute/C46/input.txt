@@ -1,0 +1,8 @@
+X.107
+s=(T³-56/81)/(26/729)
+P(T)=(Ts,1+s,1-2s/3-s²/27)
+T²-aT+b=0
+P(T) mod = P0+TR
+A=Rx³+Ry²Rz
+B=3P0x Rx²+P0z Ry²+2P0y RyRz+Rz²
+P*=P0+(-B/A-a)R

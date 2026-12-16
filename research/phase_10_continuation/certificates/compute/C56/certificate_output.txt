@@ -1,0 +1,4 @@
+j1 -18*(61*u + 360)
+a1 -360/61 j2 -8164800/3721
+family n 18 residual 0
+family n 9 residual 0

@@ -1,0 +1,17 @@
+# The finiteness question
+
+Let $S$ denote the affine surface $x^3+y^2z+z^2=2$ over $\mathbb Q$. Its integral points are ordered triples in the given coordinates. For instance $(0,1,1)$ is a point. Existence is settled. The cardinality question remains open.
+
+The signed factors $u=-z$ and $v=y^2+z$ satisfy
+
+$$
+uv=x^3-2,\qquad u+v=y^2.
+$$
+
+Conversely a signed factor pair with nonnegative square sum gives $z=-u$ and both signs of $y$, with zero counted once. Since $x^3-2$ never vanishes on integers, each $x$ contributes finitely many triples. The question is equivalent to unboundedness of $\lvert x\rvert$ on the integral points. In [Proof.lean](../research/phase_01/Proof.lean) take the signed pair $d=z,e=y^2+z$ instead.
+
+Let $R(x)$ count these ordered pairs $(y,z)$ at $x$ and $A(N)=\sum_{\lvert x\rvert\le N}R(x)$. An orbit count identifies symmetries such as $y\mapsto-y$ and $z\mapsto-z-y^2$. The convention matters for fixed points. The [cross-stage audit](../research/cross_stage/Contradictions_and_Gaps.md) reconciles two early searches with different regions.
+
+The projective model is $X^3+Y^2Z+Z^2W=2W^3$. Curve degrees refer to this embedding. Integrality always refers to $W=1$. A rational parametrization may have no usable integral seed on its normalization.
+
+[Sources](bibliography.md) · [Results](main_results.md) · [Back](../README.md)

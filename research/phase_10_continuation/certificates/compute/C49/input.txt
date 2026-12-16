@@ -1,0 +1,5 @@
+t=a, b=1, B nonzero rational constant, w in Q[t]
+A1=3tw²+6t⁵w+2t³(t⁶-B)
+C1=w³+(B-t⁶-3t²w)²-2
+D=A1²-4BC1, h²=D
+H=3tw²+(6t⁵-2B/(3t))w+2t⁹-20Bt³/3-2B²/(27t³)

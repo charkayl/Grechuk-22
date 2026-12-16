@@ -1,0 +1,5 @@
+2r³+3rs²−2q²s³=1
+s nonzero signed integer, q positive integer
+|s|<=150, |r|<=50000
+A=-2q², x=-s²+2Ars+2r², y=2q
+l=A+s³+6sr²-4Ar³, z=l-2q² or -l-2q²

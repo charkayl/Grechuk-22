@@ -1,0 +1,13 @@
+# Priorities for further work
+
+These are proposed tasks. They carry no assertion of success.
+
+| Priority | Starting material | Useful independent deliverable |
+|---|---|---|
+| Validate the fixed-curve theorem | [IV incidence](../research/phase_04/Incidence_Projection.md), [VI.9](../research/phase_06/Proven_Lemmas.md) | A check of singular specializations, exhaustion of reduction types and the passage from components to fixed sections |
+| Audit global counting | [IX.5](../research/phase_09/Integral_Point_Counting.md), [X.93–95](../research/phase_10_continuation/proofs/Primitive_Six_Terms.md) | Separate reports on the sieve estimates and on the exceptional locus in the external-input argument |
+| Test the existence criteria | [14X.19](../research/phase_10/Full_Spectrum.md), [X.3](../research/phase_10_continuation/proofs/Small_Ideals.md) | A proof of a lower bound for actual hits, or a precise account of the missing estimate |
+| Complete local audits | [X.16 certificates](../research/phase_10_continuation/proofs/Cartier_Certificates.md), [X.139](../research/phase_10_continuation/proofs/Local_Disc_Budget.md) | Independent full finite-field regeneration and separate verification of single-end versus two-end inequalities |
+| Extend formal coverage | [Formal declarations](../research/phase_01/Lean_Verification_Report.md) | A versioned statement with explicit hypotheses, minimal imports and a reproducible kernel check |
+
+See [contribution instructions](../CONTRIBUTING.md) before filing a review. Cite source hashes when comparing editions.

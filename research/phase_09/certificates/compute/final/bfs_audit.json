@@ -1,0 +1,611 @@
+{
+  "source_file": "predecessors.py",
+  "source_sha256": "24009a9ac499dab8b863158810d173f695ae030acbf8a2aaceb862ed7531bbed",
+  "source_sample_file": "predecessors.json",
+  "sample_sha256": "903bf84996182d7e5f70212f06c835a052b78308957d4384faffafcb82d9ccf7",
+  "seed_input": [
+    [
+      8,
+      7,
+      -15
+    ],
+    [
+      301,
+      330,
+      -108649
+    ],
+    [
+      -2,
+      3,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      -7,
+      8,
+      -69
+    ]
+  ],
+  "seed_input_matches_predecessor_main": true,
+  "equivalence_and_canonical_representative": "(x,|y|,min(z,-z-y^2))",
+  "visited_orbit_classes": [
+    {
+      "canonical": [
+        "8",
+        "7",
+        "-34"
+      ],
+      "sample": [
+        "8",
+        "7",
+        "-34"
+      ],
+      "level": 0
+    },
+    {
+      "canonical": [
+        "301",
+        "330",
+        "-108649"
+      ],
+      "sample": [
+        "301",
+        "330",
+        "-108649"
+      ],
+      "level": 0
+    },
+    {
+      "canonical": [
+        "-2",
+        "3",
+        "-10"
+      ],
+      "sample": [
+        "-2",
+        "3",
+        "-10"
+      ],
+      "level": 0
+    },
+    {
+      "canonical": [
+        "0",
+        "1",
+        "-2"
+      ],
+      "sample": [
+        "0",
+        "1",
+        "-2"
+      ],
+      "level": 0
+    },
+    {
+      "canonical": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "sample": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "level": 0
+    },
+    {
+      "canonical": [
+        "-7",
+        "8",
+        "-69"
+      ],
+      "sample": [
+        "-7",
+        "8",
+        "-69"
+      ],
+      "level": 0
+    }
+  ],
+  "class_count": 6,
+  "raw_incoming_records": 16,
+  "torsion_records": 16,
+  "quotient_labelled_arcs": 15,
+  "torsion_records_detail": [
+    {
+      "target": [
+        -2,
+        3,
+        -10
+      ],
+      "edge": [
+        "zp",
+        [
+          "-2",
+          "3",
+          "-10"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 6
+        }
+      ],
+      "source": [
+        "-2",
+        "3",
+        "-10"
+      ],
+      "source_class": [
+        "-2",
+        "3",
+        "-10"
+      ]
+    },
+    {
+      "target": [
+        -2,
+        3,
+        -10
+      ],
+      "edge": [
+        "zp",
+        [
+          "-2",
+          "-3",
+          "-10"
+        ],
+        false,
+        {
+          "residue": 5,
+          "modulus": 6
+        }
+      ],
+      "source": [
+        "-2",
+        "-3",
+        "-10"
+      ],
+      "source_class": [
+        "-2",
+        "3",
+        "-10"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "y",
+        [
+          "0",
+          "1",
+          "1"
+        ],
+        false,
+        {
+          "residue": 2,
+          "modulus": 3
+        }
+      ],
+      "source": [
+        "0",
+        "1",
+        "1"
+      ],
+      "source_class": [
+        "0",
+        "1",
+        "-2"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "y",
+        [
+          "0",
+          "1",
+          "-2"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 3
+        }
+      ],
+      "source": [
+        "0",
+        "1",
+        "-2"
+      ],
+      "source_class": [
+        "0",
+        "1",
+        "-2"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "z",
+        [
+          "0",
+          "-1",
+          "-2"
+        ],
+        false,
+        {
+          "residue": 2,
+          "modulus": 3
+        }
+      ],
+      "source": [
+        "0",
+        "-1",
+        "-2"
+      ],
+      "source_class": [
+        "0",
+        "1",
+        "-2"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "z",
+        [
+          "0",
+          "1",
+          "-2"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 3
+        }
+      ],
+      "source": [
+        "0",
+        "1",
+        "-2"
+      ],
+      "source_class": [
+        "0",
+        "1",
+        "-2"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "zp",
+        [
+          "-2",
+          "3",
+          "-10"
+        ],
+        false,
+        {
+          "residue": 2,
+          "modulus": 6
+        }
+      ],
+      "source": [
+        "-2",
+        "3",
+        "-10"
+      ],
+      "source_class": [
+        "-2",
+        "3",
+        "-10"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "zp",
+        [
+          "-2",
+          "-3",
+          "-10"
+        ],
+        false,
+        {
+          "residue": 4,
+          "modulus": 6
+        }
+      ],
+      "source": [
+        "-2",
+        "-3",
+        "-10"
+      ],
+      "source_class": [
+        "-2",
+        "3",
+        "-10"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "zp",
+        [
+          "0",
+          "1",
+          "-2"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 3
+        }
+      ],
+      "source": [
+        "0",
+        "1",
+        "-2"
+      ],
+      "source_class": [
+        "0",
+        "1",
+        "-2"
+      ]
+    },
+    {
+      "target": [
+        0,
+        1,
+        -2
+      ],
+      "edge": [
+        "zp",
+        [
+          "0",
+          "-1",
+          "-2"
+        ],
+        false,
+        {
+          "residue": 2,
+          "modulus": 3
+        }
+      ],
+      "source": [
+        "0",
+        "-1",
+        "-2"
+      ],
+      "source_class": [
+        "0",
+        "1",
+        "-2"
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        -1
+      ],
+      "edge": [
+        "x",
+        [
+          "1",
+          "0",
+          "1"
+        ],
+        true,
+        {
+          "residue": 1,
+          "modulus": 2
+        }
+      ],
+      "source": [
+        "1",
+        "0",
+        "1"
+      ],
+      "source_class": [
+        "1",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        -1
+      ],
+      "edge": [
+        "x",
+        [
+          "1",
+          "0",
+          "-1"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 2
+        }
+      ],
+      "source": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "source_class": [
+        "1",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        -1
+      ],
+      "edge": [
+        "z",
+        [
+          "1",
+          "0",
+          "-1"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 2
+        }
+      ],
+      "source": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "source_class": [
+        "1",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        -1
+      ],
+      "edge": [
+        "zp",
+        [
+          "-2",
+          "3",
+          "-10"
+        ],
+        false,
+        {
+          "residue": 3,
+          "modulus": 6
+        }
+      ],
+      "source": [
+        "-2",
+        "3",
+        "-10"
+      ],
+      "source_class": [
+        "-2",
+        "3",
+        "-10"
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        -1
+      ],
+      "edge": [
+        "zp",
+        [
+          "-2",
+          "-3",
+          "-10"
+        ],
+        false,
+        {
+          "residue": 3,
+          "modulus": 6
+        }
+      ],
+      "source": [
+        "-2",
+        "-3",
+        "-10"
+      ],
+      "source_class": [
+        "-2",
+        "3",
+        "-10"
+      ]
+    },
+    {
+      "target": [
+        1,
+        0,
+        -1
+      ],
+      "edge": [
+        "zp",
+        [
+          "1",
+          "0",
+          "-1"
+        ],
+        false,
+        {
+          "residue": 1,
+          "modulus": 2
+        }
+      ],
+      "source": [
+        "1",
+        "0",
+        "-1"
+      ],
+      "source_class": [
+        "1",
+        "0",
+        "-1"
+      ]
+    }
+  ],
+  "nonintegral_stop": null,
+  "all_seen_points_integral": true,
+  "closure_scope": "only the six authorized predecessor sample targets, iterated under incoming(); no global claim",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

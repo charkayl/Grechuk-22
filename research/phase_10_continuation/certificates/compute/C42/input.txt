@@ -1,0 +1,4 @@
+F13, 4x^3+K^2-y^4=8
+x8=-d^2, K12=2d^3, d=4
+normalized y=t^5+a t^3+b t^2+c t+d0
+search range a,b,c,d0 in F13, L in kernel of X.15 linear system

@@ -1,0 +1,7 @@
+2r³+3rs²−2q²s³=e³
+r,s signed odd, |r|,|s|<=80
+e positive odd divisor of s²+2r², gcd(r,s)=gcd(r,e)=gcd(s,e)=1
+q>=0
+R=r/e, S=s/e
+Compare (2R,-2S)_2 with -(2/|se|), then -(rs/e).
+A=-2q², W=s, B=r in X.31

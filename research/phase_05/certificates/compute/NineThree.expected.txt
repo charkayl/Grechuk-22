@@ -1,0 +1,1 @@
+CASE 7,9,3 [b:c] in P1(F13) q deg4 all leading coeffs: q=4798248 pointmask=1457 lambda=2934 exact-square-hits=0

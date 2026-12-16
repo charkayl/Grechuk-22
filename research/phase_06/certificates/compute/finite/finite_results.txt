@@ -1,0 +1,29 @@
+Normalized F_13 residue table.
+Input: 24 normalized residue tuples from copied disc_proof.log.
+Reparameterization: T=u/r-1/(18r); X=r^4 x(T), Y=r^3 y(T), W=r^6(z(T)+y(T)^2/2).
+For each row check X^3+W^2-Y^4/4=2r^12. Section coefficients are determined successively by degrees 10,9,8,6,4,0 for X²−Y³=A·XY+k·W+B·Y²+C·X+D·Y+F.
+r= 1 pair=0 det=11 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 1 pair=1 det=11 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 2 pair=0 det= 8 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 2 pair=1 det= 8 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 3 pair=0 det= 8 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 3 pair=1 det= 8 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 4 pair=0 det= 7 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 4 pair=1 det= 7 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 5 pair=0 det=11 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 5 pair=1 det=11 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 6 pair=0 det= 7 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 6 pair=1 det= 7 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 7 pair=0 det= 7 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 7 pair=1 det= 7 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 8 pair=0 det=11 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 8 pair=1 det=11 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 9 pair=0 det= 7 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r= 9 pair=1 det= 7 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r=10 pair=0 det= 8 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r=10 pair=1 det= 8 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r=11 pair=0 det= 8 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r=11 pair=1 det= 8 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r=12 pair=0 det=11 curve=True section=True A,k,B,C,D,F=(3, 5, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+r=12 pair=1 det=11 curve=True section=True A,k,B,C,D,F=(3, 8, 6, 11, 1, 4) rem=[] k_unit=True Y1/k=3 2Y1/k+1=7 X4,Y2=5,2
+PASS all24=True; rows=24; determinants units=True; all k units and Y1/k=3=True

@@ -1,0 +1,9 @@
+a=1, U=1, V=12, P=(0,5,0,2), W=(0,4,0,5,0,7,0,7,0,3,0,10,0,9,0,0,0,7), sf=9
+mode=0 character filter leaves 6721286
+p=13 m=5 total=86882562 passed=1 sfmin=8
+mode=1 character filter leaves 2985
+p=13 m=2 total=39546 passed=0 sfmin=5
+mode=2 character filter leaves 3096
+p=13 m=2 total=39546 passed=0 sfmin=5
+mode=3 character filter leaves 4
+p=13 m=-1 total=18 passed=0 sfmin=2

@@ -42,3 +42,7 @@ flowchart TD
 | X.130–135 global inputs and the two local exclusions | Conditional exponent $1/104$ | Only the designated multiplication pairs |
 
 The two arithmetic chains use distinct inputs. See the [detailed dependency graph](../research/phase_11/Theorem_Dependency_Graph.md).
+
+## Phase XII
+
+[The phase graph](../research/phase_12/Theorem_Dependency_Graph.md) traces the inputs and missing steps. XII.1 and XII.2 are independent of VQ. XII.3 needs VQ, VI.7 and X.85, with an exceptional set. XI.2 still uses X.48. XII.4 separates a finite lower-degree check from the upper-degree proof. Removing VI.7 leaves the growth decomposition of XII.5 without the square-root threshold. XII.6 separates the local divisor argument from the conditional arithmetic reduction. The explicit witnesses are independent of these chains.

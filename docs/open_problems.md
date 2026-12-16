@@ -13,3 +13,7 @@
 ## After Phase XI
 
 The specified single-end cases $n=21,27$ have now been treated. The next candidate is $(n,w)=(30,28)$. Can the general divisor estimate force enough simple roots to exclude further degrees? Can the fibre bound be complemented by a statement about how often fibres are nonempty? See [XI research directions](../research/phase_11/NEXT_SESSION.md).
+
+## After Phase XII
+
+Can one prove any divergent lower bound for $N(T)$ at the fixed right-hand side 2? Can a fixed two-step rule meet the square condition infinitely often in the surviving degree range? The [division analysis](../research/phase_12/Division_Extensions.md) also leaves $(n,w)=(30,28)$ unresolved.

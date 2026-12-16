@@ -84,6 +84,19 @@ def main():
             replay(work, "phase_08/certificates/lead/" + stem + ".py", compare=True)
         replay(work, "phase_10/replay_kernel.py")
         replay(work, "phase_11/checks/verify.py")
+        replay(work, "phase_12/scripts/verify.py")
+        replay(work, "phase_12/agent_lit/CheckMod9.py")
+        tables = work / "phase_12/checks/T38"
+        centres = tables / "centres.csv"
+        summary = tables / "centres.json"
+        expected_rows = centres.read_text("utf8").splitlines()
+        expected_summary = json.loads(summary.read_bytes())
+        assert len(expected_rows) == 626
+        centres.unlink()
+        summary.unlink()
+        replay(work, "phase_12/scripts/centres.py")
+        assert centres.read_text("utf8").splitlines() == expected_rows
+        assert json.loads(summary.read_bytes()) == expected_summary
         prefix = "phase_10_continuation/certificates/"
         replay(work, prefix + "review/real12_fraction.py", "../compute/center.txt")
         folder = work / prefix / "lead/cartier"

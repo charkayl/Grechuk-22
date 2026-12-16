@@ -1,0 +1,81 @@
+{
+  "max_budget": 1444,
+  "max_coordinate": 4385001099,
+  "tab_size": 113535,
+  "firstT>0": {
+    "n": 125,
+    "at_most_firstT": [
+      10,
+      19,
+      11,
+      2,
+      1
+    ],
+    "at_most_firstT_squared": [
+      61,
+      119,
+      21,
+      5,
+      3
+    ],
+    "any4_le_firstT": 25,
+    "any4_le_firstT_squared": 124
+  },
+  "firstT>10": {
+    "n": 89,
+    "at_most_firstT": [
+      0,
+      3,
+      2,
+      0,
+      0
+    ],
+    "at_most_firstT_squared": [
+      34,
+      83,
+      9,
+      0,
+      0
+    ],
+    "any4_le_firstT": 5,
+    "any4_le_firstT_squared": 88
+  },
+  "firstT>20": {
+    "n": 57,
+    "at_most_firstT": [
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "at_most_firstT_squared": [
+      18,
+      52,
+      5,
+      0,
+      0
+    ],
+    "any4_le_firstT": 2,
+    "any4_le_firstT_squared": 56
+  },
+  "firstT>30": {
+    "n": 22,
+    "at_most_firstT": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "at_most_firstT_squared": [
+      5,
+      22,
+      1,
+      0,
+      0
+    ],
+    "any4_le_firstT": 0,
+    "any4_le_firstT_squared": 22
+  }
+}

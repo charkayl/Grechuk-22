@@ -14,6 +14,19 @@ have finitely or infinitely many points in $\mathbb Z^3$?
 
 Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 16 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
 
+## Phase XII · v0.3.0
+
+How many distinct signed pairs $(x,y)$ admit an integer $z$? [Phase XII](research/phase_12/README.md) counts them in the box $\lvert x\rvert\le T^4$, $\lvert y\rvert\le T^3$, with no cutoff on $z$.
+
+| Region | Signed pairs | Ordered triples | Evidence |
+|---|---:|---:|---|
+| $T=38$ | 249 | 498 | [Complete finite search](research/phase_12/Numerical_Experiments.md) |
+| $T\ge160$ | at least 313 | at least 626 | [Explicit witnesses](research/phase_12/checks/T38/enriched.csv) |
+
+The second row includes points found outside the first box by keeping the same $x$ bound and removing the $y$ cutoff. The exact value of $N(160)$ remains unknown. [XII.1](research/phase_12/proofs/False_Hits.md) counts near misses that pass congruence tests. [XII.5](research/phase_12/Counting_Lower_Bounds.md) constrains growth if the integral points are Zariski non-dense. Neither result gives a divergent lower bound.
+
+[Six results and hypotheses](docs/main_results.md#phase-xii) · [Internal review](research/phase_12/Independent_Audit.md) · [Reproduce the counts](verification/README.md#phase-xii)
+
 ## Phase XI · v0.2.0
 
 [Phase XI](research/phase_11/README.md) studies two separate questions. Under the stated truncated Vojta inequality, the number of integral points in any one coordinate fibre has a common upper bound. This leaves open how many fibres are nonempty. Under different arithmetic assumptions, [XI.6](research/phase_11/proofs/Double_104.md) bounds the number of distinct nontrivial multiplication pairs with integral output and $\lvert x_{\mathrm{out}}\rvert\le B$ by $O(B^{1/104})$. This count excludes points with no such predecessor.
@@ -53,6 +66,7 @@ The source manuscripts and internal reports are predominantly in Chinese. Histor
 | [X, 14 December](research/phase_10/Proven_Lemmas.md) | Square detection and the frequency sum, cited here as 14X |
 | [X, continuation](research/phase_10_continuation/Proven_Lemmas.md) | X.1–139, including small ideals, external height inputs and [local disc bounds](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
 | [XI](research/phase_11/Mathematical_Signoff.md) | Uniform fibre bounds, moving centres, divisor constraints and the single-end cases $n=21,27$ |
+| [XII](research/phase_12/Mathematical_Signoff.md) | Weighted counts, false positives, moving divisors and two-step tangent rules |
 
 ## Reproduce and review
 
@@ -71,4 +85,4 @@ Priorities include checking the exceptional sets in counting arguments, testing 
 
 This is independent AI-assisted research. AI systems participated in derivations, programming, cross-checks and editing. Internal AI reviews are distinct from external peer review. Only specific Lean declarations have kernel checks. No endorsement by Grechuk is implied.
 
-Cite **charkayl, Grechuk-22, v0.2.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.
+Cite **charkayl, Grechuk-22, v0.3.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.

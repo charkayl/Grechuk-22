@@ -222,5 +222,75 @@
     "classification": "finite",
     "scope": "86 ordered triples for absolute x at most 600",
     "review": null
+  },
+  {
+    "id": "XII.1",
+    "source": "research/phase_12/proofs/False_Hits.md",
+    "classification": "written",
+    "scope": "Growing congruence moduli and shrinking windows count non-solutions on interior rectangles",
+    "review": "research/phase_12/agent_review/False_Hits.md"
+  },
+  {
+    "id": "XII.2",
+    "source": "research/phase_12/agent_review/Radical_and_Count.md",
+    "classification": "written",
+    "scope": "Exceptional integer count for the minimum rational-centre cost",
+    "review": "research/phase_12/Independent_Audit.md"
+  },
+  {
+    "id": "XII.3",
+    "source": "research/phase_12/proofs/Moving_Budget.md",
+    "classification": "conditional",
+    "scope": "Uniform repeated factors for bounded-degree low-height affine SNC divisors under VQ, VI.7 and X.85",
+    "review": "research/phase_12/agent_review/Moving_Budget_Audit.md"
+  },
+  {
+    "id": "XII.4.upper",
+    "source": "research/phase_12/proofs/Two_Tangents.md",
+    "classification": "written",
+    "scope": "Necessary pole order at most 91, or 88 for U=-V, for one fixed parent and rational second step",
+    "review": "research/phase_12/agent_lit/UniformReview.md"
+  },
+  {
+    "id": "XII.4.lower",
+    "source": "research/phase_12/agent_lit/DoubleTangent.md",
+    "classification": "computer-assisted",
+    "scope": "Necessary pole order at least six in the fixed two-step model, using the mod-13 sieve",
+    "review": "research/phase_12/proofs/Two_Tangents.md"
+  },
+  {
+    "id": "XII.5",
+    "source": "research/phase_12/Counting_Lower_Bounds.md",
+    "classification": "written",
+    "scope": "Growth decomposition assuming Zariski non-density, with the square-root threshold from VI.7",
+    "review": "research/phase_12/agent_review/Radical_and_Count.md"
+  },
+  {
+    "id": "XII.6.local",
+    "source": "research/phase_12/Division_Extensions.md",
+    "classification": "written",
+    "scope": "Local defect bounds for doubling curves under the stated pole and reduction hypotheses",
+    "review": "research/phase_12/agent_review/Division_Extension.md"
+  },
+  {
+    "id": "XII.6.count",
+    "source": "research/phase_12/Division_Extensions.md",
+    "classification": "conditional",
+    "scope": "Fixed-y signed doubling under XI.6 assumptions with radical threshold strictly above 5/7 or 3/4",
+    "review": "research/phase_12/Independent_Audit.md"
+  },
+  {
+    "id": "XII.box",
+    "source": "research/phase_12/Numerical_Experiments.md",
+    "classification": "finite",
+    "scope": "249 signed pairs at T=38 and at least 313 for T>=160",
+    "review": "research/phase_12/agent_lit/CountingReview.md"
+  },
+  {
+    "id": "XII.model",
+    "source": "research/phase_12/Local_Densities.md",
+    "classification": "experiment",
+    "scope": "Heuristic slope using a finite product over primes through two million",
+    "review": "research/phase_12/agent_lit/CountingReview.md"
   }
 ]

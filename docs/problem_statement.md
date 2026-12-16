@@ -12,6 +12,8 @@ Conversely a signed factor pair with nonnegative square sum gives $z=-u$ and bot
 
 Let $R(x)$ count these ordered pairs $(y,z)$ at $x$ and $A(N)=\sum_{\lvert x\rvert\le N}R(x)$. An orbit count identifies symmetries such as $y\mapsto-y$ and $z\mapsto-z-y^2$. The convention matters for fixed points. The [cross-stage audit](../research/cross_stage/Contradictions_and_Gaps.md) reconciles two early searches with different regions.
 
+[Phase XII](../research/phase_12/Counting_Lower_Bounds.md) uses a different count $N(T)$. It counts signed pairs $(x,y)$ with $\lvert x\rvert\le T^4$ and $\lvert y\rvert\le T^3$ for which $y^4-4x^3+8$ is a square. Each pair is counted once regardless of the number of roots in $z$.
+
 The projective model is $X^3+Y^2Z+Z^2W=2W^3$. Curve degrees refer to this embedding. Integrality always refers to $W=1$. A rational parametrization may have no usable integral seed on its normalization.
 
 [Sources](bibliography.md) · [Results](main_results.md) · [Back](../README.md)

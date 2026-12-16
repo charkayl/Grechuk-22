@@ -14,3 +14,7 @@
 ## Phase XI corrections
 
 A bound depending on each chosen centre does not yield the uniform bound of XI.2. The proof uses a fixed ambient variety and treats exceptional strata separately. The torsion example in [the failure register](../research/phase_11/Failed_Approaches.md) also explains why the squarefree conclusion concerns finiteness of pairs and permits exceptions.
+
+## Phase XII
+
+[XII.1](../research/phase_12/proofs/False_Hits.md) exhibits many non-solutions passing the proposed real and congruence tests. The [numerical audit](../research/phase_12/agent_lit/CountingReview.md) corrected the negative-branch tail exponent from $-3/4$ to $-1/4$. The forecast 197.41 was withdrawn. The corrected heuristic gives about 222.88 pairs at $T=38$ against 249 observed. The 38 counts are nested. See [other failed approaches](../research/phase_12/Failed_Approaches.md).

@@ -14,6 +14,19 @@ $$
 
 Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 16 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
 
+## 第十二阶段 · v0.3.0
+
+[本阶段](research/phase_12/README.md)用 $N(T)$ 统计满足 $\lvert x\rvert\le T^4$、$\lvert y\rvert\le T^3$ 且存在整数 $z$ 的不同数对 $(x,y)$。保留 $y$ 的正负号，零只计一次，$z$ 不限高。
+
+| 范围 | 带符号数对 | 有序三元组 | 依据 |
+|---|---:|---:|---|
+| $T=38$ | 249 | 498 | [完整枚举](research/phase_12/Numerical_Experiments.md) |
+| $T\ge160$ | 至少 313 | 至少 626 | [逐点见证](research/phase_12/checks/T38/enriched.csv) |
+
+保留第一行的 $x$ 范围并放开 $y$ 的限制，可以找到更多整点。它们在 $T=160$ 时全部进入计数范围，$N(160)$ 的精确值仍未知。[XII.1](research/phase_12/proofs/False_Hits.md) 量化通过同余筛的近似非解。[XII.5](research/phase_12/Counting_Lower_Bounds.md) 给出整点不 Zariski 稠密时的增长限制。目前尚未证明随 $T$ 发散的下界。
+
+[六项结果与前提](research/phase_12/Mathematical_Signoff.md) · [内部复核](research/phase_12/Independent_Audit.md) · [复现计数](verification/README.md#phase-xii)
+
 ## 第十一阶段 · v0.2.0
 
 在指定的截断 Vojta 不等式下，[XI.1](research/phase_11/proofs/Fibre.md) 给出四个方向的统一纤维点数上界。这个结论仍允许无穷多个纤维非空。另在整数 abc、四项 HA、Siegel 及历史归约等前提下，[XI.6](research/phase_11/proofs/Double_104.md) 将 $\lvert x_{\rm out}\rvert\le B$ 的非平凡倍点回整点对计数界改进为 $O(B^{1/104})$。该界只覆盖具有指定倍点前驱的情形。
@@ -45,6 +58,7 @@ Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.085
 | [X，12 月 14 日](research/phase_10/Proven_Lemmas.md) | 平方检测和频率和，引用前缀为 14X |
 | [X，续期](research/phase_10_continuation/Proven_Lemmas.md) | 小理想、条件性高度估计及三进局部分析，收至 [X.139](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
 | [XI](research/phase_11/README.md) | 统一纤维界、移动中心、整除条件与单端次数 21、27 的排除 |
+| [XII](research/phase_12/Mathematical_Signoff.md) | 自然盒计数、近似非解、移动除子与两步切线限制 |
 
 ## 复现与参与
 
@@ -61,4 +75,4 @@ python -B verification/verify.py core
 
 本项目为独立的 AI 辅助数学研究。AI 参与推导、编程、交叉审查和编辑。项目内部的 AI 复核不等同于正式同行评审。只有特定声明经过 Lean 内核核验。本项目不代表 Grechuk 本人。
 
-建议引用 **charkayl, Grechuk-22, v0.2.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。
+建议引用 **charkayl, Grechuk-22, v0.3.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。

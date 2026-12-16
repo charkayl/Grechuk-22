@@ -12,3 +12,7 @@ For proof-specific references consult the phase bibliographies on [geometry](../
 ## Phase XI sources
 
 Phase XI uses a [later external snapshot](https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676) for its [literature audit](../research/phase_11/Literature_Audit.md). The earlier snapshot remains relevant to X. The [34-file inventory](../research/phase_11/checks/source_manifest.json) and [18 recorded comparisons](../research/phase_11/agent_lit/mit_hash_check.csv) identify specific files. The project treats the [VQ input](../research/phase_11/Effective_Vojta.md) explicitly as conditional. Archived digests alone cannot validate a theorem.
+
+## Phase XII sources
+
+The [literature review](../research/phase_12/agent_lit/Literature.md) checks the numbering and the scope of projected constructions. For the deterministic primality range used in [the finite search](../research/phase_12/Numerical_Experiments.md), see J. Sorenson and J. Webster, [Strong pseudoprimes to twelve prime bases](https://arxiv.org/abs/1509.00864), Theorem 1.1.

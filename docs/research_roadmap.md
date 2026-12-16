@@ -15,3 +15,7 @@ See [contribution instructions](../CONTRIBUTING.md) before filing a review. Cite
 ## Phase XI follow-up
 
 Inspect [the two independent review paths](../research/phase_11/Independent_Audit.md). Priority checks include the special subvarieties in XI.2–3, the stable-disc arguments at degree 27, and the first remaining case $(30,28)$. Keep the conjectural general extension separate from the signed-off cases. [Detailed directions](../research/phase_11/NEXT_SESSION.md).
+
+## Phase XII follow-up
+
+Audit [the fixed-target argument](../research/phase_12/Counting_Lower_Bounds.md) starting at the missing signed minor-arc estimate. Check the two-step sieve and the uniformity in the moving-divisor exception set separately. See the [handover](../research/phase_12/NEXT_SESSION.md) for precise entry points.

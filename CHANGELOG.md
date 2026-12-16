@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-16
+
+- Added [Phase XII](research/phase_12/README.md) through XII.6, its internal reviews, 38 nested counts, explicit witnesses and the corrected density calculation.
+- Documented the difference between the exact count at $T=38$ and the witness bound for $T\ge160$. The finiteness question remains open.
+- Added offline checks for the witnesses, block records, rational centres and 18 cases modulo 9. The [reproduction guide](verification/README.md#phase-xii) covers the separate search and tangent checks.
+
 ## 0.2.0 — 2026-12-16
 
 - Added [Phase XI](research/phase_11/README.md), six numbered manuscripts, their internal reviews and the selected X.139 passages used by XI.4 and XI.6.

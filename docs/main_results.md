@@ -52,3 +52,23 @@ Write $s$ for any of $x,y,z,-z-y^2$. Use logarithmic heights and let $\operatorn
 [**XI.4**](../research/phase_11/proofs/Double_96.md) and [**XI.6**](../research/phase_11/proofs/Double_104.md) exclude the indicated single-end models at $n=21$ and $n=27$. Their local arguments are independent of the external height inputs. See the [degree-21 review](../research/phase_11/agent_geo/n21.md), [degree-27 derivation](../research/phase_11/agent_lit/n27.md) and [cross-check](../research/phase_11/agent_geo/division.md).
 
 For the global application retain integer abc, the four-term HA inequality with exceptional set, Siegel's theorem and the previous reductions, including [X.130](../research/phase_10_continuation/proofs/Double_Curves.md). Count distinct rational input and integral output pairs for one nontrivial multiplication in the stated four-fibre model with $\lvert x_{\rm out}\rvert\le B$. The previous exponent $1/72$ becomes $1/96$ and then $1/104$. The resulting upper bound gives neither an absolute height bound nor a count of all integral points.
+
+## Phase XII
+
+The [register](../research/phase_12/Mathematical_Signoff.md) and [internal review](../research/phase_12/Independent_Audit.md) cover the following statements. The written arguments have no Lean certification in this phase. Use the [signed-pair convention](problem_statement.md).
+
+### Counting and exceptional sets
+
+- **[XII.1](../research/phase_12/proofs/False_Hits.md)** gives a written estimate on fixed rectangles away from $X=0$ with $Y^4-4X^3$ uniformly positive. For $M\le T^{2/3}$ and $0<\Delta\le1/3$ it counts congruence hits at distance in $[\Delta/2,\Delta)$ above the larger real root, with error $O_\epsilon(T^{19/3+\epsilon})$. The main term dominates for $M/\Delta\le T^{2/3-\eta}$ with fixed $\eta>0$. Every such hit misses the square condition.
+- **[XII.2](../research/phase_12/agent_review/Radical_and_Count.md)** bounds the number of integers $\lvert s\rvert\le X$ admitting a reduced centre $a/b$ with $b>0$, $bs\ne a$ and $\max(\lvert a\rvert,b)\operatorname{rad}\lvert bs-a\rvert\le Y$. The written bound is $O_\epsilon(YX^\epsilon)$ for $X\ge2$ and $1\le Y\le X$. This estimate concerns ordinary integers.
+- **[XII.3](../research/phase_12/proofs/Moving_Budget.md)** assumes VQ, classical geometric inputs, VI.7 and X.85. Fix the degree bound and the logarithmic coefficient height limit $\lambda(T)=o(\log T)$. On each shell, outside $O_\epsilon(T^{1/2+\epsilon})$ points, the ratio of absolute value to radical is at most $T^{1+\epsilon}$ simultaneously for nonzero evaluations of the admissible primitive polynomials. Their affine zero divisors must be geometrically reduced with simple normal crossings. Products must satisfy the same conditions. The constants can depend on both fixed bounds.
+
+### Constructions and growth
+
+- **[XII.4](../research/phase_12/proofs/Two_Tangents.md)** fixes one integral parent $UV=a^3-2$ and one rational second-step rule. Infinitely many integral square hits require $P=A/(uv)$ and $6\le d=\deg A-6\le91$, with upper limit 88 for $U=-V$. The upper estimate is written. The lower estimate uses a [finite mod-13 calculation](../research/phase_12/agent_lit/DoubleTangent.md). No surviving degree guarantees a construction.
+- **[XII.5](../research/phase_12/Counting_Lower_Bounds.md)** is an implication. Under Zariski non-density, $N(T)$ is a finite sum of positive multiples of powers of $T$, plus $c\log T+O(1)$ for $c\ge0$. The sum may be empty. VI.7 bounds the exponents by $1/2$. An unbounded ratio $N(T)/\sqrt T$ would force density. The premise and this growth criterion both remain undecided.
+- **[XII.6](../research/phase_12/Division_Extensions.md)** gives local multiplicity estimates. The arithmetic count assumes integer abc, four-term HA, Siegel and the X.130 reductions. Restrict to signed doubling preserving $y$, with $\lvert x_{\rm out}\rvert\le B$ and $\operatorname{rad}\lvert J\rvert\ge\lvert J\rvert^\theta$, where $J=2z_{\rm in}+y^2$. The exponents are $1/112$ for $\theta>5/7$ and $1/120$ for $\theta>3/4$. The general conditional exponent of XI.6 remains $1/104$. The $n=30$ case remains open.
+
+### Finite evidence
+
+The [search](../research/phase_12/Numerical_Experiments.md) scanned 4,170,273 values of $x$ and 47,377,565 unordered absolute factor pairs. Of 157 orbits, 125 meet the $T=38$ box, giving 249 signed pairs. All 313 signed pairs in the wider scan enter by $T=160$. [Direct substitution](../research/phase_12/scripts/verify.py) suffices for the lower bound. Exactness at 38 also relies on complete factor enumeration. The [model](../research/phase_12/Local_Densities.md) uses primes through two million and suggests a slope near 5.86515. Convergence to this slope is unproved.

@@ -32,3 +32,23 @@ We label reliance on recent specialized external inputs explicitly as **conditio
 | [X.138–139](../research/phase_10_continuation/proofs/Local_Disc_Budget.md) | Local written argument under the specified characteristic-zero parameter and unit assumptions. The final strict global inequality is single-ended. The residual interval remains possible. See [R105](../research/phase_10_continuation/certificates/review/R105.md) and [B53](../research/phase_10_continuation/certificates/recheck/B53.md). |
 
 [Internal review index](../research/phase_10_continuation/Independent_Audit.md) · [Outstanding issues](open_problems.md)
+
+## Phase XI
+
+The [phase register](../research/phase_11/Mathematical_Signoff.md) and [review ledger](../research/phase_11/Independent_Audit.md) distinguish two chains of reasoning. The historical status labels in review drafts refer to the time they were written. No Phase XI result has been formalized in Lean.
+
+### Coordinates and heights
+
+Write $s$ for any of $x,y,z,-z-y^2$. Use logarithmic heights and let $\operatorname{rad}(m)$ be the product of the distinct prime factors of a positive integer $m$.
+
+- **[XI.1](../research/phase_11/proofs/Fibre.md)** assumes the [rational-point truncated Vojta inequality (VQ)](../research/phase_11/Effective_Vojta.md) and classical curve results. A single unspecified constant bounds the number of integral points with $s=t$ for every integer $t$ and all four choices of $s$. It does not bound the number of admissible $t$.
+- **[XI.2](../research/phase_11/proofs/Moving_Centre.md)** also uses [X.48](../research/phase_10_continuation/proofs/All_Shifted_Z.md). For $c=a/b$ in lowest terms with $b>0$ and $bs(P)\ne a$, it gives $h(P)\ll 1+h(c)+\log\operatorname{rad}|bs(P)-a|$ uniformly in the centre and point. The review addresses a boundary case where an end maps to the centre.
+- **[XI.3](../research/phase_11/proofs/Polynomial.md)** is a conditional consequence. For variable integral polynomials of degree between one and a fixed $D$, the logarithmic coefficient height and $\log\operatorname{rad}|F(s)|$ control $h(P)$ when $F(s)\ne0$. The constant may depend on $D$.
+
+### Local exclusions and a restricted count
+
+[**XI.5**](../research/phase_11/proofs/Division.md) works in characteristic zero with one or two ends, prescribed pole orders, $eJ^2=4X^3+8+cL^4$ and $J\mid X^2$. Under its geometric hypotheses the divisor estimate (8) forces $J\nmid X$. The separate arithmetic deduction $\operatorname{rad}|J|\ll |J|^{14/15}$ for the specified fixed-$y$ doubling pairs requires the global reduction.
+
+[**XI.4**](../research/phase_11/proofs/Double_96.md) and [**XI.6**](../research/phase_11/proofs/Double_104.md) exclude the indicated single-end models at $n=21$ and $n=27$. Their local arguments are independent of the external height inputs. See the [degree-21 review](../research/phase_11/agent_geo/n21.md), [degree-27 derivation](../research/phase_11/agent_lit/n27.md) and [cross-check](../research/phase_11/agent_geo/division.md).
+
+For the global application retain integer abc, the four-term HA inequality with exceptional set, Siegel's theorem and the previous reductions, including [X.130](../research/phase_10_continuation/proofs/Double_Curves.md). Count distinct rational input and integral output pairs for one nontrivial multiplication in the stated four-fibre model with $\lvert x_{\rm out}\rvert\le B$. The previous exponent $1/72$ becomes $1/96$ and then $1/104$. The resulting upper bound gives neither an absolute height bound nor a count of all integral points.

@@ -14,6 +14,12 @@ have finitely or infinitely many points in $\mathbb Z^3$?
 
 Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 16 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
 
+## Phase XI · v0.2.0
+
+[Phase XI](research/phase_11/README.md) studies two separate questions. Under the stated truncated Vojta inequality, the number of integral points in any one coordinate fibre has a common upper bound. This leaves open how many fibres are nonempty. Under different arithmetic assumptions, [XI.6](research/phase_11/proofs/Double_104.md) bounds the number of distinct nontrivial multiplication pairs with integral output and $\lvert x_{\mathrm{out}}\rvert\le B$ by $O(B^{1/104})$. This count excludes points with no such predecessor.
+
+[Statements and hypotheses](docs/main_results.md#phase-xi) · [Internal reviews](research/phase_11/Independent_Audit.md) · [Finite checks](research/phase_11/checks/test.json)
+
 ## What the archive establishes within its stated hypotheses
 
 For each fixed $x$, set $u=-z$ and $v=z+y^2$. Then $uv=x^3-2$ and $u+v=y^2$. Each fibre is finite. Infinitude requires a square sum for unboundedly many distinct $x$. The [Lean file](research/phase_01/Proof.lean) uses an equivalent signed factor convention.
@@ -46,6 +52,7 @@ The source manuscripts and internal reports are predominantly in Chinese. Histor
 | [IX](research/phase_09/Proven_Lemmas.md) | Moments and primitive points |
 | [X, 14 December](research/phase_10/Proven_Lemmas.md) | Square detection and the frequency sum, cited here as 14X |
 | [X, continuation](research/phase_10_continuation/Proven_Lemmas.md) | X.1–139, including small ideals, external height inputs and [local disc bounds](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
+| [XI](research/phase_11/Mathematical_Signoff.md) | Uniform fibre bounds, moving centres, divisor constraints and the single-end cases $n=21,27$ |
 
 ## Reproduce and review
 
@@ -64,4 +71,4 @@ Priorities include checking the exceptional sets in counting arguments, testing 
 
 This is independent AI-assisted research. AI systems participated in derivations, programming, cross-checks and editing. Internal AI reviews are distinct from external peer review. Only specific Lean declarations have kernel checks. No endorsement by Grechuk is implied.
 
-Cite **charkayl, Grechuk-22, v0.1.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.
+Cite **charkayl, Grechuk-22, v0.2.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.

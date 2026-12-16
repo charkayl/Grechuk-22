@@ -11,3 +11,7 @@ These are proposed tasks. They carry no assertion of success.
 | Extend formal coverage | [Formal declarations](../research/phase_01/Lean_Verification_Report.md) | A versioned statement with explicit hypotheses, minimal imports and a reproducible kernel check |
 
 See [contribution instructions](../CONTRIBUTING.md) before filing a review. Cite source hashes when comparing editions.
+
+## Phase XI follow-up
+
+Inspect [the two independent review paths](../research/phase_11/Independent_Audit.md). Priority checks include the special subvarieties in XI.2–3, the stable-disc arguments at degree 27, and the first remaining case $(30,28)$. Keep the conjectural general extension separate from the signed-off cases. [Detailed directions](../research/phase_11/NEXT_SESSION.md).

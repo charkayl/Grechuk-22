@@ -14,6 +14,12 @@ $$
 
 Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 16 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
 
+## 第十一阶段 · v0.2.0
+
+在指定的截断 Vojta 不等式下，[XI.1](research/phase_11/proofs/Fibre.md) 给出四个方向的统一纤维点数上界。这个结论仍允许无穷多个纤维非空。另在整数 abc、四项 HA、Siegel 及历史归约等前提下，[XI.6](research/phase_11/proofs/Double_104.md) 将 $\lvert x_{\rm out}\rvert\le B$ 的非平凡倍点回整点对计数界改进为 $O(B^{1/104})$。该界只覆盖具有指定倍点前驱的情形。
+
+[数学签核](research/phase_11/Mathematical_Signoff.md) · [项目内部复核](research/phase_11/Independent_Audit.md) · [有限样本](research/phase_11/checks/test.json)
+
 ## 已推进到哪里
 
 令 $u=-z,\ v=z+y^2$，则 $uv=x^3-2,\ u+v=y^2$。每个固定 $x$ 只有有限个候选。要证明无穷性，必须在无穷多个不同的 $x$ 上使因子和恰为平方。[Lean 中的等价表述](research/phase_01/Proof.lean)采用另一套因子符号。
@@ -38,6 +44,7 @@ Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.085
 | [IX](research/phase_09/Proven_Lemmas.md) | 原始点与全体整点矩上界 |
 | [X，12 月 14 日](research/phase_10/Proven_Lemmas.md) | 平方检测和频率和，引用前缀为 14X |
 | [X，续期](research/phase_10_continuation/Proven_Lemmas.md) | 小理想、条件性高度估计及三进局部分析，收至 [X.139](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
+| [XI](research/phase_11/README.md) | 统一纤维界、移动中心、整除条件与单端次数 21、27 的排除 |
 
 ## 复现与参与
 
@@ -54,4 +61,4 @@ python -B verification/verify.py core
 
 本项目为独立的 AI 辅助数学研究。AI 参与推导、编程、交叉审查和编辑。项目内部的 AI 复核不等同于正式同行评审。只有特定声明经过 Lean 内核核验。本项目不代表 Grechuk 本人。
 
-建议引用 **charkayl, Grechuk-22, v0.1.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。
+建议引用 **charkayl, Grechuk-22, v0.2.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。

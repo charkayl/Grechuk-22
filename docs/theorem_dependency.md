@@ -30,3 +30,15 @@ flowchart TD
 - The two-fibre [VII.9](../research/phase_07/All_Multipliers.md) and four-fibre [VIII.12](../research/phase_08/Four_Fiber_Dynamics.md) have different endpoints and operations. Do not transfer the finiteness quantifier between them.
 - External height inputs are separable. See the [input ledger](../research/phase_10_continuation/Arithmetic_Tensor_Geometry.md) and [independent hypothesis check](../research/phase_10_continuation/certificates/review/Tensor_Hypotheses.md). X.95 has a separate proof route from IX.5.
 - No node above settles the original question. For exact assumptions see the [result notes](main_results.md).
+
+## Phase XI
+
+| Inputs | Consequence | Limit |
+|---|---|---|
+| VQ and classical curve results | XI.1 uniform fibre bound | No bound on nonempty fibres |
+| VQ, XI.1 quotient estimates and X.48 | XI.2, then XI.3 | The degree bound is fixed in XI.3 |
+| X.130 pole hypotheses | XI.5 geometric divisor estimate | The arithmetic consequence also needs the global reduction |
+| X.138–139, reviewed local steps and XI.5 for degree 27 | XI.4 and XI.6 local exclusions | No induction to arbitrary degree |
+| X.130–135 global inputs and the two local exclusions | Conditional exponent $1/104$ | Only the designated multiplication pairs |
+
+The two arithmetic chains use distinct inputs. See the [detailed dependency graph](../research/phase_11/Theorem_Dependency_Graph.md).

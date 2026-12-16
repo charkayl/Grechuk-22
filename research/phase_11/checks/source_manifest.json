@@ -1,0 +1,240 @@
+[
+ {
+  "file": "lean/ComparatorChallenges/Beal.json",
+  "lines": 14,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "71bdfa05e41f22400e1b2930dbab16609d011043",
+  "sha256": "833ebaffa7f2758208d61b980113f846d72e624d54b4797a7fc01c23966b74a7"
+ },
+ {
+  "file": "lean/ComparatorChallenges/Beal.lean",
+  "lines": 29,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "11bb73aaf64a673bbe76285363553b9616558699",
+  "sha256": "2e4ed8b5901ee6ae39be335874d5e455a0984dd2009f9e2dc7e397e3d90424a9"
+ },
+ {
+  "file": "lean/ComparatorChallenges/ClassicalABC.json",
+  "lines": 16,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "9d38b566fe46940ecfe02c9003904e6b5a7ff429",
+  "sha256": "59bacc5642193a2abde6fefb4cacf29a8765e7b372ea0dd62ec85b7068d342da"
+ },
+ {
+  "file": "lean/ComparatorChallenges/ClassicalABC.lean",
+  "lines": 69,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "d8cb73a220546e9d30838755995eaf64360bcd83",
+  "sha256": "2ce60a2cf1345c89ca95999580db5c51f149a0a5d46548a303efc8de1204b27c"
+ },
+ {
+  "file": "lean/ComparatorChallenges/EffectiveABC.json",
+  "lines": 19,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "4fc482422d10f574a9c2c9d1c7af2d7a5b4f0217",
+  "sha256": "bf768fbeb1c9c0fda74536297f1a0e558846670a114186c94723879f2e8d7ab2"
+ },
+ {
+  "file": "lean/ComparatorChallenges/EffectiveABC.lean",
+  "lines": 108,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "3a39f34c0f489055102d042c2eee8f15058fdc89",
+  "sha256": "6a2d2b454bceeb687029a981fb7bbbaa9acbdcc2249794799e371364b87cdc87"
+ },
+ {
+  "file": "lean/ComparatorChallenges/EffectiveVojta.json",
+  "lines": 15,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "ae86f2901d4bf35f027f711848768eb6ad383065",
+  "sha256": "0f5f92b3d1c499f3b9526f224f9a1c94edc8b1147d54b1c8bb13646e9763e4f4"
+ },
+ {
+  "file": "lean/ComparatorChallenges/EffectiveVojta.lean",
+  "lines": 1061,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "7c26b07f0fe8c87ae28aaf4a4549505ac86fe662",
+  "sha256": "075006bdb6c05fe62cf0d4c9e077f4144e79df8e6b6f4a00d3c5020a6ad63b39"
+ },
+ {
+  "file": "lean/ComparatorChallenges/FermatLastTheorem.json",
+  "lines": 14,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "f50dd9b8b0861fdca81f5336ed2232c29f085b8f",
+  "sha256": "5a33a0d1ef05119c9b4f33d108780faaa210800847b289296f1f5db299bc948f"
+ },
+ {
+  "file": "lean/ComparatorChallenges/FermatLastTheorem.lean",
+  "lines": 25,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "1e59cb76e8e881c106f9304bfacfde245517a78a",
+  "sha256": "0e961f67571a87990206274bfbbabd7b7c8a559b089b33cd29b3992a3abc8223"
+ },
+ {
+  "file": "lean/ComparatorChallenges/MinimalFourTermException.json",
+  "lines": 13,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "37765d6240efa543af393169a470f3f3e2faf8b5",
+  "sha256": "52912b05a40a125bc5c564b85de916d77a1740a0c3f65463237d8d50587793a4"
+ },
+ {
+  "file": "lean/ComparatorChallenges/MinimalFourTermException.lean",
+  "lines": 388,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "6c82933cb4c9d9ef9ab41b2ce632057816c69c81",
+  "sha256": "c8ea70acb1dda2d01d340c20e2ba6215dd5848229bacf9ee747f611893947ff8"
+ },
+ {
+  "file": "lean/ComparatorChallenges/SharpHigherABC.json",
+  "lines": 13,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "0e11f4ac443d359f2035b2fc912236ebdf93bd9f",
+  "sha256": "a533510d6973d0977939b133452820e579b53502ab3aa1209328b56f3321e599"
+ },
+ {
+  "file": "lean/ComparatorChallenges/SharpHigherABC.lean",
+  "lines": 68,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "30ae2d11a287218a68ddd9b30ee4c38d381bc4be",
+  "sha256": "7be493e05e8b2224ef672cb71fcb61e55343137a2ecf2f648333ece9fe5c5eef"
+ },
+ {
+  "file": "lean/ComparatorChallenges/TruncatedVojta.json",
+  "lines": 15,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "92f3af0421dbafc29bd33cfd2dc0e4a2668608ad",
+  "sha256": "73e557e0d4a07235ff04b48c1639108a8b93066cc15ebccb4f115a2d338e943a"
+ },
+ {
+  "file": "lean/ComparatorChallenges/TruncatedVojta.lean",
+  "lines": 426,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "56e9c7b4ca0b4ae743259b172c043f4c261eff44",
+  "sha256": "03c54718f7ad5247f78a469b6d5a79346bc9f889d21427e86c32ffe1a0df5ab1"
+ },
+ {
+  "file": "lean/ComparatorChallenges/UnboundedVojta.json",
+  "lines": 13,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "887cd4e631c6d13eb2ee10b28da153c97e07dc04",
+  "sha256": "928fb9a4756f7d787122c5d98ef6878740adeba4429b9c16324a4ef1be1bec70"
+ },
+ {
+  "file": "lean/ComparatorChallenges/UnboundedVojta.lean",
+  "lines": 302,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "aec68fae6b7f032079a679fd2cd489d107eee4d5",
+  "sha256": "10cc8a5c0d45c7d55c0f01a414f19b9de72b36587b270ea07c6185e7f2b8fec8"
+ },
+ {
+  "file": "preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex",
+  "lines": 17332,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "35e2df39e877a246ec713b755ec3d49077cfd6c3",
+  "sha256": "4d673ba425def965b955bb45a11b4313a7dc436b6a56e2169c65fb58eb5eb98e"
+ },
+ {
+  "file": "preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex",
+  "lines": 16844,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "c9f3e651efefe398c041b98ee0825b394d040f81",
+  "sha256": "d64a5cd89ef50873c2619a3e85d5bc05fe3cc1f5b1ad7ab1a95e39b751949f9c"
+ },
+ {
+  "file": "preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/build/main.tex",
+  "lines": 1706,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "85c9ac99bbd20b719c83c7b5bed4edcec96eb200",
+  "sha256": "8926d8010bab95f3323a47235a1eb4ebc5da514a67d92d0773b35387dfb0a6ca"
+ },
+ {
+  "file": "preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+  "lines": 8156,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "0a77d073455e0aad605714aed0fc009598b633a6",
+  "sha256": "e2535996d9b9d318fd527f56fff8e0480a20027220c37a196bc02f98a44dee23"
+ },
+ {
+  "file": "preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex",
+  "lines": 3928,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "45b9668f2eb9f6341586a3dc16d1b65d7ddaf8f5",
+  "sha256": "186ac2dc0717c50f642fd5b5fdaaec4adc0c780364b2fba8fad68e2726288c8a"
+ },
+ {
+  "file": "preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/build/main.tex",
+  "lines": 13307,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "dbc7d0fe0e608e510acff02cbca4032bbde378b1",
+  "sha256": "d132cbdcd0be7d46453df83af863bb00282213320b7e5099ba5ffe8cd5500b12"
+ },
+ {
+  "file": "preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex",
+  "lines": 10231,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "0c1be1d57179eb955a60112bd16245e8c94ee281",
+  "sha256": "b0c0509595cf158f7e3b9b899a7c7e4a90856951845668f02911aaa53deb5bfd"
+ },
+ {
+  "file": "preprints/Schanuels-conjecture-December-11-2026/build/main.tex",
+  "lines": 1877,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "9ddb079dc07683b380f3edb9236fa53b34b0eeb8",
+  "sha256": "218a8c9d38e1e45471a53dfa1a6af6c65a326044dfc7270b7ccad92f01df1339"
+ },
+ {
+  "file": "preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex",
+  "lines": 12281,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "440a38e44279db31aef0cc1d03dd94debf1e7a81",
+  "sha256": "78ff160248ae96732f1a6a4c3867ff9fd77dc1ef1d1c607d367c2d4595332d98"
+ },
+ {
+  "file": "preprints/The-abc-conjecture-December-11-2026/build/main.tex",
+  "lines": 7129,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "c6e8f56d4b1fc5666b332365ca69c2824d4130ac",
+  "sha256": "107a60261f60a2e39ff4b4d6e007b571ad4a49a0401e7a17bc237d619539a4a7"
+ },
+ {
+  "file": "preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/build/main.tex",
+  "lines": 7696,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "aff3fd1bd22cec020fe20724e7f83ce46ab4d414",
+  "sha256": "dd6de4c3a95a5da486217122971425c2b0197d088c560a6e9a50491f53c12ab4"
+ },
+ {
+  "file": "preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex",
+  "lines": 15434,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "0c61c5d1d951daec7e452352a0f42b4109a1d6a0",
+  "sha256": "a6ae72988f22b0873eb662d173e20f0e939a14cfc46873d2794f2cd01e0a2a9a"
+ },
+ {
+  "file": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex",
+  "lines": 11823,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "d2783a3cb8cda729d9eec750c3a06c4036ba12ce",
+  "sha256": "7231eac3da04b6f8792231b635667fc9b011441e90845778a89990e4068f2916"
+ },
+ {
+  "file": "preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/build/main.tex",
+  "lines": 1725,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "e0bf05aa48b579e0f0ecf7e50176940b4e8ac63f",
+  "sha256": "cec25fbb8b544ac480f825ecb022b84359295c1e5a9f9f9bbfd8794d1ff8289c"
+ },
+ {
+  "file": "preprints/The-p-adic-Schanuel-conjecture-December-11-2026/build/main.tex",
+  "lines": 13705,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "b6de6d345cf0043159c9ba3581159d1218f26af6",
+  "sha256": "468e894c7680fa9ad403f9ec79f5a1a415cb226aeb391cfb5befaafb0802c83b"
+ },
+ {
+  "file": "preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex",
+  "lines": 9427,
+  "commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "git_blob": "4db3eaad8ae5815550a79cc4557238422d28d919",
+  "sha256": "b507d86018d62f14a63517cbb3b10284c5fc2755fc0f7c8f7f6db2e27f47123a"
+ }
+]

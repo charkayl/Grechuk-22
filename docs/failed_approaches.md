@@ -10,3 +10,7 @@
 | Count approximate squares or isolate the zero mode | A relaxed interval or a positive term in an oscillatory sum does not force an exact square. | [14X](../research/phase_10/Failed_Approaches.md) and [continuation](../research/phase_10_continuation/Failed_Approaches.md) |
 
 **Corrections worth retaining.** The VI certificate notes describe a replaced C# implementation. Use the archived corrected source. In VII the [review](../research/phase_07/Independent_Audit.md) corrects a local sign and limits the use of a formal-group estimate. In the continuation the [audit index](../research/phase_10_continuation/Independent_Audit.md) records the extra residue-degree hypothesis at X.117 and the boundary correction at X.138. The [C56 erratum](../research/phase_10_continuation/certificates/compute/C56/ERRATA.md) corrects the common exponent in the accompanying derivation to $3n-2d-1$. Earlier formulations should be checked against these records.
+
+## Phase XI corrections
+
+A bound depending on each chosen centre does not yield the uniform bound of XI.2. The proof uses a fixed ambient variety and treats exceptional strata separately. The torsion example in [the failure register](../research/phase_11/Failed_Approaches.md) also explains why the squarefree conclusion concerns finiteness of pairs and permits exceptions.

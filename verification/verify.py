@@ -83,6 +83,7 @@ def main():
         for stem in ("predecessors", "primitive"):
             replay(work, "phase_08/certificates/lead/" + stem + ".py", compare=True)
         replay(work, "phase_10/replay_kernel.py")
+        replay(work, "phase_11/checks/verify.py")
         prefix = "phase_10_continuation/certificates/"
         replay(work, prefix + "review/real12_fraction.py", "../compute/center.txt")
         folder = work / prefix / "lead/cartier"

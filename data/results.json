@@ -152,5 +152,75 @@
     "classification": "written",
     "scope": "Single end global inequality, local two-end estimates only",
     "review": "research/phase_10_continuation/Independent_Audit.md"
+  },
+  {
+    "id": "XI.1",
+    "source": "research/phase_11/proofs/Fibre.md",
+    "classification": "conditional",
+    "scope": "Uniform bound across four coordinate fibres assuming rational VQ and classical inputs",
+    "review": "research/phase_11/agent_geo/vojta.md"
+  },
+  {
+    "id": "XI.2",
+    "source": "research/phase_11/proofs/Moving_Centre.md",
+    "classification": "conditional",
+    "scope": "Uniform rational centre away from equality, assuming VQ and X.48",
+    "review": "research/phase_11/agent_geo/moving.md"
+  },
+  {
+    "id": "XI.3",
+    "source": "research/phase_11/proofs/Polynomial.md",
+    "classification": "conditional",
+    "scope": "Nonzero polynomial values, positive degree at most fixed D, under XI.2 inputs",
+    "review": "research/phase_11/agent_lit/moving.md"
+  },
+  {
+    "id": "XI.4",
+    "source": "research/phase_11/proofs/Double_96.md",
+    "classification": "written",
+    "scope": "Single-end n=21 exclusion under the stated local model",
+    "review": "research/phase_11/agent_geo/n21.md"
+  },
+  {
+    "id": "XI.4.count",
+    "source": "research/phase_11/proofs/Double_96.md",
+    "classification": "conditional",
+    "scope": "Exponent 1/96 for the specified pairs under X.130 inputs",
+    "review": "research/phase_11/agent_lit/recheck.md"
+  },
+  {
+    "id": "XI.5",
+    "source": "research/phase_11/proofs/Division.md",
+    "classification": "written",
+    "scope": "Geometric divisor estimate (8) in characteristic zero with prescribed orders",
+    "review": "research/phase_11/agent_geo/division.md"
+  },
+  {
+    "id": "XI.5.arithmetic",
+    "source": "research/phase_11/proofs/Division.md",
+    "classification": "conditional",
+    "scope": "Fixed-y doubling and the 14/15 radical bound under global inputs",
+    "review": "research/phase_11/agent_lit/one_fifteenth.md"
+  },
+  {
+    "id": "XI.6",
+    "source": "research/phase_11/proofs/Double_104.md",
+    "classification": "written",
+    "scope": "Single-end n=27 exclusion under the stated local model",
+    "review": "research/phase_11/agent_geo/division.md"
+  },
+  {
+    "id": "XI.6.count",
+    "source": "research/phase_11/proofs/Double_104.md",
+    "classification": "conditional",
+    "scope": "Exponent 1/104 for four-fibre multiplication pairs under integer abc, HA4, Siegel and historical reductions",
+    "review": "research/phase_11/Independent_Audit.md"
+  },
+  {
+    "id": "XI.sample",
+    "source": "research/phase_11/checks/test.json",
+    "classification": "finite",
+    "scope": "86 ordered triples for absolute x at most 600",
+    "review": null
   }
 ]

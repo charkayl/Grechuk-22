@@ -9,3 +9,7 @@
 5. Can the residual range $3^{-3/4}<\lVert J\rVert\le3^{-1/2}$ in [X.139](../research/phase_10_continuation/proofs/Local_Disc_Budget.md) be ruled out in the single-end model? The two-end global step is also unresolved.
 
 [Review priorities](research_roadmap.md) · [Limits of earlier attempts](failed_approaches.md)
+
+## After Phase XI
+
+The specified single-end cases $n=21,27$ have now been treated. The next candidate is $(n,w)=(30,28)$. Can the general divisor estimate force enough simple roots to exclude further degrees? Can the fibre bound be complemented by a statement about how often fibres are nonempty? See [XI research directions](../research/phase_11/NEXT_SESSION.md).

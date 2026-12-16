@@ -15,9 +15,12 @@ Start with the [problem](problem_statement.md) and [main results](main_results.m
 | 14 December | [IX counting](../research/phase_09/Integral_Point_Counting.md) | [IX audit](../research/phase_09/Independent_Audit.md) |
 | 14 December | [14X square detector](../research/phase_10/Full_Spectrum.md) | [14X audit](../research/phase_10/Independent_Audit.md) |
 | 15–16 December | [X continuation register](../research/phase_10_continuation/Proven_Lemmas.md) | [X audit](../research/phase_10_continuation/Independent_Audit.md) |
+| 16 December | [XI sign-off](../research/phase_11/Mathematical_Signoff.md) | [XI review](../research/phase_11/Independent_Audit.md) |
 
-The two tenth-stage series both use X in their original titles. Cite the first as **14X** and the continuation as **X**, always with a path. The cutoff is the reviewed X.139. Subsequent notes on the residual disc argument, including a proposed special-case shortcut, were unreviewed and are outside this edition.
+The two tenth-stage series both use X in their original titles. Cite the first as **14X** and the continuation as **X**, always with a path. The v0.1.0 cutoff was X.139. Phase XI revisited specific local steps. Its [extract](../research/phase_11/proofs/Local_Disc_Extract.md) preserves sections 1, 2 and 9 for context. Only the uses specified by XI.4 and XI.6 carry the new review status. Sections 3–8 remain outside the release.
 
 The [source table](../data/provenance.csv) pairs an archived byte digest with each public file digest. Public edits include formatting, link relocation, removal of administrative text, extraction of numerical inputs and adaptation of replay entry points. An omitted target is marked 〔原档〕. Links to early literature and superseded tasks retain their historical meaning. For runnable commands use the [release guide](../verification/README.md).
 
 The first-stage archive and IV–X dated bundles matched 809 listed input hashes at intake. The continuation's earlier pause manifest was a snapshot. Of 812 entries, 15 had subsequently changed. The release records individual source digests and the later review cutoff, without asserting that the entire live tree matched that older snapshot.
+
+Phase XI uses the signed-off archive of 16 December 2026. Its ZIP digest is `d4f86584b2b6721d3f043736efc5c1dda2537bec6e6e75f9a2b233884b9d9449`. All 50 listed entries matched the internal manifest. The public selection omits administrative records and third-party source trees. The X.139 extract is keyed to the full source file digest in the XI historical inventory. The existing phase folders remain unchanged.

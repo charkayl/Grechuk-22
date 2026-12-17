@@ -1,0 +1,3 @@
+mod 13 via matrix rank and direct p=0 factorization passed
+curvature polynomial identity passed
+periodic Gauss tests (floating point) 28080

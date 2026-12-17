@@ -21,3 +21,7 @@ The projective model is $X^3+Y^2Z+Z^2W=2W^3$. Curve degrees refer to this embedd
 ## Comparing the later searches
 
 [Phase XIII](../research/phase_13/PhaseXIII_Report.md) keeps the signed-pair count of XII. At $T=100$ the closed bounds are $10^8$ and $10^6$ for the absolute values of $x$ and $y$. Positive $x$ above the search interval are excluded for this box by the discriminant. Some points found with unrestricted $y$ first enter a larger box. Their presence gives lower bounds beyond 100 without establishing completeness there.
+
+## Phase XIV conventions
+
+For the search, $u=-z$, $v=z+y^2$ and $u+v=y^2$. With $y\ge0$ and $u<v$, each witness row represents two choices of $z$ and either one or two signs of $y$. The distinct [factor-pair argument](../research/phase_14/Divisor_Square_Arcs.md) instead sets $x=-n$, $u=z$, $v=z+y^2$ and tests $v-u=y^2$. Check the sign convention before comparing tables and formulas.

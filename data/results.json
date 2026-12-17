@@ -726,5 +726,124 @@
     "classification": "experiment",
     "scope": "Linear growth with the model constant remains heuristic",
     "review": "research/phase_13/agent_geo/Singular_Review.md"
+  },
+  {
+    "id": "XIV.Brauer",
+    "source": "research/phase_14/Brauer.md",
+    "classification": "written",
+    "scope": "Constant cohomological Brauer group and trivial geometric étale fundamental group for nonzero rational noncubes",
+    "review": "research/phase_14/Audit_Brauer.md"
+  },
+  {
+    "id": "XIV.Projection",
+    "source": "research/phase_14/Audit_History.md",
+    "classification": "written",
+    "scope": "Non-density implies common omitted x classes for sufficiently large completely split primes in a suitable Galois extension",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Growth",
+    "source": "research/phase_14/Audit_History.md",
+    "classification": "computer-assisted",
+    "scope": "Under non-density the inherited square-root bound uses VI.7 and XII.5",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Fibres",
+    "source": "research/phase_14/Blind_Fibers.md",
+    "classification": "computer-assisted",
+    "scope": "Finiteness for each fixed mixed coordinate triple of the cubic-field lift, including mod-13 checks",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Mass",
+    "source": "research/phase_14/Absolute_Mass.md",
+    "classification": "written",
+    "scope": "Absolute integral of order T^(13/2) for nonzero positive-axis product weights after deleting sets of vanishing measure",
+    "review": "research/phase_14/Audit_Absolute_Mass.md"
+  },
+  {
+    "id": "XIV.Arcs",
+    "source": "research/phase_14/Absolute_Arcs.md",
+    "classification": "written",
+    "scope": "Cancellation within a common denominator on selected prime arcs for fixed smooth nonnegative weights",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Zero",
+    "source": "research/phase_14/Zero_Arcs.md",
+    "classification": "written",
+    "scope": "Homogeneous level-zero major arcs with a sixth power of the logarithm, distinct from level two",
+    "review": "research/phase_14/Zero_Series_Audit.md"
+  },
+  {
+    "id": "XIV.Shift",
+    "source": "research/phase_14/Resonance.md",
+    "classification": "written",
+    "scope": "Lower bound for D-8 square with nonsquare D on scaled open regions",
+    "review": "research/phase_14/Audit_Resonance.md"
+  },
+  {
+    "id": "XIV.Classes",
+    "source": "research/phase_14/Residue_Zero.md",
+    "classification": "written",
+    "scope": "Shifted-square family in fixed congruence classes satisfying the stated local conditions",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Repair",
+    "source": "research/phase_14/Repair.md",
+    "classification": "written",
+    "scope": "Suppressing specified shifts for the indicated weights and list sizes",
+    "review": "research/phase_14/Repair_Audit.md"
+  },
+  {
+    "id": "XIV.Short",
+    "source": "research/phase_14/Short_Phase.md",
+    "classification": "written",
+    "scope": "Short-frequency detectors that can miss true solutions",
+    "review": "research/phase_14/Audit_Filter.md"
+  },
+  {
+    "id": "XIV.Two",
+    "source": "research/phase_14/Two_Prime.md",
+    "classification": "written",
+    "scope": "One-sided two-prime comparison with signed terms",
+    "review": "research/phase_14/Audit_Two.md"
+  },
+  {
+    "id": "XIV.Squares",
+    "source": "research/phase_14/All_Squares.md",
+    "classification": "written",
+    "scope": "All-square identity with higher-order congruence weights and a partial low-frequency bound",
+    "review": "research/phase_14/Audit_Two.md"
+  },
+  {
+    "id": "XIV.Moments",
+    "source": "research/phase_14/Divisor_Square_Arcs.md",
+    "classification": "written",
+    "scope": "Reweighting after removal of near-squares and a theta major-arc estimate using earlier inputs",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Model",
+    "source": "research/phase_14/Audit_History.md",
+    "classification": "experiment",
+    "scope": "Continuous and local models only, with heuristic extrapolation to the discrete count",
+    "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XIV.Witnesses",
+    "source": "research/phase_14/Numerical_Experiments.md",
+    "classification": "finite",
+    "scope": "1099 signed pairs and 2198 ordered triples witnessed at T=200. Completeness inherited through 100 only",
+    "review": "research/phase_14/Audit_Large.md"
+  },
+  {
+    "id": "XIV.Gap",
+    "source": "research/phase_14/Fixed_Target_Gap.md",
+    "classification": "conditional",
+    "scope": "Sufficient signed inequalities for unbounded counts, with unproved premises",
+    "review": "research/phase_14/Independent_Audit.md"
   }
 ]

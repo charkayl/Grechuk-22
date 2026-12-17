@@ -1,0 +1,8 @@
+Lift: norm, product and 4y^2 identities verified.
+Conic: exact reductions, coefficient equations and determinant verified.
+Only j > 0 rational candidate: 4/15, forcing L^3 = 4.
+delta=0: 169 pairs -> 13 by gcd -> [(0, 0)] -> none.
+epsilon=0: 169 pairs -> 13 by gcd -> [(0, 0)] -> none.
+Taylor: 108 admissible nonzero pairs all excluded.
+Taylor rows (p/q, A/q^8, B/q^9): [(1, 0, 10), (4, 0, 2), (5, 0, 11), (6, 0, 3), (7, 0, 10), (8, 0, 2), (9, 0, 11), (12, 0, 3)]
+PASS: all stated algebraic and finite computations verified.

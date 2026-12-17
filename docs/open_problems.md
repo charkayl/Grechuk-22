@@ -21,3 +21,7 @@ Can one prove any divergent lower bound for $N(T)$ at the fixed right-hand side 
 ## After Phase XIII
 
 Can one control the signed complementary arcs at the fixed target, or force an exact square in the factorization problem? Is there a verified family with an integral seed outside the local exclusions of XIII.55 and XIII.60? The [remaining cases](../research/phase_13/Remaining_Contact.md) concern a particular construction. Even exhausting that construction would leave other possible sources of integral points.
+
+## After Phase XIV
+
+Can the signed sum across denominators be controlled for the fixed level two? Which statistic distinguishes the original factor pairs from the reweighted sample with all near-squares removed? For an exact count beyond 100, the [remaining search](../research/phase_14/Numerical_Experiments.md) includes the case where each factor has a prime divisor above two billion.

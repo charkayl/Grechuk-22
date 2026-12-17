@@ -20,3 +20,7 @@ The [literature review](../research/phase_12/agent_lit/Literature.md) checks the
 ## Phase XIII sources
 
 The [literature assessment](../research/phase_13/Alternative_Constructions.md) separates external results from proposed constructions. The [analytic review](../research/phase_13/HB_Audit.md) records the hypotheses used in applying the results of Heath-Brown and Irving. The [comparison record](../research/phase_13/checks/public_compare.json) identifies the exact external CSV and its digest. The CSV itself is outside the release. The finiteness question remains listed in [Grechuk’s closing discussion](https://arxiv.org/html/2612.06358v1#S8).
+
+## Phase XIV sources
+
+The [literature review](../research/phase_14/Literature.md) compares the question with results about binary forms and other affine surfaces. Grechuk explicitly lists the case $P(x)=x^3-2$ in [Section 8](https://arxiv.org/html/2612.06358v1#S8). The [geometry audit](../research/phase_14/Audit_Brauer.md) and [analytic audit](../research/phase_14/Audit_Absolute_Mass.md) give the sources for the specific external inputs used in those arguments.

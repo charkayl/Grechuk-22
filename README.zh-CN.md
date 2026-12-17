@@ -14,7 +14,21 @@ $$
 
 Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 17 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
 
-## 第十三阶段 · v0.4.0
+## 第十四阶段 · v0.5.0
+
+[最终见证表](research/phase_14/checks/final/witnesses.csv)在 $T=200$ 的范围内给出 **1,099 个不同的带符号数对、2,198 个不同的有序三元组**。$N(T)$ 统计满足 $\lvert x\rvert\le T^4$、$\lvert y\rvert\le T^3$ 且存在整数 $z$ 的数对 $(x,y)$，不限制 $z$ 的大小。
+
+| $T$ | 100 | 120 | 140 | 160 | 200 |
+|---|---:|---:|---:|---:|---:|
+| $N(T)$ | 579 | $\ge697$ | $\ge781$ | $\ge883$ | $\ge1099$ |
+
+**完整枚举仍截至 $T=100$。** 第二轮筛选仍漏掉 8 条历史轨道，[合并计数](research/phase_14/checks/final/counts.csv)已将它们计入。四个新高度只给出下界，尚未证明计数随高度无界增长。
+
+本阶段给出[绝对值积分的双边界](research/phase_14/Absolute_Mass.md)，并证明[部分素分母弧上的分子抵消](research/phase_14/Absolute_Arcs.md)。全体补弧的有符号贡献仍未知。[纯三次数域提升](research/phase_14/Blind_Fibers.md)给出每组固定三参数的有限性，参数本身仍可变化。
+
+[阶段报告](research/phase_14/PhaseXIV_Report.md) · [数学签核](research/phase_14/Mathematical_Signoff.md) · [内部复核](research/phase_14/Independent_Audit.md) · [复算说明](research/phase_14/Reproduction.md)
+
+## 第十三阶段 · v0.4.0（历史计数）
 
 [第十三阶段](research/phase_13/README.md)按不同的带符号数对 $(x,y)$ 计数。要求 $\lvert x\rvert\le T^4$、$\lvert y\rvert\le T^3$ 且存在整数 $z$，不限制 $z$ 的大小。每个数对恰好对应两个有序三元组。
 
@@ -74,6 +88,7 @@ Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.085
 | [XI](research/phase_11/README.md) | 统一纤维界、移动中心、整除条件与单端次数 21、27 的排除 |
 | [XII](research/phase_12/Mathematical_Signoff.md) | 自然盒计数、近似非解、移动除子与两步切线限制 |
 | [XIII](research/phase_13/PhaseXIII_Report.md) | 完整枚举至 100、固定目标估计、平面笔截面和双端模型限制 |
+| [XIV](research/phase_14/README.md) | 全局计数、偏移平方、纯三次数域纤维与截至 200 的见证下界 |
 
 ## 复现与参与
 
@@ -90,4 +105,4 @@ python -B verification/verify.py core
 
 本项目为独立的 AI 辅助数学研究。AI 参与推导、编程、交叉审查和编辑。项目内部的 AI 复核不等同于正式同行评审。只有特定声明经过 Lean 内核核验。本项目不代表 Grechuk 本人。
 
-建议引用 **charkayl, Grechuk-22, v0.4.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。
+建议引用 **charkayl, Grechuk-22, v0.5.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。

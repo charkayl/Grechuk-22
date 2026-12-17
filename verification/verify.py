@@ -60,7 +60,35 @@ def replay(work, script, *args, compare=False):
         assert b"4000 38 37 150" in result.stdout.splitlines()
     if script.endswith("verify_small_orbits.py"):
         assert b"small direct comparisons 3192 systems 648" in result.stdout
+    if script.startswith("phase_14/"):
+        stem = {"blind_check": "blind"}.get(file.stem, file.stem)
+        reference = work / "phase_14/checks" / (stem + ".expected.txt")
+        if reference.exists():
+            lines = result.stdout.decode("utf8").splitlines()
+            expected = reference.read_text("utf8").splitlines()
+            if stem == "audit_large":
+                lines = lines[lines.index(expected[0]):-1]
+            assert lines == expected, script
+        if stem == "zero_series":
+            assert result.stdout.split() == [b"40345833000115845189185", b"40345833000115845267674", b"37324800"]
     print("PASS", script, *args, flush=True)
+
+
+def rebuild_sieves(work):
+    # Only recompute statistics from the archived records. No native scan.
+    for phase, subfolder in (("stats", "checks"), ("final_stats", "checks/final")):
+        folder = Path("phase_14") / subfolder
+        files = list((work / folder).glob("*.csv")) + [work / folder / "stats.json"]
+        assert len(files) == (6 if phase == "stats" else 7)
+        for item in files:
+            item.unlink()
+        replay(work, f"phase_14/scripts/{phase}.py")
+        for item in files:
+            ref = ROOT / "research" / folder / item.name
+            if item.suffix == ".csv":
+                assert item.read_text("utf8").splitlines() == ref.read_text("utf8").splitlines(), item
+            else:
+                assert json.loads(item.read_bytes()) == json.loads(ref.read_bytes()), item
 
 
 def rebuild_boxes(work):
@@ -121,6 +149,9 @@ def main():
         for stem in ("verify", "census_check", "verify_small_orbits", "trace_mod9", "check_moving_moduli"):
             replay(work, f"phase_13/scripts/{stem}.py")
         replay(work, "phase_13/scripts/verify_laurent_seed.py", "--selftest")
+        for stem in ("verify", "blind_check", "crosscheck", "zero_series"):
+            replay(work, f"phase_14/scripts/{stem}.py")
+        replay(work, "phase_14/audit_witness.py")
         prefix = "phase_10_continuation/certificates/"
         replay(work, prefix + "review/real12_fraction.py", "../compute/center.txt")
         folder = work / prefix / "lead/cartier"
@@ -129,6 +160,8 @@ def main():
         replay(work, prefix + "lead/cartier/ranks.py")
         assert json.loads(expected.read_bytes()) == json.loads((folder / "reference.json").read_bytes())
         if mode in {"core", "extended"}:
+            replay(work, "phase_14/audit_large.py", "--list-new")
+            rebuild_sieves(work)
             rebuild_boxes(work)
             replay(work, "cross_stage/verify_degree_five.py")
             replay(work, "phase_03/verify_pole_maps.py")

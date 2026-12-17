@@ -23,3 +23,7 @@ Audit [the fixed-target argument](../research/phase_12/Counting_Lower_Bounds.md)
 ## Phase XIII follow-up
 
 The [C23 handover](../research/phase_13/NEXT_SESSION.md) separates three tasks. Check the one-sided estimate needed for the original Fourier integral, assess coverage across different tangent seeds, and inspect the nonintegral or nonunit cases of the two-ended model. For an independent audit, compare the two finite-field computations in XIII.22 and the common input to XIII.59–60.
+
+## Phase XIV follow-up
+
+The [C08 priorities](../research/phase_14/Research_Priority.md) emphasize cancellation across denominators, statistics sensitive to genuine squares, and varying the mixed coordinates in the cubic-field lift. Check proposed thresholds against the [fixed-target gap](../research/phase_14/Fixed_Target_Gap.md) and specify the lattice, support and sign of the weight.

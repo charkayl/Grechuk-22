@@ -97,3 +97,26 @@ The [complete boxes](../research/phase_13/checks/T100/counts.csv) at $T=38,50,64
 - **[XIII.60](../research/phase_13/Normal_Cone.md)** rules out a nondegenerate X.35 identity with real quadratic conjugates, $Me\ne0$, $s=A+C,k=AC,B,M$ integral at 3 and $(1+k)^2-s^2$ a 3-adic unit. The argument no longer requires trace zero or an integral seed. Inputs outside those local hypotheses remain open.
 
 The [fixed-input procedure](../research/phase_13/Remaining_Contact.md) tests a proposed identity and seed. Its negative regression tests provide no positive family.
+
+## Phase XIV
+
+The [C08 register](../research/phase_14/Mathematical_Signoff.md) and [internal audit](../research/phase_14/Independent_Audit.md) describe project manuscripts. The arguments have not been formally verified or externally peer reviewed.
+
+### Finite evidence
+
+The [merged table](../research/phase_14/checks/final/witnesses.csv) gives 550 orbits on 549 distinct values of $x$. The single orbit with $y=0$ explains the count of 1,099 signed pairs. Of these, 697 pairs were already known in the $T=200$ box. The two searches and the historical data together add 402. The [second filter](../research/phase_14/Audit_Large.md) requires at least one factor to have no prime factor above two billion. It misses eight of the 349 historical orbits in this box. Thus only the inherited counts through 100 are complete. The estimates in the [first](../research/phase_14/Counting_Predictions.md) and [second](../research/phase_14/Second_Predictions.md) prediction records are heuristic.
+
+### Fixed-target counting
+
+- For $n=-x>0$ and $w=2z+y^2$, the [absolute integral](../research/phase_14/Absolute_Mass.md) has order $T^{13/2}$ for three fixed nonzero smooth factors compactly supported on the positive axes, even after removing a set of measure $o(1)$. The signed integral is the quantity relevant to counting.
+- On the original lattice, [grouping numerators](../research/phase_14/Absolute_Arcs.md) saves a factor of at least order $T^{3/2}$ for the specified arcs around fractions with prime denominator $p\equiv7\bmod12$, $P\le p\le2P$, $CT^3\le P$ and $2P\le cT^4$. The real weight is fixed, nonzero, nonnegative, smooth and compactly supported. This leaves the other arcs and cancellation across denominators open.
+- With $D=y^4+4n^3+8$, the [shifted family](../research/phase_14/Resonance.md) gives $\gg T(\log T)^6$ pairs in the stated scaled open regions with $D-8$ square and $D$ nonsquare. The [homogeneous major arcs](../research/phase_14/Zero_Arcs.md) concern level zero. The original target is level two.
+- For a fixed nonnegative smooth weight of positive integral $I$ supported inside $(-1,-1/2)\times(1/2,1)$, the [square detector](../research/phase_14/All_Squares.md) preserves the weighted count up to $O(T^{-50})$. Its zero mode is asymptotic to $IT/16$. The other modes could still cancel it. The [moment construction](../research/phase_14/Divisor_Square_Arcs.md) shows how removing even near-squares and reweighting the remaining factor pairs can preserve the specified statistics.
+
+### Geometry and arithmetic
+
+For nonzero rational $k$ that is not a rational cube, [the Brauer argument](../research/phase_14/Brauer.md) identifies the cohomological Brauer group of $x^3+y^2z+z^2=k$ with that of the base field and gives a trivial geometric étale fundamental group. Strong approximation remains unproved.
+
+[The projection argument](../research/phase_14/Audit_History.md) shows that Zariski non-density would force the actual integral $x$ coordinates to omit a positive fraction of classes for all sufficiently large primes splitting completely in a suitable finite Galois extension. Local solubility in every $x$ class for $p\ge7$ does not establish coverage by global integral points.
+
+The [cubic-field lift](../research/phase_14/Blind_Fibers.md) uses $\theta^3=2$ and $AB=x-\theta$. Fixing the constant coefficient of $A+B$ and the two nonconstant coefficients of $B-A$ gives only finitely many integral solutions for each triple. The argument includes finite mod-13 checks. No bound on the set of triples follows.

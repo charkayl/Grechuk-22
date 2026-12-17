@@ -59,3 +59,17 @@ The two arithmetic chains use distinct inputs. See the [detailed dependency grap
 | X.35, XIII.57 and the translated coefficient equations | XIII.60 | Extends XIII.59 beyond trace zero, retaining integrality and the unit condition. |
 
 See the [full dependency graph](../research/phase_13/Proof_Dependency_Graph.md). The witness counts use none of the conjectural inputs.
+
+## Phase XIV
+
+| Input | Result | Scope |
+|---|---|---|
+| Smooth cubic surfaces, purity, Kummer theory and cohomology | [Brauer group](../research/phase_14/Brauer.md) | Nonzero rational noncubes |
+| Siegel, unit theory, inertia and finite-field estimates | [Common omitted classes](../research/phase_14/Audit_History.md) §2 | Assumes non-density. Independent of VI.7, unlike the square-root bound in §1. |
+| Cubic-field arithmetic, Siegel and mod-13 checks | [Fibre finiteness](../research/phase_14/Blind_Fibers.md) | Fixed mixed coordinates |
+| Fourth moments, Poisson summation and small values of the quadratic sum | [Absolute mass](../research/phase_14/Absolute_Mass.md) | Fixed product weights on the transformed lattice |
+| XIII.5 and the [zero-level calculation](../research/phase_14/Zero_Series_Audit.md) | [Two levels on the same arcs](../research/phase_14/Zero_Arcs.md) | The level-zero main term counts a different target |
+| XIII.35–36 and X.64–65 | [Factor moments and theta arcs](../research/phase_14/Divisor_Square_Arcs.md) | Uses earlier analytic inputs |
+| Higher-order congruence weights and the Burgess estimate | [Square identity](../research/phase_14/All_Squares.md) | The [sufficient inequalities](../research/phase_14/Fixed_Target_Gap.md) remain unproved |
+
+The finite lower bounds require only the witnesses. Completeness through 100 depends on the earlier search.

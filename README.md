@@ -14,7 +14,21 @@ have finitely or infinitely many points in $\mathbb Z^3$?
 
 Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 17 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
 
-## Phase XIII · v0.4.0
+## Phase XIV · v0.5.0
+
+The [witness table](research/phase_14/checks/final/witnesses.csv) gives **1,099 distinct signed pairs** and **2,198 ordered triples** by $T=200$. Here $N(T)$ counts pairs $(x,y)$ with $\lvert x\rvert\le T^4$, $\lvert y\rvert\le T^3$ admitting an integer $z$ of any size.
+
+| $T$ | 100 | 120 | 140 | 160 | 200 |
+|---|---:|---:|---:|---:|---:|
+| $N(T)$ | 579 | $\ge697$ | $\ge781$ | $\ge883$ | $\ge1099$ |
+
+**The last complete box is $T=100$.** The second sieve missed eight previously known orbits. The [merged counts](research/phase_14/checks/final/counts.csv) include them. The data give no lower bound tending to infinity.
+
+The phase [bounds the absolute integral](research/phase_14/Absolute_Mass.md) and proves [cancellation for selected arcs](research/phase_14/Absolute_Arcs.md). The signed contribution from all remaining arcs is unknown. A separate [cubic-field argument](research/phase_14/Blind_Fibers.md) gives finiteness for each fixed parameter triple. The parameters can vary.
+
+[Report](research/phase_14/PhaseXIV_Report.md) · [Results and hypotheses](docs/main_results.md#phase-xiv) · [Internal review](research/phase_14/Independent_Audit.md) · [Reproduce the counts](verification/README.md#phase-xiv)
+
+## Phase XIII · v0.4.0 (historical counts)
 
 [Phase XIII](research/phase_13/README.md) counts distinct signed pairs $(x,y)$ with $\lvert x\rvert\le T^4$ and $\lvert y\rvert\le T^3$ admitting an integer $z$ of any size. Each pair gives two ordered triples.
 
@@ -82,6 +96,7 @@ The source manuscripts and internal reports are predominantly in Chinese. Histor
 | [XI](research/phase_11/Mathematical_Signoff.md) | Uniform fibre bounds, moving centres, divisor constraints and the single-end cases $n=21,27$ |
 | [XII](research/phase_12/Mathematical_Signoff.md) | Weighted counts, false positives, moving divisors and two-step tangent rules |
 | [XIII](research/phase_13/PhaseXIII_Report.md) | Closed boxes through 100, fixed-target estimates, plane pencils and restrictions on two-ended models |
+| [XIV](research/phase_14/README.md) | Global counting, shifted squares, cubic-field fibres and explicit bounds through 200 |
 
 ## Reproduce and review
 
@@ -100,4 +115,4 @@ Priorities include checking the exceptional sets in counting arguments, testing 
 
 This is independent AI-assisted research. AI systems participated in derivations, programming, cross-checks and editing. Internal AI reviews are distinct from external peer review. Only specific Lean declarations have kernel checks. No endorsement by Grechuk is implied.
 
-Cite **charkayl, Grechuk-22, v0.4.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.
+Cite **charkayl, Grechuk-22, v0.5.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.

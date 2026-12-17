@@ -22,3 +22,7 @@ A bound depending on each chosen centre does not yield the uniform bound of XI.2
 ## Phase XIII
 
 [Modified arc weights](../research/phase_13/Multiplier_Test.md) can shift mass away from the desired integer level. [Removing all squares](../research/phase_13/agent_analytic/Triple_NoSquares.md) leaves the available local estimate intact. [XIII.58](../research/phase_13/Moving_Moduli_Seed.md) gives a different obstruction. When coefficients vary with the modulus, arbitrarily precise congruences can hold without a characteristic-zero identity. See the [phase register of unsuccessful approaches](../research/phase_13/Failed_Approaches.md).
+
+## Phase XIV
+
+Even after removing arcs of vanishing measure, a pointwise absolute-value estimate loses the cancellation needed for a linear count. [Suppressing selected shifts](../research/phase_14/Repair.md) removes a known source of interference but leaves other signed contributions. Both smoothness sieves miss known points. The [filter comparison](../research/phase_14/checks/final/cutoffs.csv) quantifies the selection effect.

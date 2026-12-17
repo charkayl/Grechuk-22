@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — 2026-12-17
+
+- Published [Phase XIV](research/phase_14/README.md) at checkpoint C08. The archive includes results on prime-denominator arcs, shifted squares, the Brauer group and a cubic-field lift, with their hypotheses and internal reviews.
+- Added two preregistered predictions, 9,951 sieve blocks and explicit witnesses giving $N(200)\ge1099$. The last complete box is still $T=100$.
+- Added eight verification commands to the suite, including independent checks and regeneration of both sets of statistics. The finiteness question remains open.
+
 ## 0.4.0 — 2026-12-17
 
 - Published the [Phase XIII archive](research/phase_13/README.md) through checkpoint C23, including the register through XIII.60, review notes, code, 1,252 search blocks and five sets of count tables.

@@ -18,8 +18,8 @@ python -B verification/verify.py extended
 | Mode | Checks actually performed |
 |---|---|
 | hashes | All listed files except the manifest itself, Python syntax, index paths, public provenance, IX embedded archive references and Cartier table digests |
-| quick | Pell irreducibility certificate, joint identities, II congruences and 150 triples through absolute x of 4000, IV valuation tables and degree-28 witness, two VIII predecessor samples, 14X kernel diagnostics, X real contraction inequalities and four rank matrices, XI sample and local checks, XII witness tables, mod-9 identities and 625 centre rows, XIII block coverage, census, orbit, mod-9 and Laurent checks |
-| core | Rebuilds the five XIII box tables and adds J1 finite exclusions, III pole maps, V model and residual checks, VI two independent mod-7 checks and mod-13 data, IX exact table and predecessor checks |
+| quick | Pell irreducibility certificate, joint identities, II congruences and 150 triples through absolute x of 4000, IV valuation tables and degree-28 witness, two VIII predecessor samples, 14X kernel diagnostics, X real contraction inequalities and four rank matrices, XI sample and local checks, XII witness tables, mod-9 identities and 625 centre rows, XIII block coverage, census, orbit, mod-9 and Laurent checks, XIV witnesses, algebra, mod-13 checks and the homogeneous series |
+| core | Checks both XIV sieves, rebuilds their 13 tables and the five XIII box tables, and adds J1 finite exclusions, III pole maps, V model and residual checks, VI two independent mod-7 checks and mod-13 data, IX exact table and predecessor checks |
 | extended | Adds III algebraic specialization and 2-adic and 3-adic tables, VII mod-13 and mod-19 CRT rows and hits, C42–44, C48, C53 and C56 checks, XIII trace, normal cone and selected FLINT replays |
 
 A successful run ends with `PASS` and the selected mode. The archived 14X kernel comparison uses a floating tolerance and a relaxed interval. The other exact checks are restricted to their supplied mathematical inputs. An exit status cannot certify completeness of a geometric reduction.
@@ -39,7 +39,7 @@ The release check used the compiler directly with the cached packages on `LEAN_P
 
 ## Coverage and limitations
 
-- The release run passed the extended suite of 44 top-level invocations and six Lean source checks. The suite does not execute every archived script. Individual commands in historical manuscripts may assume files outside the public selection. Use the driver above for this edition.
+- The release run passed the extended suite of 52 top-level invocations and six Lean source checks. The suite does not execute every archived script. Individual commands in historical manuscripts may assume files outside the public selection. Use the driver above for this edition.
 - V reads the independent search counts. VI checks 24 inherited rows. VII verifies six raw residue arrays with 12 bytes per row and selected hits. Replaying a table does not independently regenerate its entire search space. The optional Phase IV and VI C# rebuilds, the large sieve and elimination searches, the full Cartier enumeration, historical PARI computations and external Lean projects were not rerun. SageMath is unnecessary for the release suite.
 - The IV and VI optional C# branches target the Windows .NET Framework compiler. Some standalone Python programs write beside their input, use historical assumptions, or require optional numerical packages. Inspect the relevant script and run in a disposable copy. No support is claimed for legacy commands outside the driver.
 - Expected text tables contain selected mathematical outputs used in comparisons. Run logs, environments, executable binaries and dependency trees are excluded. The empty one13 hit stream is represented by the SHA-256 of zero bytes in its summary. No placeholder is needed.
@@ -111,3 +111,17 @@ The optional `python -B scripts/public_compare.py` fetches a [pinned external ta
 Both C sources compiled in an isolated Windows x86-64 directory with Zig 0.14.1. The search kernel passed 4,960 modular multiplication tests and a direct divisor comparison for $-256\le x\le256$ at three sieve cutoffs. Zig warns that the comparison with $2^{64}$ is always true in the 64-bit specialization. This selects the intended 12-base branch. The wider specialization retains the 13-base branch. To repeat the small test, follow [the build instructions](../research/phase_13/Numerical_Experiments.md) through compilation in a disposable copy, then run `python -B agent_geo/scan_smoke.py` and `python -B -c "import sys; sys.path.insert(0,'scripts'); import scan; scan.verify_arithmetic()"`.
 
 The separate norm sieve was compiled only. Other optional research scripts and searches outside the stated checks were not rerun. No positive Laurent certificate is known. The six Lean files recompiled for this release belong to earlier phases.
+
+## Phase XIV
+
+Run `python -B verification/verify.py quick` at the repository root. For the signed pairs alone use `python -B research/phase_14/scripts/verify.py`. It uses integer arithmetic to check each row of the [final CSV](../research/phase_14/checks/final/witnesses.csv), both roots and both signs, 550 orbits, 549 distinct x values and all 200 rows of [the cumulative table](../research/phase_14/checks/final/counts.csv). Only heights through 100 inherit complete enumeration. The two prediction digests establish consistency with the archive. They do not independently establish when the predictions were made.
+
+Quick mode also runs the first-pass witness audit, two algebraic checks and the [integer program](../research/phase_14/scripts/zero_series.py) extracted from the [zero-level audit](../research/phase_14/Zero_Series_Audit.md). The periodic Gauss sum comparison uses floating point. The finite checks do not certify the analytic or geometric arguments.
+
+Core mode checks 4,976 first-pass and 4,975 second-pass records with [an independent reader](../research/phase_14/audit_large.py). The [first](../research/phase_14/blocks.jsonl) and [second](../research/phase_14/bigblocks.jsonl) JSONL tables preserve left-closed, right-open intervals. The last field is null in pass one and a bucket count in pass two. See [provenance conventions](../docs/research_overview.md). The suite also rebuilds 11 CSV files and two JSON summaries in a disposable copy, then compares all values with the archive.
+
+### Additional release checks
+
+From the [phase directory](../research/phase_14/), `python -B audit_model.py` uses SciPy 1.18.0 for the numerical model. This separate check reproduced the [stored output](../research/phase_14/checks/audit_model.expected.txt). Both native libraries were rebuilt with Zig 0.14.1 on Windows x86-64. The small-prime root table was regenerated and checked. Both libraries reproduced the first-pass counts and 100 orbits on the block $[-385280,139008)$. The first large-prime chunk matched its archived digest and a bucket sample was checked.
+
+The release run did not repeat the two full sweeps or rebuild all large-prime caches. The [historical cache review](../research/phase_14/Audit_Large.md) describes checks made at the research stage. To repeat the optional native scans, follow the [rebuild instructions](../research/phase_14/Reproduction.md) in a disposable checkout. Separate block directories, when present, take precedence over the corresponding JSONL files. Run the verification suite in an untouched checkout.

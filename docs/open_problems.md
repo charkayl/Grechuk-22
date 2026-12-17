@@ -17,3 +17,7 @@ The specified single-end cases $n=21,27$ have now been treated. The next candida
 ## After Phase XII
 
 Can one prove any divergent lower bound for $N(T)$ at the fixed right-hand side 2? Can a fixed two-step rule meet the square condition infinitely often in the surviving degree range? The [division analysis](../research/phase_12/Division_Extensions.md) also leaves $(n,w)=(30,28)$ unresolved.
+
+## After Phase XIII
+
+Can one control the signed complementary arcs at the fixed target, or force an exact square in the factorization problem? Is there a verified family with an integral seed outside the local exclusions of XIII.55 and XIII.60? The [remaining cases](../research/phase_13/Remaining_Contact.md) concern a particular construction. Even exhausting that construction would leave other possible sources of integral points.

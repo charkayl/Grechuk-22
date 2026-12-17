@@ -58,7 +58,28 @@ def replay(work, script, *args, compare=False):
         assert json.loads(result.stdout) == json.loads(file.with_suffix(".json").read_bytes())
     if "baseline" in args:
         assert b"4000 38 37 150" in result.stdout.splitlines()
+    if script.endswith("verify_small_orbits.py"):
+        assert b"small direct comparisons 3192 systems 648" in result.stdout
     print("PASS", script, *args, flush=True)
+
+
+def rebuild_boxes(work):
+    # Preserve the reference outside the temporary copy. Remove the generated
+    # files in that copy so that a no-op cannot pass the comparison.
+    for bound in (50, 64, 80, 90, 100):
+        base = Path(f"phase_13/checks/T{bound}")
+        outputs = ("counts.csv", "orbits.csv", "edges.csv", "T160_witness.csv",
+                   "enriched.csv", "stats.json")
+        for name in outputs:
+            (work / base / name).unlink()
+        replay(work, "phase_13/scripts/count.py", str(bound))
+        for name in outputs:
+            actual = (work / base / name).read_text("utf8")
+            expected = (ROOT / "research" / base / name).read_text("utf8")
+            if name.endswith(".json"):
+                assert json.loads(actual) == json.loads(expected), base / name
+            else:
+                assert actual.splitlines() == expected.splitlines(), base / name
 
 
 def main():
@@ -97,6 +118,9 @@ def main():
         replay(work, "phase_12/scripts/centres.py")
         assert centres.read_text("utf8").splitlines() == expected_rows
         assert json.loads(summary.read_bytes()) == expected_summary
+        for stem in ("verify", "census_check", "verify_small_orbits", "trace_mod9", "check_moving_moduli"):
+            replay(work, f"phase_13/scripts/{stem}.py")
+        replay(work, "phase_13/scripts/verify_laurent_seed.py", "--selftest")
         prefix = "phase_10_continuation/certificates/"
         replay(work, prefix + "review/real12_fraction.py", "../compute/center.txt")
         folder = work / prefix / "lead/cartier"
@@ -105,11 +129,14 @@ def main():
         replay(work, prefix + "lead/cartier/ranks.py")
         assert json.loads(expected.read_bytes()) == json.loads((folder / "reference.json").read_bytes())
         if mode in {"core", "extended"}:
+            rebuild_boxes(work)
             replay(work, "cross_stage/verify_degree_five.py")
             replay(work, "phase_03/verify_pole_maps.py")
             for phase in ("05", "06", "09"):
                 replay(work, f"phase_{phase}/replay.py")
         if mode == "extended":
+            for stem in ("trace_zero", "normal_cone", "replay_selected"):
+                replay(work, f"phase_13/scripts/{stem}.py")
             for stem in ("algebraic_sextic", "dyadic", "triadic"):
                 replay(work, f"phase_03/verify_{stem}.py")
             replay(work, "phase_07/replay.py")

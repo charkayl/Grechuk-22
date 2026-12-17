@@ -12,9 +12,23 @@ $$
 
 have finitely or infinitely many points in $\mathbb Z^3$?
 
-Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 16 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
+Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 17 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
 
-## Phase XII · v0.3.0
+## Phase XIII · v0.4.0
+
+[Phase XIII](research/phase_13/README.md) counts distinct signed pairs $(x,y)$ with $\lvert x\rvert\le T^4$ and $\lvert y\rvert\le T^3$ admitting an integer $z$ of any size. Each pair gives two ordered triples.
+
+| $T$ | Signed pairs $N(T)$ | Ordered triples | Evidence |
+|---|---:|---:|---|
+| 100 | 579 | 1,158 | [Complete box enumeration](research/phase_13/checks/T100/counts.csv) |
+| 128 | at least 657 | at least 1,314 | [Explicit witnesses](research/phase_13/checks/T100/T160_witness.csv) |
+| 160 | at least 681 | at least 1,362 | [Explicit witnesses](research/phase_13/checks/T100/T160_witness.csv) |
+
+The larger boxes were only partly searched. [XIII.22](research/phase_13/All_Pencil_Sections.md) gives finiteness on each rational section of a pencil of planes. The union over all sections remains uncontrolled. [XIII.36](research/phase_13/agent_analytic/Triple_NoSquares.md) shows that the congruence estimate for factor triples survives deletion of every exact square. A lower bound that grows without limit is still missing.
+
+[Results and hypotheses](docs/main_results.md#phase-xiii) · [Register through XIII.60](research/phase_13/Mathematical_Signoff.md) · [Internal reviews](research/phase_13/Independent_Audit.md) · [Reproduction](verification/README.md#phase-xiii)
+
+## Phase XII · v0.3.0 (historical counts)
 
 How many distinct signed pairs $(x,y)$ admit an integer $z$? [Phase XII](research/phase_12/README.md) counts them in the box $\lvert x\rvert\le T^4$, $\lvert y\rvert\le T^3$, with no cutoff on $z$.
 
@@ -67,6 +81,7 @@ The source manuscripts and internal reports are predominantly in Chinese. Histor
 | [X, continuation](research/phase_10_continuation/Proven_Lemmas.md) | X.1–139, including small ideals, external height inputs and [local disc bounds](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
 | [XI](research/phase_11/Mathematical_Signoff.md) | Uniform fibre bounds, moving centres, divisor constraints and the single-end cases $n=21,27$ |
 | [XII](research/phase_12/Mathematical_Signoff.md) | Weighted counts, false positives, moving divisors and two-step tangent rules |
+| [XIII](research/phase_13/PhaseXIII_Report.md) | Closed boxes through 100, fixed-target estimates, plane pencils and restrictions on two-ended models |
 
 ## Reproduce and review
 
@@ -85,4 +100,4 @@ Priorities include checking the exceptional sets in counting arguments, testing 
 
 This is independent AI-assisted research. AI systems participated in derivations, programming, cross-checks and editing. Internal AI reviews are distinct from external peer review. Only specific Lean declarations have kernel checks. No endorsement by Grechuk is implied.
 
-Cite **charkayl, Grechuk-22, v0.3.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.
+Cite **charkayl, Grechuk-22, v0.4.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.

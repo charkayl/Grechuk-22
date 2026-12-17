@@ -18,3 +18,7 @@ A bound depending on each chosen centre does not yield the uniform bound of XI.2
 ## Phase XII
 
 [XII.1](../research/phase_12/proofs/False_Hits.md) exhibits many non-solutions passing the proposed real and congruence tests. The [numerical audit](../research/phase_12/agent_lit/CountingReview.md) corrected the negative-branch tail exponent from $-3/4$ to $-1/4$. The forecast 197.41 was withdrawn. The corrected heuristic gives about 222.88 pairs at $T=38$ against 249 observed. The 38 counts are nested. See [other failed approaches](../research/phase_12/Failed_Approaches.md).
+
+## Phase XIII
+
+[Modified arc weights](../research/phase_13/Multiplier_Test.md) can shift mass away from the desired integer level. [Removing all squares](../research/phase_13/agent_analytic/Triple_NoSquares.md) leaves the available local estimate intact. [XIII.58](../research/phase_13/Moving_Moduli_Seed.md) gives a different obstruction. When coefficients vary with the modulus, arbitrarily precise congruences can hold without a characteristic-zero identity. See the [phase register of unsuccessful approaches](../research/phase_13/Failed_Approaches.md).

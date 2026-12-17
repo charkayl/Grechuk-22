@@ -292,5 +292,439 @@
     "classification": "experiment",
     "scope": "Heuristic slope using a finite product over primes through two million",
     "review": "research/phase_12/agent_lit/CountingReview.md"
+  },
+  {
+    "id": "XIII.1",
+    "source": "research/phase_13/Independent_Tangent_Parameters.md",
+    "classification": "written",
+    "scope": "Sextic relation and integrality for two independent rational tangent parameters",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.2",
+    "source": "research/phase_13/Independent_Tangent_Parameters.md",
+    "classification": "written",
+    "scope": "Fixed-seed projected count and exclusions for degenerate parameters",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.3",
+    "source": "research/phase_13/Independent_Tangent_Parameters.md",
+    "classification": "computer-assisted",
+    "scope": "Relatively minimal surface and the complement of the zero section for a fixed integral seed",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.4",
+    "source": "research/phase_13/Independent_Tangent_Parameters.md",
+    "classification": "conditional",
+    "scope": "Non-density under VQ and a moving-seed estimate also using VI.7 and X.85",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.5",
+    "source": "research/phase_13/Fixed_Target_Counting.md",
+    "classification": "computer-assisted",
+    "scope": "Complete major arcs for the fixed target under the stated smooth weight conditions",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.6",
+    "source": "research/phase_13/Minor_Arc_Analysis.md",
+    "classification": "computer-assisted",
+    "scope": "Matching frequency-mass lower bounds, leaving the signed complement open",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.7",
+    "source": "research/phase_13/Singular_Series.md",
+    "classification": "computer-assisted",
+    "scope": "Enclosure of the density model constant, independent of any counting asymptotic",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.8",
+    "source": "research/phase_13/agent_analytic/HardTail.md",
+    "classification": "written",
+    "scope": "Cancellation in restricted sums with large common divisors",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.9",
+    "source": "research/phase_13/Reweighted_Arcs.md",
+    "classification": "written",
+    "scope": "Single-frequency cancellation with modified arc weights",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.10",
+    "source": "research/phase_13/Multiplier_Test.md",
+    "classification": "written",
+    "scope": "Suppression of the true level by the specified positive test",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.11",
+    "source": "research/phase_13/Dual_Arcs.md",
+    "classification": "written",
+    "scope": "Two-frequency estimate for reweighted arcs",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.12",
+    "source": "research/phase_13/Full_Frequency_Test.md",
+    "classification": "written",
+    "scope": "Limit on bounded multipliers under the stated Fourier sign constraints",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.13",
+    "source": "research/phase_13/Free_Chords.md",
+    "classification": "written",
+    "scope": "Sublinear count for two specified chords from a fixed integral starting point",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.14",
+    "source": "research/phase_13/agent_analytic/Coprime.md",
+    "classification": "written",
+    "scope": "Signed cancellation on a chosen subfamily of denominators",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.15",
+    "source": "research/phase_13/Quartic_Target.md",
+    "classification": "written",
+    "scope": "Small shifts modulo fourth powers and variance over larger windows",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.16",
+    "source": "research/phase_13/agent_analytic/QuarticTangents.md",
+    "classification": "written",
+    "scope": "Low directions after subtraction of tangent projections",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.17",
+    "source": "research/phase_13/Centre_Packets.md",
+    "classification": "written",
+    "scope": "Forced negative contributions in high directions for two residue classes",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.18",
+    "source": "research/phase_13/Boundary_Pencils.md",
+    "classification": "written",
+    "scope": "Finiteness on each section when the base line meets the boundary",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.19",
+    "source": "research/phase_13/agent_analytic/Pencil_PF.md",
+    "classification": "written",
+    "scope": "Degree at most 30 for candidate sections in the remaining case",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.20",
+    "source": "research/phase_13/Multisection_Bound.md",
+    "classification": "written",
+    "scope": "Relative degree bound for horizontal curves away from the boundary base case",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.21",
+    "source": "research/phase_13/Multisection_Bound.md",
+    "classification": "written",
+    "scope": "Extension of the relative bound to pencils meeting the boundary",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.22",
+    "source": "research/phase_13/All_Pencil_Sections.md",
+    "classification": "computer-assisted",
+    "scope": "Finitely many integral points on each rational section of each rational pencil of planes",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.23",
+    "source": "research/phase_13/Divisor_Transfer.md",
+    "classification": "written",
+    "scope": "Redistribution of rough divisors subject to prescribed congruence conditions",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.24",
+    "source": "research/phase_13/Rough_Square_Test.md",
+    "classification": "written",
+    "scope": "Lower bound for candidates satisfying local square tests",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.25",
+    "source": "research/phase_13/agent_geo/Branch_Centres.md",
+    "classification": "computer-assisted",
+    "scope": "Return criterion and resultant for moving branch centres",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.26",
+    "source": "research/phase_13/Branch_Isolation.md",
+    "classification": "written",
+    "scope": "Restrictions on integral neighbours on the specified branches",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.27",
+    "source": "research/phase_13/agent_analytic/Irving_Cubic.md",
+    "classification": "written",
+    "scope": "Approximation on two real phases with rough norm divisors",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.28",
+    "source": "research/phase_13/Coupled_Sieve.md",
+    "classification": "written",
+    "scope": "Joint sieve for actual factors and local symbols",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.29",
+    "source": "research/phase_13/Simultaneous_Transfer.md",
+    "classification": "written",
+    "scope": "Low-frequency cancellation and local squares on selected factorizations",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.30",
+    "source": "research/phase_13/agent_analytic/Irving_High.md",
+    "classification": "written",
+    "scope": "High-frequency tests can allow zero exact squares",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.31",
+    "source": "research/phase_13/agent_analytic/Gamma_Cover.md",
+    "classification": "written",
+    "scope": "Variance for a family of cubic-field multipliers",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.32",
+    "source": "research/phase_13/Transition_Square_Sieve.md",
+    "classification": "written",
+    "scope": "Power saving for actual points in the restricted transition region",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.33",
+    "source": "research/phase_13/agent_analytic/Cubic_Weyl.md",
+    "classification": "written",
+    "scope": "Distribution of cubic roots over all integer moduli in the stated frequency range",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.34",
+    "source": "research/phase_13/agent_analytic/Strong_Weyl.md",
+    "classification": "written",
+    "scope": "Strengthened two-dimensional Weyl sum",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.35",
+    "source": "research/phase_13/Full_Triple_Distribution.md",
+    "classification": "written",
+    "scope": "Congruence distribution of weighted factor triples in the specified ranges",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.36",
+    "source": "research/phase_13/agent_analytic/Triple_NoSquares.md",
+    "classification": "written",
+    "scope": "Deleting every exact square preserves the preceding distribution estimate",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.37",
+    "source": "research/phase_13/agent_geo/Small_Determinant.md",
+    "classification": "written",
+    "scope": "Counting cubic-field matrix representations with small nonzero determinant",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.38",
+    "source": "research/phase_13/Moving_Direction.md",
+    "classification": "written",
+    "scope": "Uniform approximation bound for moving rational directions at the smooth boundary",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.39",
+    "source": "research/phase_13/agent_analytic/Divisor_975.md",
+    "classification": "written",
+    "scope": "Truncated divisor sum with a power-saving error",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.40",
+    "source": "research/phase_13/Tangent_Determinant.md",
+    "classification": "computer-assisted",
+    "scope": "Weighted determinant bound for fixed-seed two-tangent pairs using VI.7",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.41",
+    "source": "research/phase_13/Tangent_Trace.md",
+    "classification": "computer-assisted",
+    "scope": "Trace constraints and improved counting in the long-parameter region",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.42",
+    "source": "research/phase_13/Tangent_Jets.md",
+    "classification": "computer-assisted",
+    "scope": "Fixed-seed bound of order T^(4/3+epsilon) for genuine endpoint parameters",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.43",
+    "source": "research/phase_13/agent_geo/Log_Comb_Descent.md",
+    "classification": "written",
+    "scope": "Splitting types for the specified historical geometric families",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.44",
+    "source": "research/phase_13/agent_analytic/Quartic_Auxiliary.md",
+    "classification": "written",
+    "scope": "Integral outputs of the given quartic interpolation family",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.45",
+    "source": "research/phase_13/Full_Rank_Norm.md",
+    "classification": "written",
+    "scope": "Geometric irreducibility in the rank-three norm model",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.46",
+    "source": "research/phase_13/Singular_Norm.md",
+    "classification": "written",
+    "scope": "Contact criteria for a singular cubic and partial exclusions",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.47",
+    "source": "research/phase_13/Seeded_Contact.md",
+    "classification": "computer-assisted",
+    "scope": "Four-parameter marked seeds and elimination for the specified zero-position case",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.48",
+    "source": "research/phase_13/agent_analytic/Matrix_Exchange.md",
+    "classification": "written",
+    "scope": "Rational exchange criterion for even y, without preservation of integrality",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.49",
+    "source": "research/phase_13/Vertex_Exclusion.md",
+    "classification": "computer-assisted",
+    "scope": "Vertex exclusion under the generating and pole-order assumptions of the two-ended model",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.50",
+    "source": "research/phase_13/agent_geo/Quartic_Contact_Review.md",
+    "classification": "written",
+    "scope": "Quartic projection and exclusion for the specified contact line",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.51",
+    "source": "research/phase_13/agent_analytic/Exchange_Variable.md",
+    "classification": "written",
+    "scope": "Varying-y rational exchanges with restricted odd denominators",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.52",
+    "source": "research/phase_13/Proportional_Contact.md",
+    "classification": "written",
+    "scope": "Ineffective finiteness of the proportional candidate curves under XIII.50",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.53",
+    "source": "research/phase_13/Residual_Parameter_Check.md",
+    "classification": "computer-assisted",
+    "scope": "Finite height exclusion for a critical parameter of XIII.52",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.54",
+    "source": "research/phase_13/Pell_Inverse.md",
+    "classification": "written",
+    "scope": "Pell decision procedure for one admissible input model",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.55",
+    "source": "research/phase_13/Proportional_Obstruction.md",
+    "classification": "written",
+    "scope": "3-adic obstruction to integral seeds on the normalization in the proportional branch",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.56",
+    "source": "research/phase_13/Remaining_Contact.md",
+    "classification": "written",
+    "scope": "Seed decision procedure for a fixed verified Laurent identity",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.57",
+    "source": "research/phase_13/Trace_Mod9.md",
+    "classification": "computer-assisted",
+    "scope": "Necessary congruences for the 3-integral unit case of X.35",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.58",
+    "source": "research/phase_13/Moving_Moduli_Seed.md",
+    "classification": "written",
+    "scope": "Finite precision can admit spurious identities when the input varies",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.59",
+    "source": "research/phase_13/Trace_Zero.md",
+    "classification": "computer-assisted",
+    "scope": "Trace-zero elimination under the 3-integrality and unit assumptions",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.60",
+    "source": "research/phase_13/Normal_Cone.md",
+    "classification": "computer-assisted",
+    "scope": "Exclusion in X.35 for conjugate inputs with integral trace, norm, B and M at 3 and (1+k)^2-s^2 a 3-adic unit",
+    "review": "research/phase_13/Independent_Audit.md"
+  },
+  {
+    "id": "XIII.boxes",
+    "source": "research/phase_13/Numerical_Experiments.md",
+    "classification": "finite",
+    "scope": "Signed pairs in the closed boxes through T=100 and witness bounds through 160",
+    "review": "research/phase_13/agent_geo/Moving_and_Scan_Review.md"
+  },
+  {
+    "id": "XIII.prediction",
+    "source": "research/phase_13/Singular_Series.md",
+    "classification": "experiment",
+    "scope": "Linear growth with the model constant remains heuristic",
+    "review": "research/phase_13/agent_geo/Singular_Review.md"
   }
 ]

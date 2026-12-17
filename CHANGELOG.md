@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-17
+
+- Published the [Phase XIII archive](research/phase_13/README.md) through checkpoint C23, including the register through XIII.60, review notes, code, 1,252 search blocks and five sets of count tables.
+- Extended the complete boxes to $T=100$ and improved the explicit bound at $T=160$ to 681 signed pairs. The original finiteness question remains open.
+- Added checks for block coverage, regenerated tables, independent divisor samples, tangent and contact computations and fixed-input Laurent tests. See [verification scope](verification/README.md#phase-xiii).
+
 ## 0.3.0 — 2026-12-16
 
 - Added [Phase XII](research/phase_12/README.md) through XII.6, its internal reviews, 38 nested counts, explicit witnesses and the corrected density calculation.

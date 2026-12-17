@@ -17,3 +17,7 @@ Let $R(x)$ count these ordered pairs $(y,z)$ at $x$ and $A(N)=\sum_{\lvert x\rve
 The projective model is $X^3+Y^2Z+Z^2W=2W^3$. Curve degrees refer to this embedding. Integrality always refers to $W=1$. A rational parametrization may have no usable integral seed on its normalization.
 
 [Sources](bibliography.md) · [Results](main_results.md) · [Back](../README.md)
+
+## Comparing the later searches
+
+[Phase XIII](../research/phase_13/PhaseXIII_Report.md) keeps the signed-pair count of XII. At $T=100$ the closed bounds are $10^8$ and $10^6$ for the absolute values of $x$ and $y$. Positive $x$ above the search interval are excluded for this box by the discriminant. Some points found with unrestricted $y$ first enter a larger box. Their presence gives lower bounds beyond 100 without establishing completeness there.

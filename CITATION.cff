@@ -4,7 +4,7 @@ title: "Grechuk-22"
 type: software
 authors:
   - name: "charkayl"
-version: "0.3.0"
+version: "0.4.0"
 abstract: "Independent AI-assisted research notes, partial proofs and computational checks for the finiteness of integer solutions of z² + y²z + x³ - 2 = 0."
 keywords:
   - number theory
@@ -15,4 +15,4 @@ license:
   - CC-BY-4.0
   - MIT
 repository-code: "https://github.com/charkayl/Grechuk-22"
-date-released: "2026-12-16"
+date-released: "2026-12-17"

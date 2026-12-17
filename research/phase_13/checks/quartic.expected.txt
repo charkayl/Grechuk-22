@@ -1,0 +1,9 @@
+n d M W cutoff tau 3 2 18 218/3 72 1/36
+n d M W cutoff tau 4 8 590 7092 7080 1/80
+n d M W cutoff tau 3 5 60 426 420 1/20
+n d M W cutoff tau 4 15 2536 193295/4 48184 3/160
+multiple x y w 34 -2 3 11
+multiple x y w 44 8 7 19
+witness x p abs_w -32260 3853 18833083
+witness x p abs_w 10658858 1573837 2475984926411
+witness x p abs_w 23254008 562789 223652634549

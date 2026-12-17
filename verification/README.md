@@ -18,9 +18,9 @@ python -B verification/verify.py extended
 | Mode | Checks actually performed |
 |---|---|
 | hashes | All listed files except the manifest itself, Python syntax, index paths, public provenance, IX embedded archive references and Cartier table digests |
-| quick | Pell irreducibility certificate, joint identities, II congruences and 150 triples through absolute x of 4000, IV valuation tables and degree-28 witness, two VIII predecessor samples, 14X kernel diagnostics, X real contraction inequalities and four rank matrices, XI sample and local checks, XII witness tables, mod-9 identities and 625 centre rows |
-| core | Adds J1 finite exclusions, III pole maps, V model and residual checks, VI two independent mod-7 checks and mod-13 data, IX exact table and predecessor checks |
-| extended | Adds III algebraic specialization and 2-adic and 3-adic tables, VII mod-13 and mod-19 CRT rows and hits, C42–44, C48, C53 and C56 checks |
+| quick | Pell irreducibility certificate, joint identities, II congruences and 150 triples through absolute x of 4000, IV valuation tables and degree-28 witness, two VIII predecessor samples, 14X kernel diagnostics, X real contraction inequalities and four rank matrices, XI sample and local checks, XII witness tables, mod-9 identities and 625 centre rows, XIII block coverage, census, orbit, mod-9 and Laurent checks |
+| core | Rebuilds the five XIII box tables and adds J1 finite exclusions, III pole maps, V model and residual checks, VI two independent mod-7 checks and mod-13 data, IX exact table and predecessor checks |
+| extended | Adds III algebraic specialization and 2-adic and 3-adic tables, VII mod-13 and mod-19 CRT rows and hits, C42–44, C48, C53 and C56 checks, XIII trace, normal cone and selected FLINT replays |
 
 A successful run ends with `PASS` and the selected mode. The archived 14X kernel comparison uses a floating tolerance and a relaxed interval. The other exact checks are restricted to their supplied mathematical inputs. An exit status cannot certify completeness of a geometric reduction.
 
@@ -39,7 +39,7 @@ The release check used the compiler directly with the cached packages on `LEAN_P
 
 ## Coverage and limitations
 
-- The release run passed the extended suite of 30 invocations and six Lean source checks. The suite does not execute every archived script. Individual commands in historical manuscripts may assume files outside the public selection. Use the driver above for this edition.
+- The release run passed the extended suite of 44 top-level invocations and six Lean source checks. The suite does not execute every archived script. Individual commands in historical manuscripts may assume files outside the public selection. Use the driver above for this edition.
 - V reads the independent search counts. VI checks 24 inherited rows. VII verifies six raw residue arrays with 12 bytes per row and selected hits. Replaying a table does not independently regenerate its entire search space. The optional Phase IV and VI C# rebuilds, the large sieve and elimination searches, the full Cartier enumeration, historical PARI computations and external Lean projects were not rerun. SageMath is unnecessary for the release suite.
 - The IV and VI optional C# branches target the Windows .NET Framework compiler. Some standalone Python programs write beside their input, use historical assumptions, or require optional numerical packages. Inspect the relevant script and run in a disposable copy. No support is claimed for legacy commands outside the driver.
 - Expected text tables contain selected mathematical outputs used in comparisons. Run logs, environments, executable binaries and dependency trees are excluded. The empty one13 hit stream is represented by the SHA-256 of zero bytes in its summary. No placeholder is needed.
@@ -79,3 +79,35 @@ pwsh -NoProfile -File scripts/check_tangents.ps1
 The release replay reproduced the 64 search blocks and 157 orbits with no vertical cutoff. The analysis also checks a direct square scan at $T=9$. Compare the regenerated [T38 files](../research/phase_12/checks/T38/) with the untouched checkout, allowing for line endings, floating-point rounding and font differences. The machine-word implementation stops at $T=38$.
 
 All four [mod-13 tangent modes](../research/phase_12/agent_lit/DoubleTangent.md) gave zero survivors with the full test. The weaker final test shares the initial filter and leaves one candidate, treated in [XII.4](../research/phase_12/proofs/Two_Tangents.md). Its output is compared with the saved reference. The separate Filter.cs cross-check of 231,686,832 cases compiled successfully. Its reported enumeration comes from the archive and was not repeated for this release.
+
+## Phase XIII
+
+The ordinary suite uses only local files. Start at the repository root with assertions enabled. Quick mode validates 1,252 contiguous block records against the digest of the C source, checks witnesses by substitution, and tests the small Pell orbits, congruences and negative Laurent examples. Core mode regenerates six files at each of $T=50,64,80,90,100$ in a temporary copy and compares all 30 with the release. Extended mode adds the trace-zero elimination, the 26 nonzero vectors modulo 3 in XIII.60, and 13 subprocess checks in the selected replay. Some subprocesses check execution only. See [the detailed scope](../research/phase_13/Reproduction.md).
+
+For the main Phase XIII checks alone, run these commands in an environment with the dependencies pinned above.
+
+```sh
+python -B research/phase_13/scripts/verify.py
+python -B research/phase_13/scripts/census_check.py
+python -B research/phase_13/scripts/replay_selected.py
+python -B research/phase_13/scripts/trace_zero.py
+python -B research/phase_13/scripts/normal_cone.py
+```
+
+The independent FLINT sample refactored 7,859 values of $x$, including all 358 distinct hit coordinates, testing 506,210 signed divisors. All matched. This verifies the sample. The complete enumeration claim still relies on the [original kernel and reduction](../research/phase_13/Numerical_Experiments.md). A fresh scan of the full interval was not run for this release.
+
+### Additional release checks
+
+From [the phase directory](../research/phase_13/) the following optional commands reproduce the two finite-field runs and the density enclosure. Their text outputs matched the archived numerical results.
+
+```sh
+python -B agent_analytic/Pencil_F13.py
+python -B scripts/sections_replay.py
+python -B scripts/singular.py 10000000
+```
+
+The optional `python -B scripts/public_compare.py` fetches a [pinned external table](../research/phase_13/checks/public_compare.json), verifies its digest, parses it as data and compares the result with the archived summary. It was tested separately. No external CSV is distributed.
+
+Both C sources compiled in an isolated Windows x86-64 directory with Zig 0.14.1. The search kernel passed 4,960 modular multiplication tests and a direct divisor comparison for $-256\le x\le256$ at three sieve cutoffs. Zig warns that the comparison with $2^{64}$ is always true in the 64-bit specialization. This selects the intended 12-base branch. The wider specialization retains the 13-base branch. To repeat the small test, follow [the build instructions](../research/phase_13/Numerical_Experiments.md) through compilation in a disposable copy, then run `python -B agent_geo/scan_smoke.py` and `python -B -c "import sys; sys.path.insert(0,'scripts'); import scan; scan.verify_arithmetic()"`.
+
+The separate norm sieve was compiled only. Other optional research scripts and searches outside the stated checks were not rerun. No positive Laurent certificate is known. The six Lean files recompiled for this release belong to earlier phases.

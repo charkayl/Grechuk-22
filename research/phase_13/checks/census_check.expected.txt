@@ -1,0 +1,12 @@
+witnesses 38 249 498 edge 0
+witnesses 50 313 626 edge 0
+witnesses 64 381 762 edge 0
+witnesses 80 455 910 edge 0
+witnesses 90 529 1058 edge 0
+witnesses 99 579 1158 edge 0
+witnesses 100 579 1158 edge 0
+witnesses 110 613 1226 edge 0
+witnesses 120 643 1286 edge 0
+witnesses 128 657 1314 edge 0
+witnesses 160 681 1362 edge 0
+independent refactor 1252 blocks 358 hit x 7859 sampled x 506210 signed divisors, exact match

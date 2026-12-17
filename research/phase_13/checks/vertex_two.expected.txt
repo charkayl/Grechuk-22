@@ -1,0 +1,18 @@
+den degrees (6, 6, 0) terms 12
+factors [('f^3 - 2', 1), ('4*l^6*f^3 + 8*l^6 - 24*l^5*f^2 + 36*l^4*f - 32*l^3 + 6*l^2*f^2 - f^3', 1)]
+h degrees (8, 6, 2) terms 36
+w degrees (12, 8, 2) terms 63
+f0 degrees (26, 14, 0) terms 101
+factors [('2*l^2 - l*f^2 + f', 1), ('4*l^6*f^3 + 8*l^6 - 24*l^5*f^2 + 36*l^4*f - 32*l^3 + 6*l^2*f^2 - f^3', 4)]
+f1 degrees (30, 15, 1) terms 246
+f2 degrees (34, 16, 4) terms 641
+f3 degrees (38, 17, 5) terms 890
+f4 degrees (42, 18, 8) terms 1317
+0 level 0 max j 15 minimum terms [(0, 15)]
+0 level 5 max j 8 minimum terms [(0, 8)]
+1 level 7 max j 6 minimum terms [(4, 6), (1, 6)]
+2 level 4 max j 5 minimum terms [(0, 5)]
+0 level 3 max j 6 minimum terms [(0, 6)]
+edge [(12, 4, 9), (10, 5, 40), (8, 6, -16)]
+T4 10*l^2*f^4 + 16*l^2*f - 16*l*f^3 + 32*l - f^5 - 16*f^2
+all coefficient checks passed

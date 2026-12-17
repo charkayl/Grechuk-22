@@ -1,0 +1,29 @@
+{
+  "source": "https://raw.githubusercontent.com/JAgbanwa/PolynomialDiophantineEquations/80d623d5a1ea1f41b66474e9aed54585d8cc09fa/diophantine_z2_y2z_x3_minus2_solution/integer_solutions_z2_y2z_x3_minus2/data/solutions_x_le_1e7.csv",
+  "sha256": "ff610f7ed3ec933915b556ef850ab6c2095e611fa70e76b79100891e56277db1",
+  "public": 454,
+  "local": 458,
+  "only_public": [],
+  "only_local": [
+    [
+      0,
+      1,
+      -2
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      1
+    ]
+  ]
+}

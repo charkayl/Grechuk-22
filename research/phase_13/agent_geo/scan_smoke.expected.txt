@@ -1,0 +1,6 @@
+sieve 41 11 e2766da15c79ecdf2032
+PASS tiny divisor comparison; cut=41; counts=[307, 1586, 119, 15]
+sieve 101 21 8681de56f1d1e23f1b59
+PASS tiny divisor comparison; cut=101; counts=[307, 1586, 119, 15]
+sieve 997 160 c77e3192d81c07550d5b
+PASS tiny divisor comparison; cut=997; counts=[307, 1586, 119, 15]

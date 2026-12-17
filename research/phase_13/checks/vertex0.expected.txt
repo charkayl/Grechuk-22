@@ -1,0 +1,22 @@
+den degrees (0, 0) terms 1
+factors []
+h degrees (0, 2) terms 3
+factors [('A^2 + 4*A - 8', 1)]
+w degrees (0, 2) terms 3
+factors [('A^2 - 2*A - 2', 1)]
+f0 degrees (0, 0) terms 1
+factors []
+f1 degrees (0, 1) terms 2
+factors [('3*A - 2', 1)]
+f2 degrees (0, 4) terms 5
+factors [('A^2 - 2*A - 2', 1), ('A^2 + 4*A - 20', 1)]
+f3 degrees (0, 5) terms 6
+factors [('A^2 - 2*A - 2', 1), ('A^3 - 10*A^2 - 40*A + 16', 1)]
+f4 degrees (0, 8) terms 9
+factors [('A + 4', 1), ('A^3 + 4*A^2 + 40*A + 96', 1), ('A^2 - 2*A - 2', 2)]
+U degrees (0, 4) terms 5
+factors [('80*A^4 - 29*A^3 - 438*A^2 - 140*A + 24', 1)]
+V degrees (0, 6) terms 7
+factors [('284*A^6 + 360*A^5 - 5641*A^4 + 408*A^3 + 14952*A^2 + 7648*A - 912', 1)]
+common degrees (0, 0) terms 1
+factors []

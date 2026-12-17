@@ -1,0 +1,7 @@
+rational Hermite checks passed
+E|tr U| lower and upper 0.8843347177601376 0.885629743816554
+kappa lower and upper 0.43619059408954597 0.4370150332827919
+floating determinant check 7 max discrepancy 2.0014830212433605e-15
+floating determinant check 13 max discrepancy 3.9948990580695316e-15
+floating determinant check 19 max discrepancy 8.742609801708503e-15
+floating determinant check 31 max discrepancy 7.045379879231574e-15

@@ -46,3 +46,16 @@ The two arithmetic chains use distinct inputs. See the [detailed dependency grap
 ## Phase XII
 
 [The phase graph](../research/phase_12/Theorem_Dependency_Graph.md) traces the inputs and missing steps. XII.1 and XII.2 are independent of VQ. XII.3 needs VQ, VI.7 and X.85, with an exceptional set. XI.2 still uses X.48. XII.4 separates a finite lower-degree check from the upper-degree proof. Removing VI.7 leaves the growth decomposition of XII.5 without the square-root threshold. XII.6 separates the local divisor argument from the conditional arithmetic reduction. The explicit witnesses are independent of these chains.
+
+## Phase XIII
+
+| Inputs | Claim | Limit |
+|---|---|---|
+| XIII.3, VQ and curve bounds | XIII.4 | Conditional non-density for fixed seeds. The moving-seed estimate also needs VI.7 and X.85. |
+| XIII.18–21 and the mod-13 reductions | XIII.22 | Each section separately. No VQ or VI.7 needed. |
+| XIII.35 and the square-count estimate | XIII.36 | The same local distribution is compatible with no squares. |
+| VI.7 and XIII.40–41 | XIII.42 | Fixed seed. No uniform sum over seeds. |
+| Two-ended model, XIII.49–50 and proportionality | XIII.55 | The local obstruction bypasses the finite search in XIII.53. |
+| X.35, XIII.57 and the translated coefficient equations | XIII.60 | Extends XIII.59 beyond trace zero, retaining integrality and the unit condition. |
+
+See the [full dependency graph](../research/phase_13/Proof_Dependency_Graph.md). The witness counts use none of the conjectural inputs.

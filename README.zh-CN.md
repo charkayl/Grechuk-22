@@ -12,9 +12,23 @@ $$
 
 的整数解有穷还是无穷？
 
-Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 16 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
+Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 17 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
 
-## 第十二阶段 · v0.3.0
+## 第十三阶段 · v0.4.0
+
+[第十三阶段](research/phase_13/README.md)按不同的带符号数对 $(x,y)$ 计数。要求 $\lvert x\rvert\le T^4$、$\lvert y\rvert\le T^3$ 且存在整数 $z$，不限制 $z$ 的大小。每个数对恰好对应两个有序三元组。
+
+| $T$ | 数对数 $N(T)$ | 有序三元组 | 证据 |
+|---|---:|---:|---|
+| 100 | 579 | 1,158 | [完整枚举](research/phase_13/checks/T100/counts.csv) |
+| 128 | 至少 657 | 至少 1,314 | [显式见证](research/phase_13/checks/T100/T160_witness.csv) |
+| 160 | 至少 681 | 至少 1,362 | [显式见证](research/phase_13/checks/T100/T160_witness.csv) |
+
+后两行未做完整枚举。[XIII.22](research/phase_13/All_Pencil_Sections.md) 给出每个有理平面笔的每条有理截面上整点有限，尚无法控制所有截面的并集。[XIII.36](research/phase_13/agent_analytic/Triple_NoSquares.md) 表明，删去全部真平方命中后，既有的因子三元组同余分布估计仍成立。原问题仍缺随高度发散的整点下界。
+
+[研究总览](research/phase_13/PhaseXIII_Report.md) · [数学签核至 XIII.60](research/phase_13/Mathematical_Signoff.md) · [内部复核](research/phase_13/Independent_Audit.md) · [复现说明](research/phase_13/Reproduction.md)
+
+## 第十二阶段 · v0.3.0（历史计数）
 
 [本阶段](research/phase_12/README.md)用 $N(T)$ 统计满足 $\lvert x\rvert\le T^4$、$\lvert y\rvert\le T^3$ 且存在整数 $z$ 的不同数对 $(x,y)$。保留 $y$ 的正负号，零只计一次，$z$ 不限高。
 
@@ -59,6 +73,7 @@ Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.085
 | [X，续期](research/phase_10_continuation/Proven_Lemmas.md) | 小理想、条件性高度估计及三进局部分析，收至 [X.139](research/phase_10_continuation/proofs/Local_Disc_Budget.md) |
 | [XI](research/phase_11/README.md) | 统一纤维界、移动中心、整除条件与单端次数 21、27 的排除 |
 | [XII](research/phase_12/Mathematical_Signoff.md) | 自然盒计数、近似非解、移动除子与两步切线限制 |
+| [XIII](research/phase_13/PhaseXIII_Report.md) | 完整枚举至 100、固定目标估计、平面笔截面和双端模型限制 |
 
 ## 复现与参与
 
@@ -75,4 +90,4 @@ python -B verification/verify.py core
 
 本项目为独立的 AI 辅助数学研究。AI 参与推导、编程、交叉审查和编辑。项目内部的 AI 复核不等同于正式同行评审。只有特定声明经过 Lean 内核核验。本项目不代表 Grechuk 本人。
 
-建议引用 **charkayl, Grechuk-22, v0.3.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。
+建议引用 **charkayl, Grechuk-22, v0.4.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。

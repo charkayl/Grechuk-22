@@ -72,3 +72,28 @@ The [register](../research/phase_12/Mathematical_Signoff.md) and [internal revie
 ### Finite evidence
 
 The [search](../research/phase_12/Numerical_Experiments.md) scanned 4,170,273 values of $x$ and 47,377,565 unordered absolute factor pairs. Of 157 orbits, 125 meet the $T=38$ box, giving 249 signed pairs. All 313 signed pairs in the wider scan enter by $T=160$. [Direct substitution](../research/phase_12/scripts/verify.py) suffices for the lower bound. Exactness at 38 also relies on complete factor enumeration. The [model](../research/phase_12/Local_Densities.md) uses primes through two million and suggests a slope near 5.86515. Convergence to this slope is unproved.
+
+## Phase XIII
+
+The [register](../research/phase_13/Mathematical_Signoff.md) lists the hypotheses of XIII.1–60. The [internal audit](../research/phase_13/Independent_Audit.md) records corrections and the use of shared code. These are project claims subject to independent review.
+
+### Signed pairs and the density model
+
+The [complete boxes](../research/phase_13/checks/T100/counts.csv) at $T=38,50,64,80,90,100$ contain respectively 249, 313, 381, 455, 529 and 579 pairs. The last count corresponds to 290 orbits with nonnegative $y$. [Substitution](../research/phase_13/scripts/census_check.py) verifies the lower bounds of 657 pairs at 128 and 681 at 160. Completeness through 100 also depends on the [search algorithm and block coverage](../research/phase_13/Numerical_Experiments.md).
+
+[XIII.7](../research/phase_13/Singular_Series.md) encloses the product of the real density and the infinite singular series between 5.8648180689 and 5.8648182580, using interval computations. Phase XII used a finite truncation. The proposed asymptotic $N(T)\sim cT$ remains conjectural.
+
+### Fixed target and square detection
+
+- [XIII.5–6](../research/phase_13/Fixed_Target_Counting.md) isolate a positive major-arc term for the specified smooth weights. The signed integral over the complement could still cancel it. [XIII.12](../research/phase_13/Full_Frequency_Test.md) limits the specified Fourier multipliers.
+- [XIII.32](../research/phase_13/Transition_Square_Sieve.md) gives $O(X^{1-10^{-8}})$ actual triples for $X\le\lvert x\rvert\le2X$ and $\min(\lvert z\rvert,\lvert z+y^2\rvert)\le X^{1+10^{-7}}$. This covers only part of the surface.
+- [XIII.35](../research/phase_13/Full_Triple_Distribution.md) treats weighted factorizations $n^3+2=uv$ with $U=A^3$, $U<u\le V_0\le2U$, $A^{3-.0187}\le X\le2A^3$ and moduli $m\le A^{.0003}$ coprime to 6. [XIII.36](../research/phase_13/agent_analytic/Triple_NoSquares.md) shows that removing all triples with $\lvert v-u\rvert$ a square preserves the main term and error bound. Local distribution at this precision cannot ensure a square.
+
+### Curves and constructions
+
+- **[XIII.22](../research/phase_13/All_Pencil_Sections.md)** rules out infinitely many integral points on the image of each rational section of a rational pencil of planes. The computer-assisted proof includes two enumerations modulo 13. It gives no bound on the union of the images.
+- **[XIII.42](../research/phase_13/Tangent_Jets.md)** fixes $a,U,V$ with $UV=a^3-2$. The number of pairs of independent rational parameters with integral endpoint in the stated box satisfying the square condition is $O_\epsilon(T^{4/3+\epsilon})$ with seed-dependent constants. For $1+\lvert t\rvert\ge T^{37/20}$ the stated bound is $O(T^{0.992})$. Coverage by any fixed seed is unknown. The separate non-density argument [XIII.4](../research/phase_13/Independent_Tangent_Parameters.md) assumes VQ.
+- **[XIII.49](../research/phase_13/Vertex_Exclusion.md)** excludes a common critical point under the generating and pole-order hypotheses. Under the two-ended hypotheses of XIII.50 and proportionality of the indicated linear forms, **[XIII.55](../research/phase_13/Proportional_Obstruction.md)** excludes a 3-adic point on the normalization mapping to integral coordinates. The direct statement about the image requires $y\ne0$.
+- **[XIII.60](../research/phase_13/Normal_Cone.md)** rules out a nondegenerate X.35 identity with real quadratic conjugates, $Me\ne0$, $s=A+C,k=AC,B,M$ integral at 3 and $(1+k)^2-s^2$ a 3-adic unit. The argument no longer requires trace zero or an integral seed. Inputs outside those local hypotheses remain open.
+
+The [fixed-input procedure](../research/phase_13/Remaining_Contact.md) tests a proposed identity and seed. Its negative regression tests provide no positive family.

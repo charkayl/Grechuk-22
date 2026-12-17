@@ -1,0 +1,10 @@
+degrees (2, 2, 0) content 1 specialize f=1 [(2, 1)]
+p,f,l,Ff,Fll (5, 0, 0, 1, 4)
+degrees (2, 2, 0) content 1 specialize f=1 [(2, 1)]
+p,f,l,Ff,Fll (5, 4, 2, 3, 2)
+degrees (12, 6, 0) content 1 specialize f=1 [(12, 1)]
+p,f,l,Ff,Fll (31, 6, 16, 23, 26)
+degrees (36, 36, 0) content 1 specialize f=1 [(36, 1)]
+p,f,l,Ff,Fll (17, 16, 9, 16, 8)
+degrees (2, 5, 0) content 1 specialize f=1 [(2, 1)]
+p,f,l,Ff,Fll (11, 1, 9, 8, 8)

@@ -19,3 +19,7 @@ Inspect [the two independent review paths](../research/phase_11/Independent_Audi
 ## Phase XII follow-up
 
 Audit [the fixed-target argument](../research/phase_12/Counting_Lower_Bounds.md) starting at the missing signed minor-arc estimate. Check the two-step sieve and the uniformity in the moving-divisor exception set separately. See the [handover](../research/phase_12/NEXT_SESSION.md) for precise entry points.
+
+## Phase XIII follow-up
+
+The [C23 handover](../research/phase_13/NEXT_SESSION.md) separates three tasks. Check the one-sided estimate needed for the original Fourier integral, assess coverage across different tangent seeds, and inspect the nonintegral or nonunit cases of the two-ended model. For an independent audit, compare the two finite-field computations in XIII.22 and the common input to XIII.59–60.

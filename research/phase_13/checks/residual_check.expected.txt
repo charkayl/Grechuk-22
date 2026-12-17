@@ -1,0 +1,3 @@
+H 500000 R 16035 S 14767 initial 236788845 tested 4
+coprime solutions in these sets [(1, 1)]
+excluded normalized n <= 83333666666 and symmetric height <= 10416708333

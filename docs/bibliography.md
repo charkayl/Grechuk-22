@@ -1,6 +1,6 @@
 # Bibliography and status check
 
-Public sources checked on 16 December 2026. The search found no public proof resolving this equation. This is a dated literature assessment.
+Public sources checked on 17 December 2026. The search found no public proof resolving this equation. This is a dated literature assessment.
 
 1. Bogdan Grechuk, [A systematic approach to Diophantine equations: open problems](https://arxiv.org/abs/2404.08518v12), v12, 7 December 2026. See [page 3, equation (5)](https://arxiv.org/pdf/2404.08518v12#page=3) and [Section 5, Problem 4 and Table 4](https://arxiv.org/pdf/2404.08518v12#page=5). The size is $2^2+2^3+2^3+2=22$. Problem 4 asks for a list in the finite case. Our question asks only for the dichotomy. Historical references to Table 6 in v11 must retain that version.
 2. Bogdan Grechuk, [Cubic Diophantine equations: integer solutions beyond direct search](https://arxiv.org/abs/2612.06358v1). [Problem 1.3](https://arxiv.org/html/2612.06358v1#S1) gives the dichotomy. The [closing discussion](https://arxiv.org/html/2612.06358v1#S8) lists $P(x)=x^3-2$ among open cases and records the infinitude conjecture. The length measure there differs from $H$.
@@ -16,3 +16,7 @@ Phase XI uses a [later external snapshot](https://github.com/openai/math/tree/d8
 ## Phase XII sources
 
 The [literature review](../research/phase_12/agent_lit/Literature.md) checks the numbering and the scope of projected constructions. For the deterministic primality range used in [the finite search](../research/phase_12/Numerical_Experiments.md), see J. Sorenson and J. Webster, [Strong pseudoprimes to twelve prime bases](https://arxiv.org/abs/1509.00864), Theorem 1.1.
+
+## Phase XIII sources
+
+The [literature assessment](../research/phase_13/Alternative_Constructions.md) separates external results from proposed constructions. The [analytic review](../research/phase_13/HB_Audit.md) records the hypotheses used in applying the results of Heath-Brown and Irving. The [comparison record](../research/phase_13/checks/public_compare.json) identifies the exact external CSV and its digest. The CSV itself is outside the release. The finiteness question remains listed in [Grechuk’s closing discussion](https://arxiv.org/html/2612.06358v1#S8).

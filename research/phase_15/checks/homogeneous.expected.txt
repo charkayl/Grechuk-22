@@ -1,0 +1,1 @@
+mod 5 [3, 2, 2, 1, 2] mod 11 [2, 6, 5, 6, 10, 3, 6, 4, 7, 10, 7] resultant verified by interpolation

@@ -24,3 +24,7 @@ The [literature assessment](../research/phase_13/Alternative_Constructions.md) s
 ## Phase XIV sources
 
 The [literature review](../research/phase_14/Literature.md) compares the question with results about binary forms and other affine surfaces. Grechuk explicitly lists the case $P(x)=x^3-2$ in [Section 8](https://arxiv.org/html/2612.06358v1#S8). The [geometry audit](../research/phase_14/Audit_Brauer.md) and [analytic audit](../research/phase_14/Audit_Absolute_Mass.md) give the sources for the specific external inputs used in those arguments.
+
+## Phase XV sources
+
+The 17 December 2026 recheck used [Grechuk’s list, v12, equation (5)](https://arxiv.org/pdf/2404.08518v12#page=3) and [the cubic survey, §8](https://arxiv.org/html/2612.06358v1#S8). The latter still lists this case under Problem 1.3. No public resolution was found in this check. The [cross-modulus manuscript](../research/phase_15/Cross_Modulus_Cancellation.md) cites its analytic inputs in context. The [unit argument](../research/phase_15/Beyond_Secants.md) records its elliptic-curve input. The [internal audit](../research/phase_15/Independent_Audit.md) describes the checks and remaining review needs.

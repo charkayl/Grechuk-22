@@ -73,3 +73,9 @@ See the [full dependency graph](../research/phase_13/Proof_Dependency_Graph.md).
 | Higher-order congruence weights and the Burgess estimate | [Square identity](../research/phase_14/All_Squares.md) | The [sufficient inequalities](../research/phase_14/Fixed_Target_Gap.md) remain unproved |
 
 The finite lower bounds require only the witnesses. Completeness through 100 depends on the earlier search.
+
+## Phase XV
+
+- [Kernel and duality](../research/phase_15/Analytic_Review.md), [prime-square means](../research/phase_15/Prime_Square_Phases.md) and the [five-column bound](../research/phase_15/Near_Cusp.md) yield [the large-band estimate (2)](../research/phase_15/Hard_Box_Phases.md). Longer tests give (5). Neither abc nor the unproved high-frequency bound in the divisor problem enters (5).
+- [XIV divisor box](../research/phase_14/Divisor_Square_Arcs.md) and the kernel give [dilation (1)](../research/phase_15/Prime_Dilation.md). The step to infinitely many hits still needs a lower bound such as (2).
+- [Secants](../research/phase_15/Integral_Secant_Graph.md) use the historical witness table for the graph. [Cubic fields](../research/phase_15/Cubic_Field_Gap.md) use a separate algebraic argument, including Siegel and Roth. See the [full dependency map](../research/phase_15/Proof_Dependency_Graph.md).

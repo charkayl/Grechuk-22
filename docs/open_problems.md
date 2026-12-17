@@ -25,3 +25,7 @@ Can one control the signed complementary arcs at the fixed target, or force an e
 ## After Phase XIV
 
 Can the signed sum across denominators be controlled for the fixed level two? Which statistic distinguishes the original factor pairs from the reweighted sample with all near-squares removed? For an exact count beyond 100, the [remaining search](../research/phase_14/Numerical_Experiments.md) includes the case where each factor has a prime divisor above two billion.
+
+## After Phase XV
+
+Can one prove a positive limsup in the [dyadic criterion](../research/phase_15/Hard_Box_Phases.md) without assuming any shell is occupied? Can one distinguish the square centre from shifted windows in [dilation (2)](../research/phase_15/Prime_Dilation.md)? In the reverse direction, can [field-dependent bounds](../research/phase_15/Cubic_Field_Gap.md) control varying fields and common factors? These questions remain open in the project.

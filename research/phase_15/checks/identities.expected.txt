@@ -1,0 +1,4 @@
+kernel intervals 43 homogeneous small [(1, 2, -3)]
+dilation, both axes and selected prime densities OK
+floating point check only, D up to 512, error < 1e-11
+2198 witness triples; pair counts in this list [249, 579, 697, 781, 883, 1099]

@@ -60,6 +60,10 @@ def replay(work, script, *args, compare=False):
         assert b"4000 38 37 150" in result.stdout.splitlines()
     if script.endswith("verify_small_orbits.py"):
         assert b"small direct comparisons 3192 systems 648" in result.stdout
+    if script.startswith("phase_15/"):
+        stem = "identities" if file.stem == "check_identities" else file.stem
+        reference = work / "phase_15/checks" / (stem + ".expected.txt")
+        assert result.stdout.decode("utf8").splitlines() == reference.read_text("utf8").splitlines(), script
     if script.startswith("phase_14/"):
         stem = {"blind_check": "blind"}.get(file.stem, file.stem)
         reference = work / "phase_14/checks" / (stem + ".expected.txt")
@@ -110,11 +114,21 @@ def rebuild_boxes(work):
                 assert actual.splitlines() == expected.splitlines(), base / name
 
 
+def phase15(work, full):
+    table = work / "phase_15/checks/witnesses.csv"
+    assert table.read_bytes() == (work / "phase_14/checks/final/witnesses.csv").read_bytes()
+    scripts = ["check_identities", "homogeneous", "prime_phases", "tubes", "secant_seed", "secant_sharp"]
+    if full:
+        scripts.extend(["final_crosscheck", "moving", "secant", "secant_free"])
+    for stem in scripts:
+        replay(work, f"phase_15/scripts/{stem}.py")
+
+
 def main():
     if not __debug__ or os.environ.get("PYTHONOPTIMIZE"):
         raise SystemExit("Enable Python assertions, including in child processes.")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["hashes", "quick", "core", "extended"], nargs="?", default="quick")
+    parser.add_argument("mode", choices=["hashes", "phase15", "quick", "core", "extended"], nargs="?", default="quick")
     mode = parser.parse_args().mode
     check_hashes()
     if mode == "hashes":
@@ -123,6 +137,10 @@ def main():
         work = Path(temp) / "research"
         shutil.copytree(ROOT / "research", work,
                         ignore=shutil.ignore_patterns(".git", ".lake", ".venv", "__pycache__"))
+        phase15(work, mode != "quick")
+        if mode == "phase15":
+            print("PASS", mode)
+            return
         replay(work, "pell_audit/check_certificate.py")
         replay(work, "cross_stage/verify_cross_checks.py")
         replay(work, "phase_02/experiments.py", "certificates")

@@ -1,0 +1,10 @@
+residual and degeneracy identities passed
+sharp m 1 X bits 129157 floor(10^6 Delta/Z) 2454901
+sharp m 498960 X bits 129157 floor(10^6 Delta/Z) 2454949
+false m 1 X bits 28702 Delta bits 28616
+false m 591360 X bits 28702 Delta bits 28622
+sample size 188 Q 16 max row sum 32 total 2274
+sample size 188 Q 32 max row sum 26 total 1218
+sample size 188 Q 64 max row sum 16 total 660
+sample size 188 Q 128 max row sum 8 total 308
+sample size 188 Q 256 max row sum 4 total 168

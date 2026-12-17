@@ -845,5 +845,201 @@
     "classification": "conditional",
     "scope": "Sufficient signed inequalities for unbounded counts, with unproved premises",
     "review": "research/phase_14/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Shell",
+    "source": "research/phase_15/Hard_Box_Phases.md",
+    "classification": "written",
+    "scope": "Full shell test (5) for fixed 0 < sigma < 1/6 and the specified primes and weights. The positive limsup remains unproved.",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Cusp",
+    "source": "research/phase_15/Near_Cusp.md",
+    "classification": "written",
+    "scope": "Five-column bound for the near-cusp region used in the shell error term",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.SmallD",
+    "source": "research/phase_15/Hard_Box_Phases.md",
+    "classification": "conditional",
+    "scope": "Section 4 uses integer abc to exclude the small-discriminant remainder for large height",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Kernel",
+    "source": "research/phase_15/Analytic_Review.md",
+    "classification": "computer-assisted",
+    "scope": "Exact dual kernel and separate finite positivity check over 43 rational intervals",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Prime",
+    "source": "research/phase_15/Prime_Phases.md",
+    "classification": "written",
+    "scope": "Nonzero even phases on smooth positive-discriminant boxes, p = 11 mod 12, in the stated long range. No mean bound.",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.PrimeSquare",
+    "source": "research/phase_15/Prime_Square_Phases.md",
+    "classification": "written",
+    "scope": "Complete averages with the critical preimages at D = 8 modulo the relevant prime power treated separately",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Rounding",
+    "source": "research/phase_15/Integer_Phase_Test.md",
+    "classification": "written",
+    "scope": "Integer detection on the specified restricted divisor boxes, with no occurrence guarantee",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Dilation",
+    "source": "research/phase_15/Prime_Dilation.md",
+    "classification": "written",
+    "scope": "Main term, diagonal and low range for the scaled divisor test, 0 < lambda < 2/321",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.DilationGap",
+    "source": "research/phase_15/Prime_Dilation.md",
+    "classification": "conditional",
+    "scope": "Infinitely many hits if the one-sided inequality (2) holds. The stronger sufficient estimate (4) remains open.",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Root",
+    "source": "research/phase_15/Prime_Root_Balance.md",
+    "classification": "written",
+    "scope": "Presieve and shifted-window obstructions. Central root threshold open.",
+    "review": "research/phase_15/Prime_Audit.md"
+  },
+  {
+    "id": "XV.Tubes",
+    "source": "research/phase_15/Genuine_Divisor_Hits.md",
+    "classification": "written",
+    "scope": "Exact exclusions for the specified product tubes and slope ranges",
+    "review": "research/phase_15/Tubes_Audit.md"
+  },
+  {
+    "id": "XV.NearSquares",
+    "source": "research/phase_15/Sharp_Near_Squares.md",
+    "classification": "written",
+    "scope": "Sharp distances for restricted tubes, with near-misses attaining them",
+    "review": "research/phase_15/Sharp_Audit.md"
+  },
+  {
+    "id": "XV.Slope",
+    "source": "research/phase_15/Irrational_Slope.md",
+    "classification": "conditional",
+    "scope": "Density implication assuming the stated sequence of genuine hits",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Homogeneous",
+    "source": "research/phase_15/Homogeneous_Audit.md",
+    "classification": "computer-assisted",
+    "scope": "Restricted homogeneous centres, corrected coprimality justification and finite minimum checks",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Recovery",
+    "source": "research/phase_15/Resolution_Audit.md",
+    "classification": "written",
+    "scope": "Integer multiplicities under the mass, height and negative support or marking requirements in sections 2–5",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Trades",
+    "source": "research/phase_15/Integer_Trades.md",
+    "classification": "written",
+    "scope": "Compensation with extra deletions. The candidate box and true product claims have different quantifiers.",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.RealWeights",
+    "source": "research/phase_15/Row_Column_Deletion.md",
+    "classification": "written",
+    "scope": "Real-weight row and column compensation under the specified box and resolution restrictions",
+    "review": "research/phase_15/Resolution_Audit.md"
+  },
+  {
+    "id": "XV.CrossModulus",
+    "source": "research/phase_15/Cross_Modulus_Cancellation.md",
+    "classification": "written",
+    "scope": "Selected composite families in sections 2–7. Sheaf and monodromy steps need expert review.",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Window",
+    "source": "research/phase_15/Cross_Modulus_Cancellation.md",
+    "classification": "conditional",
+    "scope": "Section 8 under GRH, with restricted window. Section 9 changes the weights.",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Axes",
+    "source": "research/phase_15/Axis_Cancellation.md",
+    "classification": "conditional",
+    "scope": "Full-axis bounds under the specified GRH and additional hypotheses for stronger estimates",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.LongBands",
+    "source": "research/phase_15/Long_Bands.md",
+    "classification": "written",
+    "scope": "Zero-mean cancellation at long denominators, with no control of the common mean",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Secants",
+    "source": "research/phase_15/Integral_Secant_Graph.md",
+    "classification": "computer-assisted",
+    "scope": "Closure for 34 points and the stated intersection rules with primitive |b| <= 64, no bound on path length",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Pairs",
+    "source": "research/phase_15/Integral_Secant_Graph.md",
+    "classification": "finite",
+    "scope": "All 2414503 unordered pairs of 2198 witnesses checked for new integral intersections",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Moving",
+    "source": "research/phase_15/Moving_Number_Field.md",
+    "classification": "written",
+    "scope": "Moving-factor transformations and restricted short representations. Roth bounds are ineffective.",
+    "review": "research/phase_15/Moving_Audit.md"
+  },
+  {
+    "id": "XV.Units",
+    "source": "research/phase_15/Beyond_Secants.md",
+    "classification": "written",
+    "scope": "Spacing for fixed ratio and arbitrary unit multiples under the specified normalization",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Fields",
+    "source": "research/phase_15/Cubic_Field_Gap.md",
+    "classification": "written",
+    "scope": "Reducible and fixed-root-field bounds with stronger exponent under the extra prime-support condition",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Tangent",
+    "source": "research/phase_15/Alternative_Approaches.md",
+    "classification": "written",
+    "scope": "Finiteness for fixed parameters in the tangent construction",
+    "review": "research/phase_15/Independent_Audit.md"
+  },
+  {
+    "id": "XV.Witnesses",
+    "source": "research/phase_15/PhaseXV_Report.md",
+    "classification": "finite",
+    "scope": "Unchanged XIV sample of 550 orbits, 1099 signed pairs and 2198 triples. Coverage inherited only to T=100.",
+    "review": "research/phase_15/Independent_Audit.md"
   }
 ]

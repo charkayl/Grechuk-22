@@ -1,0 +1,4 @@
+pairs [('binary', 2201), ('other', 4), ('tangent', 2), ('triple', 18)] seeds ok
+lift tests 105504
+t=1 k=2 [(-3, 1, -1, -7, 8, -69)]
+Sharp (9) passed

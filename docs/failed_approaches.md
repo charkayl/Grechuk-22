@@ -26,3 +26,7 @@ A bound depending on each chosen centre does not yield the uniform bound of XI.2
 ## Phase XIV
 
 Even after removing arcs of vanishing measure, a pointwise absolute-value estimate loses the cancellation needed for a linear count. [Suppressing selected shifts](../research/phase_14/Repair.md) removes a known source of interference but leaves other signed contributions. Both smoothness sieves miss known points. The [filter comparison](../research/phase_14/checks/final/cutoffs.csv) quantifies the selection effect.
+
+## Phase XV
+
+[Near-squares](../research/phase_15/Sharp_Near_Squares.md) and [congruence samples](../research/phase_15/False_Tubes.md) can miss exact squares even with the product constraint. [Integer trades](../research/phase_15/Integer_Trades.md) depend on which additional deletions are permitted. [Nonzero phases](../research/phase_15/Prime_Phases.md) can cancel even with empty shells. The [bounded-direction graph](../research/phase_15/Integral_Secant_Graph.md) supplies no escape from its 34-point set. None excludes other families of integer points.

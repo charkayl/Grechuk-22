@@ -8,7 +8,7 @@ python -B verification/verify.py quick
 python -B verification/verify.py core
 ```
 
-Each mode includes the preceding checks. The extended mode adds python-flint and SymPy with mpmath. In a fresh Python 3.12 environment run
+The standard modes are cumulative. The separate [Phase XV](#phase-xv) command checks hashes and just that phase. The extended mode adds python-flint and SymPy with mpmath. In a fresh Python 3.12 environment run
 
 ```sh
 python -m pip install -r verification/requirements.txt
@@ -18,8 +18,8 @@ python -B verification/verify.py extended
 | Mode | Checks actually performed |
 |---|---|
 | hashes | All listed files except the manifest itself, Python syntax, index paths, public provenance, IX embedded archive references and Cartier table digests |
-| quick | Pell irreducibility certificate, joint identities, II congruences and 150 triples through absolute x of 4000, IV valuation tables and degree-28 witness, two VIII predecessor samples, 14X kernel diagnostics, X real contraction inequalities and four rank matrices, XI sample and local checks, XII witness tables, mod-9 identities and 625 centre rows, XIII block coverage, census, orbit, mod-9 and Laurent checks, XIV witnesses, algebra, mod-13 checks and the homogeneous series |
-| core | Checks both XIV sieves, rebuilds their 13 tables and the five XIII box tables, and adds J1 finite exclusions, III pole maps, V model and residual checks, VI two independent mod-7 checks and mod-13 data, IX exact table and predecessor checks |
+| quick | Pell irreducibility certificate, joint identities, II congruences and 150 triples through absolute x of 4000, IV valuation tables and degree-28 witness, two VIII predecessor samples, 14X kernel diagnostics, X real contraction inequalities and four rank matrices, XI sample and local checks, XII witness tables, mod-9 identities and 625 centre rows, XIII block coverage, census, orbit, mod-9 and Laurent checks, XIV witnesses, algebra, mod-13 checks and the homogeneous series, six XV checks |
+| core | Checks the other four XV calculations and both XIV sieves, rebuilds their 13 tables and the five XIII box tables, and adds J1 finite exclusions, III pole maps, V model and residual checks, VI two independent mod-7 checks and mod-13 data, IX exact table and predecessor checks |
 | extended | Adds III algebraic specialization and 2-adic and 3-adic tables, VII mod-13 and mod-19 CRT rows and hits, C42–44, C48, C53 and C56 checks, XIII trace, normal cone and selected FLINT replays |
 
 A successful run ends with `PASS` and the selected mode. The archived 14X kernel comparison uses a floating tolerance and a relaxed interval. The other exact checks are restricted to their supplied mathematical inputs. An exit status cannot certify completeness of a geometric reduction.
@@ -39,7 +39,7 @@ The release check used the compiler directly with the cached packages on `LEAN_P
 
 ## Coverage and limitations
 
-- The release run passed the extended suite of 52 top-level invocations and six Lean source checks. The suite does not execute every archived script. Individual commands in historical manuscripts may assume files outside the public selection. Use the driver above for this edition.
+- The release run passed the extended suite of 62 top-level invocations and six Lean source checks. The suite does not execute every archived script. Individual commands in historical manuscripts may assume files outside the public selection. Use the driver above for this edition.
 - V reads the independent search counts. VI checks 24 inherited rows. VII verifies six raw residue arrays with 12 bytes per row and selected hits. Replaying a table does not independently regenerate its entire search space. The optional Phase IV and VI C# rebuilds, the large sieve and elimination searches, the full Cartier enumeration, historical PARI computations and external Lean projects were not rerun. SageMath is unnecessary for the release suite.
 - The IV and VI optional C# branches target the Windows .NET Framework compiler. Some standalone Python programs write beside their input, use historical assumptions, or require optional numerical packages. Inspect the relevant script and run in a disposable copy. No support is claimed for legacy commands outside the driver.
 - Expected text tables contain selected mathematical outputs used in comparisons. Run logs, environments, executable binaries and dependency trees are excluded. The empty one13 hit stream is represented by the SHA-256 of zero bytes in its summary. No placeholder is needed.
@@ -125,3 +125,18 @@ Core mode checks 4,976 first-pass and 4,975 second-pass records with [an indepen
 From the [phase directory](../research/phase_14/), `python -B audit_model.py` uses SciPy 1.18.0 for the numerical model. This separate check reproduced the [stored output](../research/phase_14/checks/audit_model.expected.txt). Both native libraries were rebuilt with Zig 0.14.1 on Windows x86-64. The small-prime root table was regenerated and checked. Both libraries reproduced the first-pass counts and 100 orbits on the block $[-385280,139008)$. The first large-prime chunk matched its archived digest and a bucket sample was checked.
 
 The release run did not repeat the two full sweeps or rebuild all large-prime caches. The [historical cache review](../research/phase_14/Audit_Large.md) describes checks made at the research stage. To repeat the optional native scans, follow the [rebuild instructions](../research/phase_14/Reproduction.md) in a disposable checkout. Separate block directories, when present, take precedence over the corresponding JSONL files. Run the verification suite in an untouched checkout.
+
+## Phase XV
+
+From the repository root, with Python 3.12 and the standard library, run
+
+~~~sh
+python -B verification/verify.py phase15
+~~~
+
+After the repository hash and reference checks, this mode compares the witness CSV byte for byte with Phase XIV. It runs ten programs in a temporary copy and compares every output line to its [expected values](../research/phase_15/checks). See the [individual commands](../research/phase_15/Reproduction.md).
+
+- **Quick** includes `check_identities`, `homogeneous`, `prime_phases`, `tubes`, `secant_seed` and `secant_sharp`. These include 43 rational kernel intervals, the witness reconstruction, local tests and a floating-point diagnostic.
+- **Core and extended** also run `final_crosscheck`, `moving`, `secant` and `secant_free`. These cover selected complete periods, field identities, historical point pairs and the bounded-direction graph. The two secant programs share the final intersection routine.
+
+The finite tests do not re-enumerate the large boxes or establish any asymptotic estimate. See the [review scope](../research/phase_15/Independent_Audit.md).

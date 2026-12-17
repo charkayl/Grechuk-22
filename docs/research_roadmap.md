@@ -27,3 +27,7 @@ The [C23 handover](../research/phase_13/NEXT_SESSION.md) separates three tasks. 
 ## Phase XIV follow-up
 
 The [C08 priorities](../research/phase_14/Research_Priority.md) emphasize cancellation across denominators, statistics sensitive to genuine squares, and varying the mixed coordinates in the cubic-field lift. Check proposed thresholds against the [fixed-target gap](../research/phase_14/Fixed_Target_Gap.md) and specify the lattice, support and sign of the weight.
+
+## Phase XV follow-up
+
+The [priority review](../research/phase_15/Research_Priority.md) proposes testing the one-sided inequality in the divisor box, separating a second-moment lower bound from period averaging, and tracking the field discriminant and index as the cubic field varies. A separate specialist review of [cross-modulus cancellation](../research/phase_15/Cross_Modulus_Cancellation.md) should identify the precise sheaf hypotheses and exceptional primes.

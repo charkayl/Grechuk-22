@@ -14,6 +14,14 @@ $$
 
 Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.08518v12#page=3)列出此方程。22 表示大小 $H$。[三次方程论文的 Problem 1.3](https://arxiv.org/html/2612.06358v1#S1)给出有限性问题。截至 2026 年 12 月 17 日，未查到可核实的公开总解。[编号及文献](docs/bibliography.md)
 
+## 第十五阶段 · v0.6.0
+
+**一个高度区间内哪怕只有一个解，能否检测出来？** 令 $H(x,y)=\max(\lvert x\rvert^{1/4},\lvert y\rvert^{1/3})$。[全壳判据第 5 节](research/phase_15/Hard_Box_Phases.md)给出一组按素数定义的有符号和。对充分大的 $T$，壳 $T<H(x,y)\le2T$ 内有解，当且仅当至少一个和的绝对值超过 $1/2$。
+
+小判别式部分需要读取超过一个周期的数据。**仍未证明无穷多个壳非空。** [非零相位抵消](research/phase_15/Prime_Phases.md)没有控制零相位。[整数割线计算](research/phase_15/Integral_Secant_Graph.md)表明，在指定规则及本原方向分量 $\lvert b\rvert\le64$ 的限制下，34 个点形成封闭集。下列计数界保持不变。
+
+[阶段报告](research/phase_15/PhaseXV_Report.md) · [结论和条件](docs/main_results.md#phase-xv) · [内部复核](research/phase_15/Independent_Audit.md) · [十项复算](verification/README.md#phase-xv)
+
 ## 第十四阶段 · v0.5.0
 
 [最终见证表](research/phase_14/checks/final/witnesses.csv)在 $T=200$ 的范围内给出 **1,099 个不同的带符号数对、2,198 个不同的有序三元组**。$N(T)$ 统计满足 $\lvert x\rvert\le T^4$、$\lvert y\rvert\le T^3$ 且存在整数 $z$ 的数对 $(x,y)$，不限制 $z$ 的大小。
@@ -89,6 +97,7 @@ Grechuk 在[开放问题清单 v12 的式（5）](https://arxiv.org/pdf/2404.085
 | [XII](research/phase_12/Mathematical_Signoff.md) | 自然盒计数、近似非解、移动除子与两步切线限制 |
 | [XIII](research/phase_13/PhaseXIII_Report.md) | 完整枚举至 100、固定目标估计、平面笔截面和双端模型限制 |
 | [XIV](research/phase_14/README.md) | 全局计数、偏移平方、纯三次数域纤维与截至 200 的见证下界 |
+| [XV](research/phase_15/README.md) | 全壳判据、平方类恢复、限定方向割线与固定三次数域 |
 
 ## 复现与参与
 
@@ -105,4 +114,4 @@ python -B verification/verify.py core
 
 本项目为独立的 AI 辅助数学研究。AI 参与推导、编程、交叉审查和编辑。项目内部的 AI 复核不等同于正式同行评审。只有特定声明经过 Lean 内核核验。本项目不代表 Grechuk 本人。
 
-建议引用 **charkayl, Grechuk-22, v0.5.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。
+建议引用 **charkayl, Grechuk-22, v0.6.0**，并注明命题号与文件路径。参见 [CITATION.cff](CITATION.cff) 和[参考文献](docs/bibliography.md)。[许可](LICENSE)为原创文稿及数据 CC BY 4.0，原创代码 MIT。

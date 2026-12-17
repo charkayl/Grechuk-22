@@ -120,3 +120,27 @@ For nonzero rational $k$ that is not a rational cube, [the Brauer argument](../r
 [The projection argument](../research/phase_14/Audit_History.md) shows that Zariski non-density would force the actual integral $x$ coordinates to omit a positive fraction of classes for all sufficiently large primes splitting completely in a suitable finite Galois extension. Local solubility in every $x$ class for $p\ge7$ does not establish coverage by global integral points.
 
 The [cubic-field lift](../research/phase_14/Blind_Fibers.md) uses $\theta^3=2$ and $AB=x-\theta$. Fixing the constant coefficient of $A+B$ and the two nonconstant coefficients of $B-A$ gives only finitely many integral solutions for each triple. The argument includes finite mod-13 checks. No bound on the set of triples follows.
+
+## Phase XV
+
+The [statement register](../research/phase_15/Mathematical_Signoff.md) and [internal review](../research/phase_15/Independent_Audit.md) give the scope of the written arguments. No XV proof has been formalized here.
+
+### Detecting a nonempty shell
+
+Let $S^\star=N(2T)-N(T)$ and let $S_p^\star$ count those pairs with $p\mid w$, where $w$ is the positive square root of $D$. Fix $0<\sigma<1/6$, $\gamma=\sigma/100$, a real smooth weight supported compactly in $(1,2)$ with integral one, and $b=1$. For primes $T^\gamma<p\le2T^\gamma$ with $p\equiv2\pmod3$, the [hard-box proof, (1) and (5)](../research/phase_15/Hard_Box_Phases.md) gives
+
+$$
+R_p^\star=pS_p^\star-S^\star+O_{\sigma,W}(T^{-\sigma/2}).
+$$
+
+An empty shell forces all these sums below $1/2$ in absolute value for large $T$. If $S^\star>0$, only boundedly many eligible primes can divide it since $S^\star=O(T^7)$. At every other prime the integer difference has magnitude at least one. Hence infinitude is equivalent to a positive limsup of the average of $|R_p^\star|^2$ over these primes at $T=2^k$. The small-discriminant bands use tests longer than the period. The required positive limsup is unproved. The separate abc implication in §4 is unnecessary for (5).
+
+### What the other arguments cover
+
+- [Prime phases](../research/phase_15/Prime_Phases.md) give arbitrary power savings for nontrivial cosine phases of the square-multiple convolution on smooth compact boxes in $v^4-4u^3>0$. Here $0<\rho<3/2$, $T^{9+\rho}\le Q\le T^{12-\rho}$ and $p\le T^{\rho/3}$ is prime with $p\equiv11\pmod{12}$. Samples with $p\mid D$ are included. The mean may still carry the entire discrepancy.
+- [Prime-square dilation](../research/phase_15/Prime_Dilation.md) shortens the detector on $p^2\mid v-u$ in the stated divisor box for $0<\lambda<2/321$. Equation (2) is an open sufficient inequality. [Integer recovery](../research/phase_15/Resolution_Audit.md) requires the stated mass and height bounds and either restricted losses or marked histograms. It also works when the square class has zero mass.
+- [Cross-modulus estimates](../research/phase_15/Cross_Modulus_Cancellation.md) distinguish selected composite denominators, GRH assumptions in §8 and changed weights in §9. The sheaf and monodromy arguments await expert review. The claimed savings do not cover all complementary arcs.
+- [Secant closure](../research/phase_15/Integral_Secant_Graph.md) uses exact finite calculations and bounds. With the listed involutions and intersection rules, paths starting at any of 34 points stay there for primitive directions $(a,b,c)$ with $|b|\le64$. There is no path-length restriction. No conclusion follows for larger $|b|$.
+- For $f(t)=t^3-3xt-y^2$, the [cubic-field bounds](../research/phase_15/Cubic_Field_Gap.md) outside finite exceptions give $w\gg H^4$ for reducible $f$ and $w\gg_{K,\epsilon}H^{2-\epsilon}$ for irreducible $f$ with fixed root field $K$. Fixing also a finite set containing every prime with $p^2\mid x$ and $p^2\mid y$ gives exponent $5-\epsilon$ in the latter case. Section 4 weakens that support condition. The constants depend on the fixed data.
+
+**Coprimality clarification.** In the [homogeneous argument](../research/phase_15/Homogeneous_Gaps.md), size alone cannot exclude a multiple of five. The [audit, §1](../research/phase_15/Homogeneous_Audit.md) uses [XIV, (3)](../research/phase_14/Resonance.md), since $1/5>1/10$. The conclusion is unchanged.

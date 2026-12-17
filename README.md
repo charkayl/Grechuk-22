@@ -14,6 +14,14 @@ have finitely or infinitely many points in $\mathbb Z^3$?
 
 Bogdan Grechuk lists this as [equation (5), size $H=22$](https://arxiv.org/pdf/2404.08518v12#page=3). The number 22 denotes size. The precise finiteness question is [Problem 1.3 in his work on cubics](https://arxiv.org/html/2612.06358v1#S1). A literature check on 17 December 2026 found no public resolution. See [sources and numbering](docs/bibliography.md).
 
+## Phase XV · v0.6.0
+
+**Can a test detect a single solution in a height interval?** The [shell criterion, §5](research/phase_15/Hard_Box_Phases.md) gives a signed sum for each of a set of primes. For all sufficiently large $T$, the shell $T<H(x,y)\le 2T$ contains a solution exactly when at least one sum has absolute value above $1/2$. Here $H(x,y)=\max(\lvert x\rvert^{1/4},\lvert y\rvert^{1/3})$.
+
+For small discriminants the test reads beyond a full period. **No lower bound forces infinitely many nonempty shells.** [Cancellation for nonzero phases](research/phase_15/Prime_Phases.md) leaves the zero phase uncontrolled. A separate [secant calculation](research/phase_15/Integral_Secant_Graph.md) gives a closed set of 34 points under the specified moves with primitive direction component $\lvert b\rvert\le64$. The numerical bounds below are unchanged.
+
+[Report](research/phase_15/PhaseXV_Report.md) · [Results and hypotheses](docs/main_results.md#phase-xv) · [Internal review](research/phase_15/Independent_Audit.md) · [Run all ten checks](verification/README.md#phase-xv)
+
 ## Phase XIV · v0.5.0
 
 The [witness table](research/phase_14/checks/final/witnesses.csv) gives **1,099 distinct signed pairs** and **2,198 ordered triples** by $T=200$. Here $N(T)$ counts pairs $(x,y)$ with $\lvert x\rvert\le T^4$, $\lvert y\rvert\le T^3$ admitting an integer $z$ of any size.
@@ -97,6 +105,7 @@ The source manuscripts and internal reports are predominantly in Chinese. Histor
 | [XII](research/phase_12/Mathematical_Signoff.md) | Weighted counts, false positives, moving divisors and two-step tangent rules |
 | [XIII](research/phase_13/PhaseXIII_Report.md) | Closed boxes through 100, fixed-target estimates, plane pencils and restrictions on two-ended models |
 | [XIV](research/phase_14/README.md) | Global counting, shifted squares, cubic-field fibres and explicit bounds through 200 |
+| [XV](research/phase_15/README.md) | Shell detection, square-class recovery, restricted secants and fixed cubic fields |
 
 ## Reproduce and review
 
@@ -115,4 +124,4 @@ Priorities include checking the exceptional sets in counting arguments, testing 
 
 This is independent AI-assisted research. AI systems participated in derivations, programming, cross-checks and editing. Internal AI reviews are distinct from external peer review. Only specific Lean declarations have kernel checks. No endorsement by Grechuk is implied.
 
-Cite **charkayl, Grechuk-22, v0.5.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.
+Cite **charkayl, Grechuk-22, v0.6.0**, with the theorem identifier and file path. See [CITATION.cff](CITATION.cff), [bibliography](docs/bibliography.md) and [license terms](LICENSE). Original writing and data are offered under CC BY 4.0 and original code under MIT.

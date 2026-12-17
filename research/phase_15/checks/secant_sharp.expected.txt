@@ -1,0 +1,15 @@
+H [-13, 198, -1296, 4746, -10440, 13176, -6240, -6120, 10800, -5000]
+Euclidean divisor [106, 5, 56, 10, 29, 87, 23, 83, 44]
+Euclidean divisor [67, 97, 15, 85, 27, 31, 57, 54]
+Euclidean divisor [51, 46, 24, 84, 0, 103, 15]
+Euclidean divisor [57, 104, 55, 86, 8, 45]
+Euclidean divisor [108, 22, 8, 79, 52]
+Euclidean divisor [30, 26, 13, 74]
+Euclidean divisor [37, 4, 6]
+Euclidean divisor [30, 42]
+Euclidean divisor [55]
+beta*100 0 tau*100 50 bit lengths n,u,abs(j) 12001 12061 7859
+beta*100 0 tau*100 53 bit lengths n,u,abs(j) 12001 12061 7859
+beta*100 1 tau*100 50 bit lengths n,u,abs(j) 12001 12061 7139
+beta*100 1 tau*100 53 bit lengths n,u,abs(j) 12001 12061 7139
+verified

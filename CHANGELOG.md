@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 — 2026-12-17
+
+- Added [Phase XV](research/phase_15/README.md) at C10, including the shell criterion, its limitations, internal reviews, and a [coprimality clarification](research/phase_15/Homogeneous_Audit.md).
+- Documented the unresolved zero phase, conditional estimates and restricted scope of secant closure and cubic-field bounds. The last complete box and all witness lower bounds are unchanged.
+- Added ten standard-library replays with expected outputs and a dedicated `phase15` verification mode.
+
 ## 0.5.0 — 2026-12-17
 
 - Published [Phase XIV](research/phase_14/README.md) at checkpoint C08. The archive includes results on prime-denominator arcs, shifted squares, the Brauer group and a cubic-field lift, with their hypotheses and internal reviews.
